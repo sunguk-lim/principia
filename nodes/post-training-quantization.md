@@ -5,10 +5,10 @@ summary: Post-training quantization converts a trained neural network to lower-b
 type: concept
 tags: [ml/llm/inference]
 prereqs: [quantization, neural-network, loss-function, tensor]
-sources: [https://arxiv.org/abs/2306.00978, https://developer.nvidia.com/blog/model-quantization-post-training-quantization-using-nvidia-model-optimizer/, arxiv:1712.05877]
+sources: [https://arxiv.org/abs/2306.00978, https://developer.nvidia.com/blog/model-quantization-post-training-quantization-using-nvidia-model-optimizer/, arxiv:1712.05877, https://docs.pytorch.org/ao/stable/workflows/inference.html, https://arxiv.org/abs/2211.10438]
 status: explained
 created: 2026-09-02
-updated: 2026-11-03
+updated: 2026-11-29
 ---
 
 # Post-Training Quantization
@@ -46,6 +46,17 @@ PTQ therefore makes three coupled choices:
 3. **Range selection:** make the scale wide enough to preserve rare extreme values, or deliberately clip extremes so the common values receive finer spacing. Preserving every outlier avoids clipping error but can increase rounding error for most values.
 
 These choices are not interchangeable with the mathematical act of [[quantization]] itself. Quantization defines the mapping. PTQ is the deployment procedure that chooses where and how to apply that mapping to a completed model, then measures whether the converted model is still acceptable.
+
+
+### Weight-only and joint operand contracts
+
+Weight-only quantization leaves activation values in a wider format while storing selected weights as codes and scale metadata. For a linear map with input x and original weights W, let W-hat be reconstructed low-bit weights. The converted output is W-hat times x. This reduces weight traffic, not necessarily every arithmetic operand or the memory used by activations and cached states. A kernel may reconstruct small weight tiles just before multiplication; storing four-bit weights does not imply native four-bit multiplication. Account for reconstruction, scale loads and supported shapes in the measured benefit.
+
+Joint weight-and-activation quantization additionally reconstructs a low-bit input x-hat. Its output becomes W-hat times x-hat. Write weight error as delta-W and activation error as delta-x. The output error relative to W times x contains three terms: delta-W times x, W times delta-x, and delta-W times delta-x. A successful weight-only experiment therefore says nothing by itself about the activation terms. Input-dependent activation ranges need representative testing; a runtime scale policy and an offline calibrated policy have different costs and failure cases. An outlier can either be clipped or enlarge a shared grid, reducing resolution for other values.
+
+For an invented one-row layer, W=[1,2] and x=[3,0.4] produce 3.8. If W-hat=[1,1.5], weight-only output is 3.6. If the activation grid also reconstructs x-hat=[3,0], the joint output is 3.0. The error increased from -0.2 to -0.8 because the second input disappeared as well as its weight changing. This example fixes the grids for illustration; it is not a calibration recommendation.
+
+Weight-only versus joint is a scope choice, while post-training versus quantization-aware training describes whether parameters learn under the target numerics. These axes are independent: either scope can be prepared after training or used in a compatible training recipe. Record weight, activation, accumulation and output formats separately, including layers that remain wide. Evaluate converted full-model behavior, activation outlier slices and actual executable kernels rather than inferring speed or accuracy from a W/A bit-width label.
 
 ### Worked instance
 
@@ -110,3 +121,6 @@ State weight, activation, accumulation and cache precision separately. Weight-on
 - Jacob et al., “Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference” (2018), arXiv:1712.05877 — scale and integer-mapping foundation.
 
 - <https://arxiv.org/abs/2306.00978>
+
+- <https://docs.pytorch.org/ao/stable/workflows/inference.html>: distinct weight-only and activation-plus-weight configuration contracts.
+- <https://arxiv.org/abs/2211.10438>: activation outliers and joint low-bit conversion.

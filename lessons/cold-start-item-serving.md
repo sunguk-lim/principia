@@ -8,6 +8,8 @@ A new catalog item often lacks a learned ID embedding. A safe ranking path must 
 
 Use content and taxonomy attributes, an unknown embedding, or a versioned online metadata lookup. Feature hashing bounds vocabulary but does not create semantic similarity. Set deadlines and fallbacks for the online path.
 
+Reserve and train taxonomy unknown vectors before deployment. A new serving-only category token has no learned meaning, and an unseen taxonomy value still needs a valid global fallback. Pin that mapping with the model revision.
+
 ## Example
 
 A new film can use genre and description features before any interactions. A category unknown vector avoids a crash, but cannot distinguish two films in that category; a failed metadata store needs a measured fallback.

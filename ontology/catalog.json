@@ -2005,7 +2005,14 @@
         "neural-network": "The stated objective requires Neural network: the complete explanation applies it in this mechanism: Post-training quantization (PTQ) converts an already trained neural-network to lower-bit weights, activations, or both without updating its learned parameters. It applies quantization after training, then accepts the conversion only if the measured task quality remains within an",
         "loss-function": "The stated objective requires Loss function: the complete explanation applies it in this mechanism: Post-training quantization (PTQ) converts an already trained neural-network to lower-bit weights, activations, or both without updating its learned parameters. It applies quantization after training, then accepts the conversion only if the measured task quality remains within an",
         "tensor": "The stated objective requires Tensor: the complete explanation applies it in this mechanism: PTQ is an application of quantization to selected tensors in the trained network. For one group of real values $x$, choose a scale $s$, map each value to an integer code,"
-      }
+      },
+      "relations": [
+        {
+          "type": "CONTRASTS_WITH",
+          "target": "quantization-aware-training",
+          "reason": "Conversion after training differs from optimization under simulated low-bit numerics; either can use weight-only or joint scope."
+        }
+      ]
     },
     "posterior-consistency": {
       "prerequisiteReasons": {
@@ -5929,6 +5936,50 @@
       "prerequisiteReasons": {
         "dataset-lineage": "Dataset lineage explains the relation between fixed input versions and transformation runs.",
         "hash-map": "Content-addressed storage requires a key-to-artifact lookup distinct from a filename."
+      }
+    },
+    "straight-through-estimator": {
+      "aliases": [
+        "STE"
+      ],
+      "objective": "Distinguish a hard forward operation from its chosen approximate backward signal.",
+      "prerequisiteReasons": {
+        "gradient-descent": "Updates use the substituted learning signal to change retained trainable parameters.",
+        "derivative": "The zero or undefined derivative of the discrete forward rule motivates a substitute."
+      }
+    },
+    "quantization-aware-training": {
+      "aliases": [
+        "QAT"
+      ],
+      "objective": "Understand simulated low-bit forward numerics, approximate training gradients and deployment conversion.",
+      "prerequisiteReasons": {
+        "quantization": "Defines the code grid, scaling, rounding and reconstructed forward values.",
+        "neural-network": "Defines the trained layer computations whose numerical boundaries are simulated.",
+        "straight-through-estimator": "Explains how learning can proceed through the non-differentiable rounding boundary."
+      }
+    },
+    "training-window-selection": {
+      "aliases": [],
+      "objective": "Choose historical training extent separately from cadence using eligible time-ordered evidence.",
+      "prerequisiteReasons": {
+        "temporal-data-leakage": "Training examples and preprocessing must respect information availability at each cutoff.",
+        "measurement": "Window decisions compare observed quality, coverage and cost on matched future periods."
+      }
+    },
+    "model-interpretability": {
+      "aliases": [],
+      "objective": "Evaluate understandable model behavior for a declared audience, task and scope.",
+      "prerequisiteReasons": {
+        "measurement": "Faithfulness and audience usefulness require observable comparisons rather than untested explanation preference."
+      }
+    },
+    "cold-start-item-serving": {
+      "prerequisiteReasons": {
+        "feature-hashing": "Bounds open ID representations without implying semantic similarity.",
+        "ml-system-freshness": "Metadata age and latency deadlines determine current serving usefulness.",
+        "classifier-serving-contract": "Model and category mapping must be deployed consistently.",
+        "embedding": "Learned fallback vectors need actual training support; allocating an index alone does not learn one."
       }
     }
   }

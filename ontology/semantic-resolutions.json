@@ -5527,20 +5527,6 @@
       "reason": "Overview is supporting explanation for the canonical pgvector objective, not a separately learnable entity."
     },
     {
-      "candidateKey": "cand-a2c33d2b2845f3e0aba0",
-      "sourceId": "post-training-quantization",
-      "contentHash": "d7c8df0145959e0cf11bebd837f1f6ceb7f21a5ea30286c5eb5a195617789ab1",
-      "decision": "retain",
-      "reason": "Worked instance is supporting explanation for the canonical Post-Training Quantization objective, not a separately learnable entity."
-    },
-    {
-      "candidateKey": "cand-a2c4a15cf7866089cc30",
-      "sourceId": "post-training-quantization",
-      "contentHash": "86938aefd314fd2c03011b7205f7796c7e70ab241fc3725e96321e6ee6c37b0e",
-      "decision": "retain",
-      "reason": "Diagnostics and alternatives is supporting explanation for the canonical Post-Training Quantization objective, not a separately learnable entity."
-    },
-    {
       "candidateKey": "cand-a2e2acce72f3732bc2f4",
       "sourceId": "swap",
       "contentHash": "5eaea76618e5cc104b43f0e375ef7b0665c79d17083425b5e8518cb638667c04",
@@ -9518,13 +9504,6 @@
       "reason": "The current overview explains graph-backed agent recall, temporal updates, and the identity-resolution failure mode within the graph-memory objective. The identity caveat corrects the mechanism description; it is not an independently authored entity."
     },
     {
-      "candidateKey": "cand-3bc387fe866bd01cbfbb",
-      "sourceId": "post-training-quantization",
-      "contentHash": "c568e8650ac0026ba40169e920deeafa4ca037cffc665e3ea3b3bdb96f581538",
-      "decision": "retain",
-      "reason": "Matched baseline evaluation, target-kernel support, resource metrics, and quality tolerances are the acceptance procedure for the existing PTQ objective, not a separate entity."
-    },
-    {
       "candidateKey": "cand-5c8906c9a7944de22b2a",
       "sourceId": "streaming-voice-agent-pipeline",
       "contentHash": "42e0c043e827afb055b85b9e81cf9db9d1b3dadcfc6a5ee07e4582ac76ba5a19",
@@ -9537,14 +9516,6 @@
       "contentHash": "c60c2703f1de15695a42fe4cb851461ea92d9cff77efaf2ac5a84ec9f7b66ab2",
       "decision": "retain",
       "reason": "The current explanation derives the frozen-base low-rank update from low-rank factorization and fine-tuning, with attention projection placement. It explains the canonical LoRA entity rather than adding another learning objective."
-    },
-    {
-      "candidateKey": "cand-794454b4b684c012ca30",
-      "sourceId": "post-training-quantization",
-      "contentHash": "79bd84cd4f82e4e95db27b10236f2d4e712807fa698ddf3aa33163670a9d0c74",
-      "decision": "resolve",
-      "reason": "This paragraph identifies teacher-guided parameter updates as the knowledge-distillation alternative after PTQ, distinguishing training from fixed-weight conversion. Resolve the alternative to the existing knowledge-distillation entity.",
-      "targetId": "knowledge-distillation"
     },
     {
       "candidateKey": "cand-8dbad93423e717f1ece2",
@@ -13066,13 +13037,6 @@
       "contentHash": "359500b4c5d9ace7329962d7b803f7ab9e00dca34c3feb77e78f801ec9dd87d5",
       "decision": "retain",
       "reason": "The single objective is measured resource-constrained team-size selection. Task accounting and constrained model selection are prerequisite concepts, while team size and budget feasibility are separately tracked evidence candidates for this one selection procedure. Demonstrates the objective with original concrete values and stated limits."
-    },
-    {
-      "candidateKey": "cand-f1ae27bcea1fdd68720b",
-      "sourceId": "post-training-quantization",
-      "contentHash": "4b5d62a839066a4e1e95fc22b3d54bd9a5e106b1a1c7bb37ca733cd291309e92",
-      "decision": "retain",
-      "reason": "The canonical objective is accepted conversion of a trained network. Calibration and held-out acceptance are distinct evidence boundaries within that conversion procedure; named algorithms already have their own canonical entities. Separates range selection from held-out deployment acceptance and weight error from output error."
     },
     {
       "candidateKey": "cand-797cfd9a7325c94ce2d2",
@@ -20605,6 +20569,195 @@
       "contentHash": "622574be88ab47c3168fd85e21c082418f9db81031b226856edc90257a0c3e52",
       "decision": "retain",
       "reason": "Checks, counterexamples and failure limits support the same learning objective. Reviewed objective: bit layout, range and resolution separate from total-memory and speed claims."
+    },
+    {
+      "candidateKey": "cand-cc52da42a4c23aa44a52",
+      "sourceId": "straight-through-estimator",
+      "contentHash": "306ae2d3b7a54e4edc5211a1af207d75a3f7c8ff09119bc5832ad86bf8a37464",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its information boundary."
+    },
+    {
+      "candidateKey": "cand-b736521295fa3c01a2b1",
+      "sourceId": "straight-through-estimator",
+      "contentHash": "97592c5a5e068065d8df42399166da7d953b3317001ff3048e41dad4b7fbbb61",
+      "decision": "retain",
+      "reason": "Derives the owning mechanism using declared foundations; it is not an independently named new objective."
+    },
+    {
+      "candidateKey": "cand-7b2d16c6687d5a4743ed",
+      "sourceId": "straight-through-estimator",
+      "contentHash": "ed539bcfc7fcbdf1dabc29c0147aea4c154392c904fa8cdc9db31e3679494c92",
+      "decision": "retain",
+      "reason": "The explicitly invented numerical or rule instance demonstrates the owning mechanism, not a new entity."
+    },
+    {
+      "candidateKey": "cand-34be3058ec81226810c2",
+      "sourceId": "straight-through-estimator",
+      "contentHash": "5c0a51b71532d45cf9593fdc4d65ab4d502eb956cbc060baef2c24af65a1dc98",
+      "decision": "retain",
+      "reason": "Tests distinguish the intended surrogate from exact derivatives and qualify the same estimator objective."
+    },
+    {
+      "candidateKey": "cand-9eed2a7bac3cc0e6d052",
+      "sourceId": "straight-through-estimator",
+      "contentHash": "db8aa2bae05b8c6d97a48a1083d57d9d2390a7aef12015e8d78ac795e2847105",
+      "decision": "retain",
+      "reason": "A comprehension question restates the owning boundary; it is not a concept entity."
+    },
+    {
+      "candidateKey": "cand-a0f805e3cca109d777a7",
+      "sourceId": "quantization-aware-training",
+      "contentHash": "d9dc3ad5452ae7e299917bcae119c8b0cd88630336e61150f7bf5c690340bc45",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its information boundary."
+    },
+    {
+      "candidateKey": "cand-1e6b11263b62d6a4ee0a",
+      "sourceId": "quantization-aware-training",
+      "contentHash": "150c164d12ef9df021bb4678c63835f38637c79d6f10004b85e240ef2af405f8",
+      "decision": "retain",
+      "reason": "Derives the owning mechanism using declared foundations; it is not an independently named new objective."
+    },
+    {
+      "candidateKey": "cand-9e68aa91ffd1ae63267d",
+      "sourceId": "quantization-aware-training",
+      "contentHash": "a22c5b0fa4a244981899948bafddd4c8ab8c74e761cc9cad47a904f93927a5ad",
+      "decision": "retain",
+      "reason": "The explicitly invented numerical or rule instance demonstrates the owning mechanism, not a new entity."
+    },
+    {
+      "candidateKey": "cand-da60ba39c18f6fd202d2",
+      "sourceId": "quantization-aware-training",
+      "contentHash": "c282d854a64c86caf3b1976d63cb69811b2a45c58e32d1530115cf92e042c433",
+      "decision": "retain",
+      "reason": "Simulation/conversion comparisons and costs qualify the same QAT objective; alternatives are not new entities here."
+    },
+    {
+      "candidateKey": "cand-f9b3027a1d23e8bf0edb",
+      "sourceId": "quantization-aware-training",
+      "contentHash": "673efeb6ee5f8d5b0015e879da72ce87ca4b431184687c86e8070f3bba9faf95",
+      "decision": "retain",
+      "reason": "A comprehension question restates the owning boundary; it is not a concept entity."
+    },
+    {
+      "candidateKey": "cand-f03c3cadb75f1858a022",
+      "sourceId": "training-window-selection",
+      "contentHash": "39ee00163028e2f000e012d513e2cce0ae8dc3e4635bb5e044a6e9f17bf74266",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its information boundary."
+    },
+    {
+      "candidateKey": "cand-1e1983e01d14ca538ba2",
+      "sourceId": "training-window-selection",
+      "contentHash": "9ac56ed8cf43f48443d4dcda982d0f80c035a7b8df206f60000c838abd6dff86",
+      "decision": "retain",
+      "reason": "Derives the owning mechanism using declared foundations; it is not an independently named new objective."
+    },
+    {
+      "candidateKey": "cand-73280450721f7afd8fa3",
+      "sourceId": "training-window-selection",
+      "contentHash": "a77a15cc86a54d205a1baeec25f2c1ac870e99edb38b35fcd36f3ec2a688de16",
+      "decision": "retain",
+      "reason": "The explicitly invented numerical or rule instance demonstrates the owning mechanism, not a new entity."
+    },
+    {
+      "candidateKey": "cand-22b04684ca4cc4b6be95",
+      "sourceId": "training-window-selection",
+      "contentHash": "92b4bee0630878e34dfa464467757b8f82fad3f23e1e00ee80df3268ffb01280",
+      "decision": "retain",
+      "reason": "Window/cadence/serving distinctions and chronological tests support the same history-selection objective."
+    },
+    {
+      "candidateKey": "cand-9597e6e76f5477196816",
+      "sourceId": "training-window-selection",
+      "contentHash": "45fea5b1df63da7f3011ac26c95d459ed559a4eef45e45a863728d442e71f492",
+      "decision": "retain",
+      "reason": "A comprehension question restates the owning boundary; it is not a concept entity."
+    },
+    {
+      "candidateKey": "cand-0768a0144118ac0b448b",
+      "sourceId": "model-interpretability",
+      "contentHash": "d753dcbe104dfd91ae876a3feabedb1abb0a8095b4a2579206111e464f5ea147",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its information boundary."
+    },
+    {
+      "candidateKey": "cand-5374bb9ec4545158bb65",
+      "sourceId": "model-interpretability",
+      "contentHash": "cd77be0bcf61cf3aff1d838f4b3b993f1166740896e6c313d9585ef07fac7519",
+      "decision": "retain",
+      "reason": "Derives the owning mechanism using declared foundations; it is not an independently named new objective."
+    },
+    {
+      "candidateKey": "cand-97ce895149e5358a41cb",
+      "sourceId": "model-interpretability",
+      "contentHash": "e6ebe137bc4b98457229407a29e33350e2c5ea1a3d0ca64273d35bb67bb55a55",
+      "decision": "retain",
+      "reason": "The explicitly invented numerical or rule instance demonstrates the owning mechanism, not a new entity."
+    },
+    {
+      "candidateKey": "cand-d083fcc8424f65176c5a",
+      "sourceId": "model-interpretability",
+      "contentHash": "0219306a3501f1cddb8268a9671a7a8259dbdb30555967ea5599aa41b33a18c4",
+      "decision": "retain",
+      "reason": "Faithfulness, usefulness and the primary evaluation taxonomy operationalize the owning broad interpretability objective; local attribution remains a separate existing method."
+    },
+    {
+      "candidateKey": "cand-11978d87add3f832107a",
+      "sourceId": "model-interpretability",
+      "contentHash": "a3aa34217ff66c8470a00672af6af49a00ae1746df2ac546c3584321723b3abe",
+      "decision": "retain",
+      "reason": "A comprehension question restates the owning boundary; it is not a concept entity."
+    },
+    {
+      "candidateKey": "cand-df8d4960b3fec83b0c7d",
+      "sourceId": "post-training-quantization",
+      "contentHash": "2c800c6dd42705feb1fa223de8a53ad75837531b0154c1e074c09e353e67ad32",
+      "decision": "retain",
+      "reason": "The two independently reviewed scope choices expand the existing PTQ scope-selection explanation, with distinct error terms and a matched numerical comparison; this is not deduplication against the narrower W4A16 implementation or SmoothQuant method."
+    },
+    {
+      "candidateKey": "cand-ed39408b1b02c0741ce6",
+      "sourceId": "post-training-quantization",
+      "contentHash": "d7c8df0145959e0cf11bebd837f1f6ceb7f21a5ea30286c5eb5a195617789ab1",
+      "decision": "retain",
+      "reason": "An unchanged local quantization example supports the PTQ conversion objective; its candidate key moved when an earlier section was inserted."
+    },
+    {
+      "candidateKey": "cand-98e64bff32ad0221a01b",
+      "sourceId": "post-training-quantization",
+      "contentHash": "86938aefd314fd2c03011b7205f7796c7e70ab241fc3725e96321e6ee6c37b0e",
+      "decision": "retain",
+      "reason": "Diagnostic ablations support the PTQ acceptance decision and do not establish another entity; its ordinal moved after insertion."
+    },
+    {
+      "candidateKey": "cand-51571b605d198c796bd8",
+      "sourceId": "post-training-quantization",
+      "contentHash": "c568e8650ac0026ba40169e920deeafa4ca037cffc665e3ea3b3bdb96f581538",
+      "decision": "retain",
+      "reason": "Quality, executable-kernel and runtime measurements support the same PTQ deployment objective; its ordinal moved."
+    },
+    {
+      "candidateKey": "cand-0c458fc36556dba1ee19",
+      "sourceId": "post-training-quantization",
+      "contentHash": "79bd84cd4f82e4e95db27b10236f2d4e712807fa698ddf3aa33163670a9d0c74",
+      "decision": "retain",
+      "reason": "The existing paragraph contrasts a separate training remedy with pure PTQ; it is contextual scope qualification, not a new concept created by this edit."
+    },
+    {
+      "candidateKey": "cand-42071064812af2738a90",
+      "sourceId": "post-training-quantization",
+      "contentHash": "4b5d62a839066a4e1e95fc22b3d54bd9a5e106b1a1c7bb37ca733cd291309e92",
+      "decision": "retain",
+      "reason": "The existing calibration-versus-held-out boundary and newly cited primary operand contracts support conversion acceptance; not a distinct entity added by this source-list change."
+    },
+    {
+      "candidateKey": "cand-a0c5f1b5b84e3ac963b9",
+      "sourceId": "cold-start-item-serving",
+      "contentHash": "bf24e5bdf9281890996f16171b2ccae6c6d8cc18e6ad31cd619b12792fb3c7aa",
+      "decision": "retain",
+      "reason": "The summary and complete serving mechanism explain cold-start fallback design; the added training-support condition and embedding edge refine that same objective."
     }
   ]
 }

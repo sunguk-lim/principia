@@ -5981,6 +5981,97 @@
         "classifier-serving-contract": "Model and category mapping must be deployed consistently.",
         "embedding": "Learned fallback vectors need actual training support; allocating an index alone does not learn one."
       }
+    },
+    "agent-computer-interface": {
+      "objective": "Design model-facing action and observation contracts and evaluate their effects separately from model capability and runtime authority.",
+      "prerequisiteReasons": {
+        "agent-execution-harness": "Defines the runtime controls within which model-facing actions and observations operate."
+      },
+      "aliases": [
+        "ACI"
+      ]
+    },
+    "parametric-memory-model": {
+      "objective": "Explain separately trained corpus knowledge and its storage, query and update boundaries.",
+      "prerequisiteReasons": {
+        "synthetic-training-data": "Defines generated knowledge examples, provenance and independent checks used to train a learned memory.",
+        "retrieval-augmented-generation": "Defines query-time indexed evidence, the alternative from which parameterized memory is distinguished."
+      }
+    },
+    "cross-document-qa-synthesis": {
+      "objective": "Construct and validate training questions requiring evidence from multiple documents without identity or split leakage.",
+      "prerequisiteReasons": {
+        "synthetic-training-data": "Defines generation, filtering and independent evaluation of constructed training examples.",
+        "temporal-data-leakage": "Defines the availability-time boundary for versioned evidence and evaluation."
+      }
+    },
+    "memory-model-query-protocol": {
+      "objective": "Execute bounded clue, entity and fact-seeking stages over learned memory while preserving uncertainty.",
+      "prerequisiteReasons": {
+        "parametric-memory-model": "Defines the separately trained knowledge component being queried.",
+        "agent-verification-loop": "Defines evidence-based stage completion, bounded repair and stopping."
+      }
+    },
+    "hybrid-parametric-retrieval-memory": {
+      "objective": "Allocate knowledge and define conflict, freshness and disclosure rules across learned and retrieved paths.",
+      "prerequisiteReasons": {
+        "parametric-memory-model": "Defines learned memory and its contrast with query-time source selection.",
+        "ml-system-freshness": "Defines source, ingestion and deployed-version age for updates.",
+        "retrieved-policy-authority": "Defines why applicable approved evidence, rather than confidence or recency alone, governs conflict resolution."
+      }
+    },
+    "session-model-affinity": {
+      "objective": "Preserve a validated model choice over a task session without confusing routing state with provider cache state.",
+      "prerequisiteReasons": {
+        "adaptive-model-effort-routing": "Defines the eligible initial model selection and its switching costs.",
+        "agent-session-state": "Defines persistent task history and tool-result continuity separately from routing state.",
+        "prompt-caching": "Defines the eligible provider prefix-cache behavior that pinning may help but cannot guarantee."
+      }
+    },
+    "react-agent-loop": {
+      "objective": "Explain how interleaved external observations alter subsequent model actions under an application-owned contract.",
+      "prerequisiteReasons": {
+        "agent-execution-harness": "Defines validated model/tool handoffs, observations, budgets and permissions around the interleaved loop."
+      },
+      "aliases": [
+        "ReAct",
+        "Reasoning and Acting"
+      ]
+    },
+    "agent-task-planning": {
+      "objective": "Choose and revise dependent subgoals from observed outcomes rather than equating a plan artifact with completion.",
+      "prerequisiteReasons": {
+        "agent-plan-artifact": "Defines the external representation of intended steps and checks.",
+        "agent-workflow-graph": "Defines explicit permitted transitions and dependency-controlled execution.",
+        "agent-verification-loop": "Defines how observed outcomes cause completion, repair or replanning."
+      }
+    },
+    "attention-time-series-classification": {
+      "objective": "Encode observed time steps with attention and aggregate valid positions for a sequence label under order and split constraints.",
+      "prerequisiteReasons": {
+        "transformer-attention": "Defines query/key/value mixing across sequence positions.",
+        "neural-network": "Defines learned feature transformations and the final classification map.",
+        "temporal-data-leakage": "Defines time/subject availability boundaries for normalization and window splits.",
+        "positional-encoding": "Defines explicit order information needed when a task depends on temporal arrangement."
+      }
+    },
+    "agent-edit-interface": {
+      "objective": "Apply uniquely targeted file changes with contextual feedback, transactional checks and protected base-version validation.",
+      "prerequisiteReasons": {
+        "tool-call-execution-contract": "Defines application-owned execution, input validation and explicit action results.",
+        "agent-execution-harness": "Defines the permission, state and recovery controls around file mutation.",
+        "measurement": "Defines controlled interface comparisons and failure metrics.",
+        "optimistic-concurrency-control": "Defines why the base validation and publication must protect one revision against intervening writers."
+      }
+    },
+    "adaptive-model-effort-routing": {
+      "objective": "Separate learned request classification, hard eligibility and cost-quality selection while handling uncertain decisions.",
+      "prerequisiteReasons": {
+        "decision-score-action-gate": "Defines validation and policy treatment of uncertain routing outputs.",
+        "inference-cost-break-even": "Defines effective workload cost rather than nominal token-price comparisons.",
+        "prefix-caching": "Defines compatible state reuse and the cost lost on switches.",
+        "latency-percentile": "Defines distributional latency constraints for an eligible deployment."
+      }
     }
   }
 }

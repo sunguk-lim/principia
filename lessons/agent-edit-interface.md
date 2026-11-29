@@ -17,3 +17,8 @@ A configuration contains `retries = 3` twice. A replacement request targeting on
 ## Check your understanding
 
 **Question:** Why reject a non-unique replacement? **Answer:** Because applying it would leave the target ambiguous; rejection preserves the file and gives the agent actionable feedback.
+
+
+## Boundary check
+
+A numeric span needs a current file revision and context outside its boundaries. Stage a candidate, run bounded syntax/lint checks and publish only after protected base-version validation. On rejection, preserve the original and return diagnostics with refreshed surrounding lines. Distinguish inherited failures and unavailable checks from newly invalid syntax. A post-edit report cannot retroactively prevent a mutation, and passing syntax is not behavioral correctness.

@@ -19,3 +19,8 @@ A support workflow contains short classification turns and occasional hard debug
 ## Error-path check
 
 A router returning a parseable but ineligible model has not produced an authorized choice. Validate model membership and effort tier before dispatch. On timeout or invalid output, stop or use a separately declared eligible fallback; never silently relax mandatory processing, tool or resource constraints. Test that injected router failures cause no unauthorized downstream model request. Failing closed is an explicit policy, not an assumption that another router will rescue the request.
+
+
+## Classification check
+
+A learned router can infer domain and action without proving a candidate meets the task. Filter eligibility independently, then apply the declared selection policy. Evaluate confusion and uncertainty on held-out and shifted requests, including classifier overhead and failed calls; preference alignment and nominal model price are not task-success guarantees.

@@ -4,11 +4,11 @@ title: Agent Edit Interface
 summary: An agent edit interface turns a proposed file change into a validated, uniquely targeted, reviewable filesystem mutation with explicit failure results.
 type: concept
 tags: [ml/agents]
-prereqs: [tool-call-execution-contract, agent-execution-harness, measurement]
-sources: [https://git-scm.com/docs/git-apply, https://developers.openai.com/api/docs/guides/function-calling]
+prereqs: [tool-call-execution-contract, agent-execution-harness, measurement, optimistic-concurrency-control]
+sources: [https://swe-agent.com/latest/background/aci/, https://git-scm.com/docs/git-apply, https://developers.openai.com/api/docs/guides/function-calling]
 status: explained
 created: 2026-10-11
-updated: 2026-10-11
+updated: 2026-11-30
 ---
 
 # Agent Edit Interface
@@ -29,13 +29,26 @@ Suppose `retries = 3` occurs in both development and production settings. A requ
 
 Compare structured replacement, contextual patching, and shell editing on the same model, repository tasks, and time budget. With [[measurement]], record failed or ambiguous applications, unintended file changes, valid final patches, test outcomes, repair attempts, latency, and cost. Training-format familiarity may affect results, but that is a separate held-out harness-transfer question, not a property proved by any one edit failure.
 
+## Boundary context and transactional validation
+
+A numeric line span identifies bytes only relative to a specific file revision. Return the lines immediately outside a proposed span so the agent can see existing closing delimiters and indentation. After any edit, invalidate old coordinates or require the original revision; a unique-content anchor can reject drift, but repeated text still needs disambiguation. A viewer window is an observation policy, not a proof that the model saw every relevant dependency.
+
+A **lint-gated edit** stages a candidate against a known base, runs bounded parse or lint checks, and publishes only an accepted candidate. A failed candidate leaves the original unchanged and returns the diagnostic, current surrounding lines and current revision. A passing candidate returns the resulting diff and refreshed window. With [[optimistic-concurrency-control]], the final base-version comparison and publication must be one protected operation; checking a hash and later replacing a file without coordination still leaves a race. Keep checks on a disposable candidate from causing unrelated effects.
+
+For an invented file, the agent replaces lines 40–45 and adds a closing brace that already exists on line 46. A syntax gate can reject the duplicate and expose lines 38–48. If the original file already fails a linter, distinguish inherited failures from newly introduced ones using an explicit baseline policy; otherwise the gate can block every useful repair. Missing check dependencies are infrastructure failures, not proof that a patch is invalid.
+
+Immediate feedback localizes repair before later actions depend on broken state. It is distinct from a post-edit hook that merely reports a problem after mutation. Syntax acceptance still does not establish behavior: targeted tests and contract checks remain necessary. Test boundary omissions, stale coordinates, concurrent writers, inherited diagnostics, valid fixes and semantic regressions. Compare false rejections, escaped defects, recovery steps and total latency. SWE-agent documents edit-time lint rejection as one ACI choice; it does not establish a universal smallest fix for all coding agents.
+
 ## Prerequisites
 
 - [[tool-call-execution-contract]]
 - [[agent-execution-harness]]
 - [[measurement]]
+- [[optimistic-concurrency-control]]
 
 ## Sources
 
 - [Git `apply`](https://git-scm.com/docs/git-apply): patch validation, context, and application semantics.
 - [OpenAI function calling](https://developers.openai.com/api/docs/guides/function-calling): application-owned execution of structured tool calls.
+
+- <https://swe-agent.com/latest/background/aci/>

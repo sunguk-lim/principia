@@ -5,10 +5,10 @@ summary: Adaptive model-and-effort routing selects a model and inference budget 
 type: concept
 tags: [ml/llm/inference]
 prereqs: [decision-score-action-gate, inference-cost-break-even, prefix-caching, latency-percentile]
-sources: [https://openrouter.ai/docs/guides/routing/routers/auto-router, https://openrouter.ai/typesafe/jev-router]
+sources: [https://docs.planoai.dev/guides/llm_router.html, https://openrouter.ai/docs/guides/routing/routers/auto-router, https://openrouter.ai/typesafe/jev-router]
 status: explained
 created: 2026-10-03
-updated: 2026-11-07
+updated: 2026-11-30
 ---
 
 # Adaptive Model-and-Effort Routing
@@ -33,6 +33,14 @@ In an invented request, only models A and B satisfy a tenant's processing policy
 
 Inject timeouts, truncated responses, unknown models and stale capability records. Verify that no model request occurs before decision validation, and measure rejected requests, retry cost and fallback frequency alongside quality and latency. Preserve the same region, data-policy, tool and resource constraints in every branch. Product-specific error codes and fallback defaults should be checked against deployed documentation rather than inferred from a generic router name.
 
+## Learned request classification is not the selection policy
+
+A learned router can infer domain and requested action, then map that inference to a declared pool of eligible models. Keep classification, eligibility and optimization separate. A correct label such as “code explanation” does not prove that a cheap candidate supports the needed input or meets the quality target; nor does a preference-aligned router's training label certify task completion.
+
+For an invented request, the classifier predicts “translate” while the request also requires a structured tool response. The application first filters candidates by the required tool/schema contract, then applies its price or latency policy. If the classifier is uncertain or returns an unknown label, use a declared eligible fallback or abstain rather than guessing an unrestricted endpoint. Classifier confidence and a required success probability are not interchangeable.
+
+Evaluate domain/action confusion, ambiguous and shifted requests, multilingual input and unsupported modalities. Tune on one cohort and assess end-to-end outcomes on held-out tasks. Include classifier tokens, latency, retries and cache effects in the accounting; an extremely small router can still cost more than the calls it saves. Primary Plano documentation illustrates preference-aligned domain/action selection and separately configured candidate policies, but model versions and ranking details are implementation contracts, not universal routing laws.
+
 ## Prerequisites
 
 - [[decision-score-action-gate]]
@@ -44,3 +52,5 @@ Inject timeouts, truncated responses, unknown models and stale capability record
 
 - [OpenRouter Auto Router documentation](https://openrouter.ai/docs/guides/routing/routers/auto-router): public example of prompt-dependent model selection and cost tiers.
 - [OpenRouter Jev Router API](https://openrouter.ai/typesafe/jev-router): documented model-and-effort routing surface; product-specific claims require workload testing.
+
+- <https://docs.planoai.dev/guides/llm_router.html>

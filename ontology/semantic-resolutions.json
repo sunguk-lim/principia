@@ -20758,6 +20758,293 @@
       "contentHash": "bf24e5bdf9281890996f16171b2ccae6c6d8cc18e6ad31cd619b12792fb3c7aa",
       "decision": "retain",
       "reason": "The summary and complete serving mechanism explain cold-start fallback design; the added training-support condition and embedding edge refine that same objective."
+    },
+    {
+      "candidateKey": "cand-d3dda7c0b51c7cd9d5cb",
+      "sourceId": "agent-computer-interface",
+      "contentHash": "91e998635c75edaedc952b08c3f8fea11643f43835154fd35e6dcf8eba143af5",
+      "decision": "retain",
+      "reason": "Design model-facing action and observation contracts and evaluate their effects separately from model capability and runtime authority. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-12fb6165629286c80364",
+      "sourceId": "agent-computer-interface",
+      "contentHash": "b08656ad13b46fedfeaabd265227f6417e49b2aa94e4251a4974b5379bd20a9d",
+      "decision": "retain",
+      "reason": "Design model-facing action and observation contracts and evaluate their effects separately from model capability and runtime authority. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-a345aec54aee2832ef23",
+      "sourceId": "agent-computer-interface",
+      "contentHash": "1b0d63d0f34eb64fe7872253cc5372b8e465f93edbbf976de6fac64cb62e97d2",
+      "decision": "retain",
+      "reason": "Design model-facing action and observation contracts and evaluate their effects separately from model capability and runtime authority. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-f7d02866f81ce1a747bd",
+      "sourceId": "agent-computer-interface",
+      "contentHash": "f7d8620e01ff77c5536dd1cebd14371a733e526ccf39699f2b9b9d0f57885a98",
+      "decision": "retain",
+      "reason": "Design model-facing action and observation contracts and evaluate their effects separately from model capability and runtime authority. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-204d0626f0515298dd3b",
+      "sourceId": "session-model-affinity",
+      "contentHash": "3f059eb1c477dc9b68721a284c1ab366e3c241bb127c45c69370e058a22321fa",
+      "decision": "retain",
+      "reason": "Preserve a validated model choice over a task session without confusing routing state with provider cache state. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-41a8ad4cbe6d5d42e55a",
+      "sourceId": "session-model-affinity",
+      "contentHash": "930518b4d45b5b59549d87908299a056be8f598de7db437284583b7e2b89124f",
+      "decision": "retain",
+      "reason": "Preserve a validated model choice over a task session without confusing routing state with provider cache state. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-7fff432285d6eef18d11",
+      "sourceId": "session-model-affinity",
+      "contentHash": "a2fd2b8ed3d1333c64c688cb8f6ac3eca4478b87713d8643a14788020246fecb",
+      "decision": "retain",
+      "reason": "Preserve a validated model choice over a task session without confusing routing state with provider cache state. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-fb002743f6d9b7b56353",
+      "sourceId": "session-model-affinity",
+      "contentHash": "e0b6043d75c0b562eeea66f058d0a97b8039f4c22ff2af9f24168ea6b387fa04",
+      "decision": "retain",
+      "reason": "Preserve a validated model choice over a task session without confusing routing state with provider cache state. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-7f019ad8790c9afe3009",
+      "sourceId": "parametric-memory-model",
+      "contentHash": "8ce37cf96f4fde0f274bfab23458b0d225b2f4e7a602a1a6b5de205c266b6e4a",
+      "decision": "retain",
+      "reason": "Explain separately trained corpus knowledge and its storage, query and update boundaries. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-368c8ec7902811f8a631",
+      "sourceId": "parametric-memory-model",
+      "contentHash": "e630c6bb48ce290616c5d4eb1e944a3719ba67d6b11dbc147c5d353aa3caf043",
+      "decision": "retain",
+      "reason": "Explain separately trained corpus knowledge and its storage, query and update boundaries. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-3111276c637298e1e4d5",
+      "sourceId": "parametric-memory-model",
+      "contentHash": "73d8f277e1d812efa28a2e71bd017a5dfc4003194a64f535f307c4d26b243dd7",
+      "decision": "retain",
+      "reason": "Explain separately trained corpus knowledge and its storage, query and update boundaries. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-1eaf2bc6514481902cdf",
+      "sourceId": "parametric-memory-model",
+      "contentHash": "f752b6e85bed75faf81629d0ecf4e02f5aac18edb4688efb61270cbd7b6086de",
+      "decision": "retain",
+      "reason": "Explain separately trained corpus knowledge and its storage, query and update boundaries. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-577e6addb0430685ef91",
+      "sourceId": "adaptive-model-effort-routing",
+      "contentHash": "4b79c2c7f0a9bd799ff734add59e73998d5c8ce0adb54e773a8d996a4d381a2a",
+      "decision": "retain",
+      "reason": "Separate learned request classification, hard eligibility and cost-quality selection while handling uncertain decisions. Separates inference labels from eligibility and optimization within the existing adaptive routing decision; no separate classifier entity is introduced by the illustrative product."
+    },
+    {
+      "candidateKey": "cand-a4eb27ea1ae113faf945",
+      "sourceId": "agent-task-planning",
+      "contentHash": "df7de006a1abf7701fce495d491369926be9ec2747434e6ff6250ae640366829",
+      "decision": "retain",
+      "reason": "Choose and revise dependent subgoals from observed outcomes rather than equating a plan artifact with completion. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-0a996cf4f668e1720310",
+      "sourceId": "agent-task-planning",
+      "contentHash": "ff02df982fdc53ac0240fd8c6884778389f83a8d0ef214cd7fccecc041b6dd49",
+      "decision": "retain",
+      "reason": "Choose and revise dependent subgoals from observed outcomes rather than equating a plan artifact with completion. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-ca560c3dc92451695737",
+      "sourceId": "agent-task-planning",
+      "contentHash": "09747b2f48154e53d84e4dd46c4e0f5e7978862f205f7765595db349de80e01a",
+      "decision": "retain",
+      "reason": "Choose and revise dependent subgoals from observed outcomes rather than equating a plan artifact with completion. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-5874c85b4913925dfbe4",
+      "sourceId": "agent-task-planning",
+      "contentHash": "71bb8a228b09c0e7cb59f0aecec28b058c8d8f6c5f654f59fcdce537413caaf5",
+      "decision": "retain",
+      "reason": "Choose and revise dependent subgoals from observed outcomes rather than equating a plan artifact with completion. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-bc9a562a05fa3d9fc2b4",
+      "sourceId": "cross-document-qa-synthesis",
+      "contentHash": "132eff94ba4cc30b51eba29ea652b5dca5e7a393a4dab552fa389d21e2cbd86a",
+      "decision": "retain",
+      "reason": "Construct and validate training questions requiring evidence from multiple documents without identity or split leakage. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-d4891e4ea209a4d540a4",
+      "sourceId": "cross-document-qa-synthesis",
+      "contentHash": "47e5bec2179b623c283f1bf2a66a461fe6bf8833396b717bf0952b8dddffc140",
+      "decision": "retain",
+      "reason": "Construct and validate training questions requiring evidence from multiple documents without identity or split leakage. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-4ce5d57a807ec6b97663",
+      "sourceId": "cross-document-qa-synthesis",
+      "contentHash": "14c59b73b57ebabdf9ab08a665b2faf022d7ee59dbebf04c08cf54b397ae7893",
+      "decision": "retain",
+      "reason": "Construct and validate training questions requiring evidence from multiple documents without identity or split leakage. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-351c7273c22fc3ed4f0a",
+      "sourceId": "cross-document-qa-synthesis",
+      "contentHash": "0b38121a50eff2b9679c5cd82fcfb4affcf3143032583da68df00b246b9888ea",
+      "decision": "retain",
+      "reason": "Construct and validate training questions requiring evidence from multiple documents without identity or split leakage. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-bab994e53a38fc687d55",
+      "sourceId": "attention-time-series-classification",
+      "contentHash": "f2fb6c97e959143e7b5f199a3270abfd1b96a2570402ce646d8f887ea71564c5",
+      "decision": "retain",
+      "reason": "Encode observed time steps with attention and aggregate valid positions for a sequence label under order and split constraints. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-1a7a99fcbcd2ecb55bb1",
+      "sourceId": "attention-time-series-classification",
+      "contentHash": "c4ee2ed564e55046e821e3f983a4b7457324e37ed65101fb03ed1764576bb473",
+      "decision": "retain",
+      "reason": "Encode observed time steps with attention and aggregate valid positions for a sequence label under order and split constraints. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-75343e87be5ccfdabc7f",
+      "sourceId": "attention-time-series-classification",
+      "contentHash": "4429c4513ad5b67ebe1b3bfc06adc66ec34db7bc7ea1ea6a3742b577400618fb",
+      "decision": "retain",
+      "reason": "Encode observed time steps with attention and aggregate valid positions for a sequence label under order and split constraints. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-1df6283caaf7fa25f4e2",
+      "sourceId": "attention-time-series-classification",
+      "contentHash": "54048b8b6b0c7f91424c3ebe96ec81085ecc2c89f65b0617bb1b2ac1afd921bd",
+      "decision": "retain",
+      "reason": "Encode observed time steps with attention and aggregate valid positions for a sequence label under order and split constraints. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-3cd1091213d0c810ac0d",
+      "sourceId": "react-agent-loop",
+      "contentHash": "121be683fd5023c9bde07f5fb4127ce26c2229ee73353b31019a6278a96f8d78",
+      "decision": "retain",
+      "reason": "Explain how interleaved external observations alter subsequent model actions under an application-owned contract. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-26e77bd82c5cccad04e9",
+      "sourceId": "react-agent-loop",
+      "contentHash": "2e03db089e332bc594ccc05608386ade0737ab0ac333a639857ba5bca3d11257",
+      "decision": "retain",
+      "reason": "Explain how interleaved external observations alter subsequent model actions under an application-owned contract. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-deaeb0fb22de0d378c5a",
+      "sourceId": "react-agent-loop",
+      "contentHash": "658b179cc739c8d42c04e02376115e084103b8b21bb9eb1de4a11cdb1f25e020",
+      "decision": "retain",
+      "reason": "Explain how interleaved external observations alter subsequent model actions under an application-owned contract. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-9ffb7afe8ad2defb2fb1",
+      "sourceId": "react-agent-loop",
+      "contentHash": "0dffc50cc96ff3040ce5c6406fca93704d26fd062d13a537e7e88ac74af4ae35",
+      "decision": "retain",
+      "reason": "Explain how interleaved external observations alter subsequent model actions under an application-owned contract. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-b378693606745cea2050",
+      "sourceId": "agent-edit-interface",
+      "contentHash": "4e17714465465d16d9bf364fcea1a74b21dc8811f024fd75866f0afb8f799f12",
+      "decision": "retain",
+      "reason": "Apply uniquely targeted file changes with contextual feedback, transactional checks and protected base-version validation. Preserves the existing interface summary and its action/result boundary, not a new entity."
+    },
+    {
+      "candidateKey": "cand-373ac57e641c10c8f827",
+      "sourceId": "agent-edit-interface",
+      "contentHash": "b2c3763b00ca7b14ef4e7ec863afd685658e02ae47a32428669a47df9ff0dc59",
+      "decision": "retain",
+      "reason": "Apply uniquely targeted file changes with contextual feedback, transactional checks and protected base-version validation. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-9f2df5e33e8fc4f6a62b",
+      "sourceId": "agent-edit-interface",
+      "contentHash": "c396ab89971c731f074a76fdc9717703600d79390f763b916d0a1985404bb00e",
+      "decision": "retain",
+      "reason": "Apply uniquely targeted file changes with contextual feedback, transactional checks and protected base-version validation. Ambiguous replacement and matched comparisons demonstrate the existing edit-interface contract."
+    },
+    {
+      "candidateKey": "cand-9e64c1136ffbfea3eb44",
+      "sourceId": "agent-edit-interface",
+      "contentHash": "2c01963e3b32c8bd5483e6144c3eb0fe73435ae83af8c229e789d8dbbfcf1b76",
+      "decision": "retain",
+      "reason": "Apply uniquely targeted file changes with contextual feedback, transactional checks and protected base-version validation. Boundary observations, staged checks and failure feedback define acceptance behavior of the same file-edit interface; concurrency is grounded in its own existing prerequisite."
+    },
+    {
+      "candidateKey": "cand-ccbf8aae97bb57387cab",
+      "sourceId": "memory-model-query-protocol",
+      "contentHash": "552a428e0ef5b9b3e2ad1cfc92bb29f3e4fef84e5092fe0b34a90194ccc04e79",
+      "decision": "retain",
+      "reason": "Execute bounded clue, entity and fact-seeking stages over learned memory while preserving uncertainty. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-67ad99394744a7dba9a4",
+      "sourceId": "memory-model-query-protocol",
+      "contentHash": "bd5ffa6dc76a5d107d5d05abeae8ea8f62169a6fe05215767847ae48ee396cdc",
+      "decision": "retain",
+      "reason": "Execute bounded clue, entity and fact-seeking stages over learned memory while preserving uncertainty. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-9eb0eb3d99e64b809c1b",
+      "sourceId": "memory-model-query-protocol",
+      "contentHash": "51a39474d1d721fe2cd58a333683b44551d52af457bb3e3b092930d9a5049c86",
+      "decision": "retain",
+      "reason": "Execute bounded clue, entity and fact-seeking stages over learned memory while preserving uncertainty. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-588f8f6e64233bbfa1d3",
+      "sourceId": "memory-model-query-protocol",
+      "contentHash": "49f37c0f3472e7d93dc61d52b43e1081d8d15ba21e32dfa00ade36df4811abb9",
+      "decision": "retain",
+      "reason": "Execute bounded clue, entity and fact-seeking stages over learned memory while preserving uncertainty. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-34aa375bfd07dd4a5889",
+      "sourceId": "hybrid-parametric-retrieval-memory",
+      "contentHash": "d01db5ed5fdcf219456ef9cbc6d7bc8e456fefcaeeaf7c79f0b0db5cccb3b43e",
+      "decision": "retain",
+      "reason": "Allocate knowledge and define conflict, freshness and disclosure rules across learned and retrieved paths. Defines the owning concept and distinguishes its objective from adjacent storage, interface or control mechanisms."
+    },
+    {
+      "candidateKey": "cand-2d3e581f64b412273e0f",
+      "sourceId": "hybrid-parametric-retrieval-memory",
+      "contentHash": "7e2fee78a0ccc0ece897db3cdf839cb32b4d4bb9ff55394130715a91d7711ec8",
+      "decision": "retain",
+      "reason": "Allocate knowledge and define conflict, freshness and disclosure rules across learned and retrieved paths. Explains the owning mechanism through declared prerequisites; its steps support one named objective rather than each creating an entity."
+    },
+    {
+      "candidateKey": "cand-4f6335420edba94925c7",
+      "sourceId": "hybrid-parametric-retrieval-memory",
+      "contentHash": "18bd237278980bc23bfe6b8c0e6989da6a27108cc893ba13c6b93488be74717d",
+      "decision": "retain",
+      "reason": "Allocate knowledge and define conflict, freshness and disclosure rules across learned and retrieved paths. The invented example traces the owning mechanism and its failure boundary; it is not another independently named concept."
+    },
+    {
+      "candidateKey": "cand-51ee36e41d69755321a2",
+      "sourceId": "hybrid-parametric-retrieval-memory",
+      "contentHash": "746b1ef040eb2c38d525d5fb93a9e54c0783c84f32aebaa854a03dd80ebe80b4",
+      "decision": "retain",
+      "reason": "Allocate knowledge and define conflict, freshness and disclosure rules across learned and retrieved paths. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
     }
   ]
 }

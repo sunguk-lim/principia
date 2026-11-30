@@ -6072,6 +6072,76 @@
         "prefix-caching": "Defines compatible state reuse and the cost lost on switches.",
         "latency-percentile": "Defines distributional latency constraints for an eligible deployment."
       }
+    },
+    "llm-program-signature": {
+      "objective": "Separate an LLM module’s interface from its adjustable prompt and evaluate structural and semantic correctness separately.",
+      "aliases": [
+        "DSPy signature",
+        "Prompted module signature"
+      ],
+      "prerequisiteReasons": {
+        "in-context-learning": "Explains how inputs, instructions and examples condition a fixed model, which the signature organizes."
+      }
+    },
+    "prompt-program-optimization": {
+      "objective": "Explain reusable prompt-program search, its artifact, metric boundary and held-out evaluation.",
+      "aliases": [
+        "Metric-driven prompt-program optimization"
+      ],
+      "prerequisiteReasons": {
+        "llm-program-signature": "Defines the stable module interface around which prompt configurations are varied.",
+        "adaptive-validation-overfitting": "Explains selection bias from repeatedly reusing task scores.",
+        "measurement": "Grounds comparable task, quality and complete search-cost observations."
+      }
+    },
+    "bootstrapped-demonstration-search": {
+      "objective": "Explain how metric-accepted executions become demonstrations and how demonstration configurations are selected.",
+      "aliases": [
+        "BootstrapFewShotWithRandomSearch"
+      ],
+      "prerequisiteReasons": {
+        "prompt-program-optimization": "Supplies the reusable configuration search loop and its independent evaluation boundary."
+      }
+    },
+    "joint-prompt-configuration-search": {
+      "objective": "Explain interactions between instruction and demonstration choices and evaluate joint search without conflating it with isolated tuning.",
+      "aliases": [
+        "MIPROv2 configuration search"
+      ],
+      "prerequisiteReasons": {
+        "prompt-program-optimization": "Defines the configuration artifact, scored execution loop and validation boundary."
+      }
+    },
+    "nf4-codebook-quantization": {
+      "objective": "Explain NF4’s scalar lookup table, block scaling, distribution assumption and storage-versus-compute distinction.",
+      "aliases": [
+        "NormalFloat NF4 codebooks",
+        "NormalFloat 4"
+      ],
+      "prerequisiteReasons": {
+        "quantization": "Supplies finite-level encoding, reconstruction error and scale metadata.",
+        "normal-distribution": "Explains the reference density used to choose nonuniform reconstruction levels."
+      }
+    },
+    "double-quantization": {
+      "objective": "Derive quantization-scale overhead and explain the second reconstruction stage and its numerical trade-off.",
+      "aliases": [
+        "Double quantization of scale metadata",
+        "Nested quantization"
+      ],
+      "prerequisiteReasons": {
+        "quantization": "Defines shared scales and the encoding/reconstruction error to which a second quantizer is applied."
+      }
+    },
+    "asynchronous-job-reconciliation": {
+      "objective": "Track a long-running job through acceptance, status and validated ingestion while keeping retries and incomplete work explicit.",
+      "aliases": [
+        "Asynchronous extraction job reconciliation"
+      ],
+      "prerequisiteReasons": {
+        "idempotent-operation-key": "Explains the server-side contract required to suppress duplicate logical submissions.",
+        "measurement": "Separates request success, task completion, coverage and full operational cost."
+      }
     }
   }
 }

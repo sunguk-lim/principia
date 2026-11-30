@@ -18,6 +18,10 @@ If the decisive evidence requires 500 tokens, blindly truncating it to 300 can i
 
 At the next turn, the evidence or tool state may change. Rebuild the packet from current authorized observations rather than append every historical tool output forever. A cached summary is a view with a freshness obligation, not a new authority.
 
+## When to refresh
+
+Use actual serialized input size and reserved space for the next response or tool result, not a fixed iteration number. One large result can exhaust the budget early. Refresh at a recoverable boundary and retain outstanding operation identities. Test earlier triggers when measured evidence use degrades before the hard limit; a larger model does not remove required permissions or completion checks.
+
 ## Check your understanding
 
 Is moving all old messages into a summary sufficient context engineering? No. The next decision still needs current state, applicable evidence and enforced authority boundaries.

@@ -8,7 +8,7 @@ prereqs: [effective-context-utilization, agent-execution-harness, lossy-context-
 sources: [https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents]
 status: explained
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 # Context Engineering
@@ -38,6 +38,14 @@ Compare context policies on held-out tasks with no-memory and oracle-relevant-ev
 Anthropic's engineering report supplies design guidance for finite context, tools, retrieval and compaction. Its attention-budget intuition is not a quantitative law that every additional token harms every model.
 
 **Check:** Is moving all old messages into a summary sufficient context engineering? No. The next decision still needs current state, applicable evidence and enforced authority boundaries.
+
+## Budget-triggered refresh, not an iteration superstition
+
+Trigger context maintenance from the actual serialized input, the deployed model’s limit and headroom for the next response or tool result. A fixed turn number is a poor proxy: one tool call can return more tokens than many short turns. Reserve room for an incomplete operation’s exact identity and outstanding result; compact at a recoverable boundary rather than erase the evidence needed to reconcile it.
+
+For an invented 10,000-token limit, 8,800 input tokens plus a reserved 1,500-token next step exceed the budget. Refresh or offload before that step, even if this is only turn three. A run at turn twenty with 3,000 input tokens does not face the same capacity constraint. These are accounting examples, not recommended thresholds. Choose a lower refresh threshold when measured evidence-use performance degrades before the hard limit, and test that policy rather than infer a universal psychological cause.
+
+Compare capacity-triggered, performance-triggered and no-refresh controls on the same long-horizon tasks and model version. Measure evidence recall after refresh, successful recovery, repeated work, premature completion, tokens and wall time. Reevaluate model-specific heuristics after an upgrade, while retaining externally required permissions and completion checks. More capability does not remove a finite context limit or an environmental invariant.
 
 ## Prerequisites
 

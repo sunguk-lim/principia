@@ -21045,6 +21045,209 @@
       "contentHash": "746b1ef040eb2c38d525d5fb93a9e54c0783c84f32aebaa854a03dd80ebe80b4",
       "decision": "retain",
       "reason": "Allocate knowledge and define conflict, freshness and disclosure rules across learned and retrieved paths. The comprehension question and comparison criteria test the owning objective; mentioned alternatives remain comparisons."
+    },
+    {
+      "candidateKey": "cand-243be4039da57315be7a",
+      "sourceId": "asynchronous-job-reconciliation",
+      "contentHash": "6a86430ac8db8b67447321dd484caeda117179d46061eea9ea3e5794ec6f3599",
+      "decision": "retain",
+      "reason": "Defines the canonical concept and separates it from plausible confusions. Acceptance/status/ingestion states and crash/retry evidence define one general job reconciliation objective, broader than the existing asynchronous inference batch implementation."
+    },
+    {
+      "candidateKey": "cand-174499775d1020a967bd",
+      "sourceId": "asynchronous-job-reconciliation",
+      "contentHash": "d833ec34841da8e27a0a385c90324d9e704cf9421c2cefb45159f18633454aef",
+      "decision": "retain",
+      "reason": "Explains the causal steps and the contract assumptions of this concept. Acceptance/status/ingestion states and crash/retry evidence define one general job reconciliation objective, broader than the existing asynchronous inference batch implementation."
+    },
+    {
+      "candidateKey": "cand-4a517bb6eefa5c972df8",
+      "sourceId": "asynchronous-job-reconciliation",
+      "contentHash": "1642f90e5abdb0bbd7b11a31001174478ed18815281edc3ca6065dc0535e1b73",
+      "decision": "retain",
+      "reason": "Works through the same mechanism with explicitly illustrative values or state. Acceptance/status/ingestion states and crash/retry evidence define one general job reconciliation objective, broader than the existing asynchronous inference batch implementation."
+    },
+    {
+      "candidateKey": "cand-bedfca5085ea21429c51",
+      "sourceId": "asynchronous-job-reconciliation",
+      "contentHash": "0cccd3e305e653a211d2c81d15f2597d4f81a72a87bea81da05d39e77ec6c78e",
+      "decision": "retain",
+      "reason": "Tests the same objective and its limits; no separate mechanism is introduced. Acceptance/status/ingestion states and crash/retry evidence define one general job reconciliation objective, broader than the existing asynchronous inference batch implementation."
+    },
+    {
+      "candidateKey": "cand-76595fe45584165ac19a",
+      "sourceId": "bootstrapped-demonstration-search",
+      "contentHash": "da8fc74f77654bbb915f027c342dc4ee77012252f95b23182a12367adf0ce0d8",
+      "decision": "retain",
+      "reason": "Defines the canonical concept and separates it from plausible confusions. Metric-accepted module executions, subset/order variation and provenance checks jointly explain demonstration bootstrapping and selection, rather than a second optimizer identity."
+    },
+    {
+      "candidateKey": "cand-cefa1680f23bc8aeada9",
+      "sourceId": "bootstrapped-demonstration-search",
+      "contentHash": "8e4ab65f3e893d2954a21d6f1fd52051f77476aa5ca64875ed76cdab7de56c44",
+      "decision": "retain",
+      "reason": "Explains the causal steps and the contract assumptions of this concept. Metric-accepted module executions, subset/order variation and provenance checks jointly explain demonstration bootstrapping and selection, rather than a second optimizer identity."
+    },
+    {
+      "candidateKey": "cand-34324e7318d4e87b7c47",
+      "sourceId": "bootstrapped-demonstration-search",
+      "contentHash": "1ad1100a3e8cc10f98b8de3cf57561ada2957e63e70d5d68583dc903ac5ead7c",
+      "decision": "retain",
+      "reason": "Works through the same mechanism with explicitly illustrative values or state. Metric-accepted module executions, subset/order variation and provenance checks jointly explain demonstration bootstrapping and selection, rather than a second optimizer identity."
+    },
+    {
+      "candidateKey": "cand-5a877df7dbd7f64c3593",
+      "sourceId": "bootstrapped-demonstration-search",
+      "contentHash": "dca91fcad3ac6233d053504a089124900b0d0b152c6f76f71050b0b50cb5bd44",
+      "decision": "retain",
+      "reason": "Tests the same objective and its limits; no separate mechanism is introduced. Metric-accepted module executions, subset/order variation and provenance checks jointly explain demonstration bootstrapping and selection, rather than a second optimizer identity."
+    },
+    {
+      "candidateKey": "cand-81dd4d93d82a9f1caa5b",
+      "sourceId": "context-engineering",
+      "contentHash": "ea13bccd9d10e0a04ae40494f38de790df357eadc942171b96ec239660afe1ef",
+      "decision": "retain",
+      "reason": "Makes the existing context-management objective actionable with reserved-token accounting and invariant-preserving refresh. The actual-size/headroom trigger is an operational policy for the existing finite-context construction objective; the turn-count counterexample does not create a separate agent-psychology identity."
+    },
+    {
+      "candidateKey": "cand-39807f9391350f6f0030",
+      "sourceId": "double-quantization",
+      "contentHash": "afa14b0d97e3ce87d7d93f96d8ae53841e607a1c6769086f6c36a96ebc4be693",
+      "decision": "retain",
+      "reason": "Derives additional scale-reconstruction error and validates that same compression method. Quantizing shared scale metadata, reconstructing it and deriving per-weight overhead and propagated error are the single nested-metadata compression mechanism."
+    },
+    {
+      "candidateKey": "cand-7debe1d4823978977a3b",
+      "sourceId": "double-quantization",
+      "contentHash": "e41501919eb3c968d675bb3531825c82f36c070a7542d62277e33e01eb42bf01",
+      "decision": "retain",
+      "reason": "Defines the canonical concept and separates it from plausible confusions. Quantizing shared scale metadata, reconstructing it and deriving per-weight overhead and propagated error are the single nested-metadata compression mechanism."
+    },
+    {
+      "candidateKey": "cand-10661834c18ddee0e98c",
+      "sourceId": "double-quantization",
+      "contentHash": "abc5c19d55a0d4f58126178488da79cbd8c81bc10326b2f36a81aa6333194f2b",
+      "decision": "retain",
+      "reason": "Explains the causal steps and the contract assumptions of this concept. Quantizing shared scale metadata, reconstructing it and deriving per-weight overhead and propagated error are the single nested-metadata compression mechanism."
+    },
+    {
+      "candidateKey": "cand-87416ea762896ce542f0",
+      "sourceId": "double-quantization",
+      "contentHash": "9ac20bcd8f2037c0cc4d014b46e2ef25fd6f4c4209d297c8e039862e32db7598",
+      "decision": "retain",
+      "reason": "Works through the same mechanism with explicitly illustrative values or state. Quantizing shared scale metadata, reconstructing it and deriving per-weight overhead and propagated error are the single nested-metadata compression mechanism."
+    },
+    {
+      "candidateKey": "cand-2f260c4e892b045e91df",
+      "sourceId": "joint-prompt-configuration-search",
+      "contentHash": "ed83d4590bf2fe941d25b698bc7deb2b0d2cc87a2342fd485c99a96618432a12",
+      "decision": "retain",
+      "reason": "Defines the canonical concept and separates it from plausible confusions. The instruction/demo interaction, Cartesian search space and controlled combination example all support joint configuration selection; general search and validation are inherited foundations."
+    },
+    {
+      "candidateKey": "cand-8479a2fda4e054a788a7",
+      "sourceId": "joint-prompt-configuration-search",
+      "contentHash": "3663b9b00aec2dbfe1e8f6e79d9c80daecab4e5099793225246381943f103d49",
+      "decision": "retain",
+      "reason": "Explains the causal steps and the contract assumptions of this concept. The instruction/demo interaction, Cartesian search space and controlled combination example all support joint configuration selection; general search and validation are inherited foundations."
+    },
+    {
+      "candidateKey": "cand-2ab1ccdd5de05b856fac",
+      "sourceId": "joint-prompt-configuration-search",
+      "contentHash": "d55373b23474004fd183f163050dc9b8e53a8082c75c2d5f10765a617d5213ec",
+      "decision": "retain",
+      "reason": "Works through the same mechanism with explicitly illustrative values or state. The instruction/demo interaction, Cartesian search space and controlled combination example all support joint configuration selection; general search and validation are inherited foundations."
+    },
+    {
+      "candidateKey": "cand-ccf1b720bea22e39bbef",
+      "sourceId": "joint-prompt-configuration-search",
+      "contentHash": "0104117bbc01b61be11a2a227da74409abb49d744d2bcefdd240fd1e54b6586c",
+      "decision": "retain",
+      "reason": "Tests the same objective and its limits; no separate mechanism is introduced. The instruction/demo interaction, Cartesian search space and controlled combination example all support joint configuration selection; general search and validation are inherited foundations."
+    },
+    {
+      "candidateKey": "cand-384ce598bd74038c9af5",
+      "sourceId": "llm-program-signature",
+      "contentHash": "6c868d9c1506319408161b84899e66f007fe3b1270ccde8cd52e784dc14d0580",
+      "decision": "retain",
+      "reason": "Defines the canonical concept and separates it from plausible confusions. The named-field interface and the difference between structural parsing and semantic task validity are one signature-contract objective; composition is its worked use, not an independent entity here."
+    },
+    {
+      "candidateKey": "cand-ce03f285db2204f02af4",
+      "sourceId": "llm-program-signature",
+      "contentHash": "27a3f37e6d183db4340960c421494a0088598fcc7685fcc8118a4f8da4267d93",
+      "decision": "retain",
+      "reason": "Explains the causal steps and the contract assumptions of this concept. The named-field interface and the difference between structural parsing and semantic task validity are one signature-contract objective; composition is its worked use, not an independent entity here."
+    },
+    {
+      "candidateKey": "cand-9e339cf5dd8ead8b15a5",
+      "sourceId": "llm-program-signature",
+      "contentHash": "ccb59433f39c5ae07a42d47c48f3df4a0917b27cfd9860125f00e11044f5cc00",
+      "decision": "retain",
+      "reason": "Works through the same mechanism with explicitly illustrative values or state. The named-field interface and the difference between structural parsing and semantic task validity are one signature-contract objective; composition is its worked use, not an independent entity here."
+    },
+    {
+      "candidateKey": "cand-f54b6b6691b7aa9e84a2",
+      "sourceId": "llm-program-signature",
+      "contentHash": "3733a649b96844d3c8927bd6dbc2ba33dadb81a9b800f319e75e0405052a0f51",
+      "decision": "retain",
+      "reason": "Tests the same objective and its limits; no separate mechanism is introduced. The named-field interface and the difference between structural parsing and semantic task validity are one signature-contract objective; composition is its worked use, not an independent entity here."
+    },
+    {
+      "candidateKey": "cand-3015b920da2b8621ea89",
+      "sourceId": "nf4-codebook-quantization",
+      "contentHash": "b67f3f470a6ab58d20f1d9d25d2c8160cd9c79238e8916c1056565a34f0e6e7f",
+      "decision": "retain",
+      "reason": "Defines the canonical concept and separates it from plausible confusions. The fixed scalar table, block scaling, exact zero and normal-reference limitations explain NF4; learned vector codebooks and empirical per-request quantile estimation are contrasts, not new entities in this section."
+    },
+    {
+      "candidateKey": "cand-94ca80627bdb6b90d69a",
+      "sourceId": "nf4-codebook-quantization",
+      "contentHash": "804db315c7320a53440a856e4cdcf080ff2fc17fe6aaf5956f7c2ec2d2846f9e",
+      "decision": "retain",
+      "reason": "Explains the causal steps and the contract assumptions of this concept. The fixed scalar table, block scaling, exact zero and normal-reference limitations explain NF4; learned vector codebooks and empirical per-request quantile estimation are contrasts, not new entities in this section."
+    },
+    {
+      "candidateKey": "cand-74347f8be466c6daf326",
+      "sourceId": "nf4-codebook-quantization",
+      "contentHash": "86ee1620eca2744b62671b28c2ac1330a240c7d4df2fa912ef1536b9fa0ae524",
+      "decision": "retain",
+      "reason": "Works through the same mechanism with explicitly illustrative values or state. The fixed scalar table, block scaling, exact zero and normal-reference limitations explain NF4; learned vector codebooks and empirical per-request quantile estimation are contrasts, not new entities in this section."
+    },
+    {
+      "candidateKey": "cand-9105037c508057886e66",
+      "sourceId": "nf4-codebook-quantization",
+      "contentHash": "74811405b7d485ad15d0174e2f9a592e98e80eaa10f047b8069c3ed08527ae14",
+      "decision": "retain",
+      "reason": "Tests the same objective and its limits; no separate mechanism is introduced. The fixed scalar table, block scaling, exact zero and normal-reference limitations explain NF4; learned vector codebooks and empirical per-request quantile estimation are contrasts, not new entities in this section."
+    },
+    {
+      "candidateKey": "cand-8dccbb176c734b8d42f7",
+      "sourceId": "prompt-program-optimization",
+      "contentHash": "155a23ed5db4f89f02cb761729c82c3603f7c745a08ec0966a68263c49759f53",
+      "decision": "retain",
+      "reason": "Defines the canonical concept and separates it from plausible confusions. The reusable configuration artifact, external metric and held-out selection boundary form the general prompt-program search objective; score-history and reflective search remain distinct already archived specializations."
+    },
+    {
+      "candidateKey": "cand-39b6233e57e2eff2c7d5",
+      "sourceId": "prompt-program-optimization",
+      "contentHash": "6ccbd8a618db8330ffcd43e2d38aa7ef25ae8dc6796f4222a918f500773f849c",
+      "decision": "retain",
+      "reason": "Explains the causal steps and the contract assumptions of this concept. The reusable configuration artifact, external metric and held-out selection boundary form the general prompt-program search objective; score-history and reflective search remain distinct already archived specializations."
+    },
+    {
+      "candidateKey": "cand-8018c5f17e4ecb982101",
+      "sourceId": "prompt-program-optimization",
+      "contentHash": "5fc399388b4bf079248461858719fe165f87d41a4b696dedaf81873d7b1ddcf9",
+      "decision": "retain",
+      "reason": "Works through the same mechanism with explicitly illustrative values or state. The reusable configuration artifact, external metric and held-out selection boundary form the general prompt-program search objective; score-history and reflective search remain distinct already archived specializations."
+    },
+    {
+      "candidateKey": "cand-e1676fd6aeb79e0a8e2e",
+      "sourceId": "prompt-program-optimization",
+      "contentHash": "8e1a147dff0152952cd22d12df59691ee8f5e8c45353c250858832ef9a9f3b74",
+      "decision": "retain",
+      "reason": "Tests the same objective and its limits; no separate mechanism is introduced. The reusable configuration artifact, external metric and held-out selection boundary form the general prompt-program search objective; score-history and reflective search remain distinct already archived specializations."
     }
   ]
 }

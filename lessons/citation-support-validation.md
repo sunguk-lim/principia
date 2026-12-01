@@ -12,6 +12,8 @@ Several sources may jointly support one statement. A source can also support onl
 
 ALCE introduces reproducible evaluation of answers with citations, separating fluency, answer correctness and citation quality. Automated support judges are measurements with errors, not infallible logical oracles. Use [[measurement]] with human-adjudicated slices, including partial support, contradiction, fabricated identifiers and multiple-source composition. Authorization must already restrict which evidence may enter and leave the system.
 
+For transcript evidence, carry media identity, exact passage or timestamp, source version and date scope through the analyst-to-response handoff. A valid video ID cannot support a current-week claim when its cited excerpt belongs to an older period. Authentic provenance and factual truth remain separate checks.
+
 ## Worked example
 
 Passage A says application logs are retained for 30 days. Passage B says backups are retained for 35 days. An answer states, “Logs and backups are retained for 30 days [A].” The reference exists, but it supports only the logs clause and contradicts the backup duration when B is considered.

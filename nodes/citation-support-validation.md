@@ -8,7 +8,7 @@ prereqs: [retrieval-augmented-generation, measurement]
 sources: [https://arxiv.org/abs/2305.14627]
 status: explained
 created: 2026-10-21
-updated: 2026-10-21
+updated: 2026-12-02
 ---
 
 # Citation Support Validation
@@ -34,6 +34,14 @@ A supported revision separates the claims: logs for 30 days [A], backups for 35 
 ## Check your understanding
 
 **Question:** Is 100% valid citation-ID resolution enough? **Answer:** No. Resolve identifiers, assess actual support, check claim coverage and preserve source scope separately.
+
+## Transcript provenance through synthesis
+
+For transcript-derived answers, preserve media identity, source version, passage location or timestamp, retrieval time and any date or region scope alongside the text. An automatically extracted transcript, a manually supplied transcript and a model-generated reconstruction are different evidence types. A fluent downstream summary must not erase which one supplied a claim. Preserve gaps and uncertain speaker attribution rather than inventing continuity.
+
+For example, an analyst receives excerpts from video A dated March 2 and video B dated March 9. A later response says a product changed “this week,” but its citation points to A without the date. The passage might support that the product once changed, yet not the answer's current-week scope. Carry the original media ID, date and exact supporting passage into the handoff, then check the final claim against those fields. A time-filtered scraping request alone does not establish that every returned item satisfies that filter.
+
+Check provenance completeness separately from support and truth: an authentic transcript can contain an inaccurate statement, and a correct media identifier cannot repair an unsupported inference. Test mismatched videos, duplicate excerpts, stale dates and missing passages, retaining unresolved attribution as an explicit limit. This specializes the existing claim-to-version-and-span objective; it does not treat a particular extraction vendor as an oracle.
 
 ## Prerequisites
 

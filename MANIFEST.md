@@ -1,12 +1,12 @@
 # Principia — Concept Graph
 
-_Last rebuilt: 2026-12-01_
+_Last rebuilt: 2026-12-02_
 
-**989** nodes · **3** axioms · **0** on the frontier
+**1018** nodes · **3** axioms · **0** on the frontier
 
 ✅ World is closed — no missing prerequisites.
 
-## 🌳 Parent (root) nodes — top-level, required by nothing (462)
+## 🌳 Parent (root) nodes — top-level, required by nothing (476)
 
 - [Abstract Factory Pattern](nodes/abstract-factory-pattern.md)
 - [Accessibility-Tree Verification](nodes/accessibility-tree-verification.md)
@@ -46,6 +46,7 @@ _Last rebuilt: 2026-12-01_
 - [Bank Conflict](nodes/bank-conflict.md)
 - [Bayesian Optimization](nodes/bayesian-optimization.md)
 - [Beam Search Decoding](nodes/beam-search-decoding.md)
+- [Bias-Seeded Matrix Accumulation](nodes/bias-seeded-accumulation.md)
 - [Block Diffusion Language Model](nodes/block-diffusion-language-model.md)
 - [Block Layer](nodes/block-layer.md)
 - [Block-Summary Sparse Attention](nodes/block-summary-sparse-attention.md)
@@ -66,10 +67,12 @@ _Last rebuilt: 2026-12-01_
 - [Causal Encoder–Decoder for Autoregressive Serving](nodes/causal-encoder-decoder.md)
 - [Causal Structure Learning](nodes/causal-structure-learning.md)
 - [Character N-Gram Features](nodes/character-ngram-features.md)
+- [Chiplet-Aware Tile Scheduling](nodes/chiplet-aware-tile-scheduling.md)
 - [Clipped Importance-Sampling Policy Optimization](nodes/cispo.md)
 - [clone()](nodes/clone.md)
 - [Cluster Bin Packing](nodes/cluster-bin-packing.md)
 - [Cluster-Indexed Sparse Attention](nodes/cluster-indexed-sparse-attention.md)
+- [Cluster Launch Control Tile Scheduling](nodes/cluster-launch-control.md)
 - [Clustering-Based Data Curation](nodes/clustering-data-curation.md)
 - [Code-Corpus Leakage Audit](nodes/code-corpus-leakage-audit.md)
 - [Code-Generation Quality Reward](nodes/code-generation-quality-reward.md)
@@ -90,8 +93,10 @@ _Last rebuilt: 2026-12-01_
 - [Container Runtime](nodes/container-runtime.md)
 - [Content-Addressable Memory](nodes/content-addressable-memory.md)
 - [Context Engineering](nodes/context-engineering.md)
+- [Contrastive Decoding](nodes/contrastive-decoding.md)
 - [Contrastive Search Decoding](nodes/contrastive-search-decoding.md)
 - [Convex Transformation Order](nodes/convex-transformation-order.md)
+- [Multi-CTA Cooperative Matrix Multiplication](nodes/cooperative-cta-matmul.md)
 - [Cost-Aware Active Learning](nodes/cost-aware-active-learning.md)
 - [Crawl Frontier](nodes/crawl-frontier.md)
 - [Credential Injection Proxy](nodes/credential-injection-proxy.md)
@@ -116,6 +121,7 @@ _Last rebuilt: 2026-12-01_
 - [Deletion Tombstone](nodes/deletion-tombstone.md)
 - [Dependency-Aware Agent Decomposition](nodes/dependency-aware-agent-decomposition.md)
 - [Deque](nodes/deque.md)
+- [Deterministic Normalization Parameter Gradients](nodes/deterministic-normalization-gradients.md)
 - [Differential operators](nodes/differential-operators.md)
 - [Diffusion Noise Schedule](nodes/diffusion-noise-schedule.md)
 - [Directional Derivative](nodes/directional-derivative.md)
@@ -130,9 +136,11 @@ _Last rebuilt: 2026-12-01_
 - [Double Quantization](nodes/double-quantization.md)
 - [Dr. GRPO](nodes/dr-grpo.md)
 - [DropBlock](nodes/dropblock.md)
+- [Dual-Orientation Block-Scale Outputs](nodes/dual-orientation-block-scales.md)
 - [Durable Event Inbox](nodes/durable-event-inbox.md)
 - [Dynamic Resource Allocation](nodes/dynamic-resource-allocation.md)
 - [E-Means Clustering](nodes/e-means-clustering.md)
+- [Elastic Net Regularization](nodes/elastic-net.md)
 - [Elastic Weight Consolidation](nodes/elastic-weight-consolidation.md)
 - [Embedding Checkpoint Contract](nodes/embedding-checkpoint-contract.md)
 - [Empirical Bayes](nodes/empirical-bayes.md)
@@ -161,6 +169,7 @@ _Last rebuilt: 2026-12-01_
 - [Gated Linear Unit](nodes/gated-linear-unit.md)
 - [Gated Recurrent Unit](nodes/gated-recurrent-unit.md)
 - [Gaussian Mixture Model](nodes/gaussian-mixture-model.md)
+- [Transpose-Based GEMM Operand Swapping](nodes/gemm-operand-swapping.md)
 - [Generation Stopping Criteria](nodes/generation-stopping-criteria.md)
 - [Generative-Media Benchmark Slices](nodes/generative-media-benchmark-slices.md)
 - [Generative Model Design Axes](nodes/generative-model-design-axes.md)
@@ -210,6 +219,7 @@ _Last rebuilt: 2026-12-01_
 - [Infini-Attention Compressive Memory](nodes/infini-attention-compressive-memory.md)
 - [Init Process](nodes/init-process.md)
 - [Inter-Annotator Agreement](nodes/inter-annotator-agreement.md)
+- [Inter-Wave Memory-Compute Pipelining](nodes/inter-wave-pipelining.md)
 - [Interprocedural Taint Analysis](nodes/interprocedural-taint-analysis.md)
 - [Intrinsic Self-Correction](nodes/intrinsic-self-correction.md)
 - [Iterator Pattern](nodes/iterator-pattern.md)
@@ -218,8 +228,7 @@ _Last rebuilt: 2026-12-01_
 - [Joint Attention](nodes/joint-attention.md)
 - [Joint Prompt Configuration Search](nodes/joint-prompt-configuration-search.md)
 - [k6](nodes/k6.md)
-- [Kernel Autotuning](nodes/kernel-autotuning.md)
-- [Kernel Fusion](nodes/kernel-fusion.md)
+- [Kernel Eligibility Guards and Tail Handling](nodes/kernel-eligibility-contract.md)
 - [Kernel Module](nodes/kernel-module.md)
 - [Kernel-to-Serving Speedup Transfer](nodes/kernel-to-serving-speedup.md)
 - [Kimi Delta Attention](nodes/kimi-delta-attention.md)
@@ -240,7 +249,8 @@ _Last rebuilt: 2026-12-01_
 - [LitePPO](nodes/lite-ppo.md)
 - [LLM.int8 Mixed-Precision Decomposition](nodes/llm-int8.md)
 - [LLM Text Watermarking](nodes/llm-text-watermarking.md)
-- [Local LLM Inference](nodes/local-llm-inference.md)
+- [Local Model Serving Contract](nodes/local-model-serving-contract.md)
+- [Intra-Workgroup Split-K Reduction](nodes/local-split-k.md)
 - [Log-Normal Distribution](nodes/log-normal-distribution.md)
 - [Long-Horizon Recommender Evaluation](nodes/long-horizon-recommender-evaluation.md)
 - [Long Short-Term Memory](nodes/lstm.md)
@@ -255,7 +265,6 @@ _Last rebuilt: 2026-12-01_
 - [MCP Apps](nodes/mcp-apps.md)
 - [Mean Squared Error](nodes/mean-squared-error.md)
 - [Memorizing Transformer Retrieval](nodes/memorizing-transformer-retrieval.md)
-- [Memory Coalescing](nodes/memory-coalescing.md)
 - [Memory-Level Parallelism](nodes/memory-level-parallelism.md)
 - [Memory-Model Query Protocol](nodes/memory-model-query-protocol.md)
 - [M/G/1 Mean Waiting Time](nodes/mg1-mean-waiting-time.md)
@@ -263,6 +272,7 @@ _Last rebuilt: 2026-12-01_
 - [Minimum-Cost Flow](nodes/minimum-cost-flow.md)
 - [Mix-FFN Spatial Mixing](nodes/mix-ffn-spatial-mixing.md)
 - [Model Bandwidth Utilization](nodes/model-bandwidth-utilization.md)
+- [Composition of Model Compression Methods](nodes/model-compression-composition.md)
 - [Model-Edit Evaluation](nodes/model-edit-evaluation.md)
 - [Model FLOPs Utilization](nodes/model-flops-utilization.md)
 - [Model Interpretability](nodes/model-interpretability.md)
@@ -287,12 +297,14 @@ _Last rebuilt: 2026-12-01_
 - [Netfilter (iptables/NAT)](nodes/netfilter.md)
 - [NF4 Codebook Quantization](nodes/nf4-codebook-quantization.md)
 - [Noisy Top-k Expert Routing](nodes/noisy-top-k-expert-routing.md)
+- [Non-Power-of-Two Tile Decomposition](nodes/non-power-of-two-tiles.md)
 - [Nonparametric Skew](nodes/nonparametric-skew.md)
 - [Non-Uniform KV Quantization](nodes/nonuniform-kv-quantization.md)
 - [Normalizing Flow](nodes/normalizing-flow.md)
 - [Null Object Pattern](nodes/null-object-pattern.md)
 - [NUMA Locality](nodes/numa-locality.md)
 - [Numerical Comparison Contract](nodes/numerical-comparison-contract.md)
+- [Occupancy-Aware GEMM Execution Planning](nodes/occupancy-aware-gemm-planning.md)
 - [OCR Evaluation](nodes/ocr-evaluation.md)
 - [On-Policy Distillation](nodes/on-policy-distillation.md)
 - [On-Policy RL with Optimal Reward Baseline](nodes/on-policy-optimal-baseline.md)
@@ -302,6 +314,7 @@ _Last rebuilt: 2026-12-01_
 - [Optimization Solver Interface](nodes/optimization-solver-interface.md)
 - [Optimizer Experiment Memory](nodes/optimizer-experiment-memory.md)
 - [Origin-Private File System](nodes/origin-private-file-system.md)
+- [Out-of-Tree GPU Compiler Extensions](nodes/out-of-tree-compiler-extension.md)
 - [Package-Install Target Validation](nodes/package-install-target-validation.md)
 - [Pairwise Passage Reranking](nodes/pairwise-passage-reranking.md)
 - [Parallel Transformer Block](nodes/parallel-transformer-block.md)
@@ -310,7 +323,7 @@ _Last rebuilt: 2026-12-01_
 - [PATH Environment Variable](nodes/path-environment-variable.md)
 - [PCI Express](nodes/pci-express.md)
 - [Performer Attention](nodes/performer-attention.md)
-- [Persistent Kernel Execution](nodes/persistent-kernel-execution.md)
+- [Persistent Asynchronous Normalization Staging](nodes/persistent-normalization-staging.md)
 - [pgai](nodes/pgai.md)
 - [Physics-Informed Neural Network](nodes/physics-informed-neural-network.md)
 - [Pointwise Passage Reranking](nodes/pointwise-passage-reranking.md)
@@ -424,6 +437,7 @@ _Last rebuilt: 2026-12-01_
 - [Tabular Model Comparison](nodes/tabular-model-comparison.md)
 - [Task-Aligned Loss Selection](nodes/task-aligned-loss-selection.md)
 - [Telemetry Data Minimization](nodes/telemetry-data-minimization.md)
+- [Tensor-Memory Accumulator Handoff](nodes/tensor-memory-handoff.md)
 - [Tensorized Sparse Attention](nodes/tensorized-sparse-attention.md)
 - [TensorRT](nodes/tensorrt.md)
 - [Termination-Aware Model Evaluation](nodes/termination-aware-evaluation.md)
@@ -463,12 +477,12 @@ _Last rebuilt: 2026-12-01_
 - [vLLM](nodes/vllm.md)
 - [Vocabulary Prediction Head](nodes/vocabulary-prediction-head.md)
 - [W4A16 Weight-Only Kernel](nodes/w4a16-weight-only-kernel.md)
-- [Warp Shuffle](nodes/warp-shuffle.md)
 - [WebGPU Inference](nodes/webgpu-inference.md)
 - [Weight-Load Amortization](nodes/weight-load-amortization.md)
 - [Winner Selection Bias](nodes/winner-selection-bias.md)
 - [Word N-Gram Features](nodes/word-ngram-features.md)
 - [WordPiece Tokenization](nodes/wordpiece-tokenization.md)
+- [Zero-Copy Operand Layout Reinterpretation](nodes/zero-copy-layout-reinterpretation.md)
 - [Zero Redundancy Optimizer](nodes/zero-redundancy-optimizer.md)
 
 ## 🍃 Leaf nodes — no prerequisites · the axioms / recursion floors (10)
@@ -572,6 +586,7 @@ _Last rebuilt: 2026-12-01_
 - [Bellman Equation](nodes/bellman-equation.md)
 - [Bernoulli Distribution](nodes/bernoulli-distribution.md)
 - [Beta Distribution](nodes/beta-distribution.md)
+- [Bias-Seeded Matrix Accumulation](nodes/bias-seeded-accumulation.md)
 - [Binary Cross-Entropy](nodes/binary-cross-entropy.md)
 - [Binary Embedding Quantization](nodes/binary-embedding-quantization.md)
 - [Binary Search](nodes/binary-search.md)
@@ -595,6 +610,7 @@ _Last rebuilt: 2026-12-01_
 - [Cache-Augmented Generation](nodes/cache-augmented-generation.md)
 - [Cache-Aware Inference Routing](nodes/cache-aware-inference-routing.md)
 - [Cache-Aware Model-Hardware Co-Design](nodes/cache-aware-model-hardware-codesign.md)
+- [Cache-Aware GEMM Tile Ordering](nodes/cache-aware-tile-ordering.md)
 - [Callable Factory Injection](nodes/callable-factory-injection.md)
 - [Candidate Response Synthesis](nodes/candidate-response-synthesis.md)
 - [Capabilities](nodes/capabilities.md)
@@ -612,6 +628,7 @@ _Last rebuilt: 2026-12-01_
 - [Chain Rule](nodes/chain-rule.md)
 - [Change of Variables](nodes/change-of-variables.md)
 - [Character N-Gram Features](nodes/character-ngram-features.md)
+- [Chiplet-Aware Tile Scheduling](nodes/chiplet-aware-tile-scheduling.md)
 - [Chunked Prefill](nodes/chunked-prefill.md)
 - [Clipped Importance-Sampling Policy Optimization](nodes/cispo.md)
 - [Citation Support Validation](nodes/citation-support-validation.md)
@@ -622,6 +639,7 @@ _Last rebuilt: 2026-12-01_
 - [Cluster Bin Packing](nodes/cluster-bin-packing.md)
 - [Cluster Fair-Share Scheduling](nodes/cluster-fair-share-scheduling.md)
 - [Cluster-Indexed Sparse Attention](nodes/cluster-indexed-sparse-attention.md)
+- [Cluster Launch Control Tile Scheduling](nodes/cluster-launch-control.md)
 - [Clustering-Based Data Curation](nodes/clustering-data-curation.md)
 - [Code-Corpus Leakage Audit](nodes/code-corpus-leakage-audit.md)
 - [Code-Generation Quality Reward](nodes/code-generation-quality-reward.md)
@@ -662,9 +680,11 @@ _Last rebuilt: 2026-12-01_
 - [Context Window](nodes/context-window.md)
 - [Continuous Batching](nodes/continuous-batching.md)
 - [Continuous Integration](nodes/continuous-integration.md)
+- [Contrastive Decoding](nodes/contrastive-decoding.md)
 - [Contrastive Search Decoding](nodes/contrastive-search-decoding.md)
 - [Convex Transformation Order](nodes/convex-transformation-order.md)
 - [Convexity](nodes/convexity.md)
+- [Multi-CTA Cooperative Matrix Multiplication](nodes/cooperative-cta-matmul.md)
 - [Copy-on-Write](nodes/copy-on-write.md)
 - [Coroutine](nodes/coroutine.md)
 - [Cosine Similarity](nodes/cosine-similarity.md)
@@ -720,6 +740,8 @@ _Last rebuilt: 2026-12-01_
 - [Deque](nodes/deque.md)
 - [Derivative](nodes/derivative.md)
 - [Determinant](nodes/determinant.md)
+- [Deterministic Normalization Parameter Gradients](nodes/deterministic-normalization-gradients.md)
+- [Deterministic Split-K Matrix Multiplication](nodes/deterministic-split-k.md)
 - [Device Driver](nodes/device-driver.md)
 - [Diagnosis\u2013Prescription Separation](nodes/diagnosis-prescription-separation.md)
 - [Differential (Total Derivative)](nodes/differential.md)
@@ -727,6 +749,7 @@ _Last rebuilt: 2026-12-01_
 - [Differential operators](nodes/differential-operators.md)
 - [Diffusion Noise Schedule](nodes/diffusion-noise-schedule.md)
 - [Diffusion Transformer](nodes/diffusion-transformer.md)
+- [Direct Global-to-Shared Operand Staging](nodes/direct-global-to-shared-copy.md)
 - [Direct Preference Optimization](nodes/direct-preference-optimization.md)
 - [Directed Acyclic Graph](nodes/directed-acyclic-graph.md)
 - [Directional Derivative](nodes/directional-derivative.md)
@@ -748,6 +771,7 @@ _Last rebuilt: 2026-12-01_
 - [Dr. GRPO](nodes/dr-grpo.md)
 - [DropBlock](nodes/dropblock.md)
 - [Dropout](nodes/dropout.md)
+- [Dual-Orientation Block-Scale Outputs](nodes/dual-orientation-block-scales.md)
 - [Durable Agent Execution](nodes/durable-agent-execution.md)
 - [Durable Agent Task Board](nodes/durable-agent-task-board.md)
 - [Durable Event Inbox](nodes/durable-event-inbox.md)
@@ -758,6 +782,7 @@ _Last rebuilt: 2026-12-01_
 - [Dynamic Typing](nodes/dynamic-typing.md)
 - [E-Means Clustering](nodes/e-means-clustering.md)
 - [Effective Context Utilization](nodes/effective-context-utilization.md)
+- [Elastic Net Regularization](nodes/elastic-net.md)
 - [Elastic Weight Consolidation](nodes/elastic-weight-consolidation.md)
 - [Embedding](nodes/embedding.md)
 - [Embedding Checkpoint Contract](nodes/embedding-checkpoint-contract.md)
@@ -806,6 +831,7 @@ _Last rebuilt: 2026-12-01_
 - [FP8 KV Cache](nodes/fp8-kv-cache.md)
 - [FSDP / ZeRO](nodes/fsdp.md)
 - [Full Bayesian Inference](nodes/full-bayesian-inference.md)
+- [Fused Normalization and Block-Scaled Quantization](nodes/fused-normalization-quantization.md)
 - [Gang Scheduling](nodes/gang-scheduling.md)
 - [Garbage Collection](nodes/garbage-collection.md)
 - [Gated Delta Network](nodes/gated-delta-network.md)
@@ -813,6 +839,7 @@ _Last rebuilt: 2026-12-01_
 - [Gated Recurrent Unit](nodes/gated-recurrent-unit.md)
 - [Gather](nodes/gather.md)
 - [Gaussian Mixture Model](nodes/gaussian-mixture-model.md)
+- [Transpose-Based GEMM Operand Swapping](nodes/gemm-operand-swapping.md)
 - [Generalized Advantage Estimation](nodes/generalized-advantage-estimation.md)
 - [Generation Stopping Criteria](nodes/generation-stopping-criteria.md)
 - [Generative-Media Benchmark Slices](nodes/generative-media-benchmark-slices.md)
@@ -899,6 +926,7 @@ _Last rebuilt: 2026-12-01_
 - [Init Process](nodes/init-process.md)
 - [Inode](nodes/inode.md)
 - [Inter-Annotator Agreement](nodes/inter-annotator-agreement.md)
+- [Inter-Wave Memory-Compute Pipelining](nodes/inter-wave-pipelining.md)
 - [Intermediate representation](nodes/intermediate-representation.md)
 - [Interpreter](nodes/interpreter.md)
 - [Interprocedural Taint Analysis](nodes/interprocedural-taint-analysis.md)
@@ -919,6 +947,7 @@ _Last rebuilt: 2026-12-01_
 - [k6](nodes/k6.md)
 - [Kernel](nodes/kernel.md)
 - [Kernel Autotuning](nodes/kernel-autotuning.md)
+- [Kernel Eligibility Guards and Tail Handling](nodes/kernel-eligibility-contract.md)
 - [Kernel Feature Map](nodes/kernel-feature-map.md)
 - [Kernel Fusion](nodes/kernel-fusion.md)
 - [Kernel Module](nodes/kernel-module.md)
@@ -977,6 +1006,8 @@ _Last rebuilt: 2026-12-01_
 - [Load Testing](nodes/load-testing.md)
 - [Local Feature Attribution](nodes/local-feature-attribution.md)
 - [Local LLM Inference](nodes/local-llm-inference.md)
+- [Local Model Serving Contract](nodes/local-model-serving-contract.md)
+- [Intra-Workgroup Split-K Reduction](nodes/local-split-k.md)
 - [Log-Normal Distribution](nodes/log-normal-distribution.md)
 - [Log Record](nodes/log-record.md)
 - [Logarithm](nodes/logarithm.md)
@@ -1032,6 +1063,7 @@ _Last rebuilt: 2026-12-01_
 - [Model Alias Pinning](nodes/model-alias-pinning.md)
 - [Model Bandwidth Utilization](nodes/model-bandwidth-utilization.md)
 - [Model Calibration](nodes/model-calibration.md)
+- [Composition of Model Compression Methods](nodes/model-compression-composition.md)
 - [Model Context Protocol](nodes/model-context-protocol.md)
 - [Model-Edit Evaluation](nodes/model-edit-evaluation.md)
 - [Model FLOPs Utilization](nodes/model-flops-utilization.md)
@@ -1079,9 +1111,11 @@ _Last rebuilt: 2026-12-01_
 - [Neural network](nodes/neural-network.md)
 - [NF4 Codebook Quantization](nodes/nf4-codebook-quantization.md)
 - [Noisy Top-k Expert Routing](nodes/noisy-top-k-expert-routing.md)
+- [Non-Power-of-Two Tile Decomposition](nodes/non-power-of-two-tiles.md)
 - [Nonparametric Skew](nodes/nonparametric-skew.md)
 - [Non-Uniform KV Quantization](nodes/nonuniform-kv-quantization.md)
 - [Normal Distribution](nodes/normal-distribution.md)
+- [Normalization Row Ownership and Reduction Layout](nodes/normalization-row-layout.md)
 - [Normalizing Flow](nodes/normalizing-flow.md)
 - [Null Object Pattern](nodes/null-object-pattern.md)
 - [NUMA Architecture](nodes/numa-architecture.md)
@@ -1094,6 +1128,7 @@ _Last rebuilt: 2026-12-01_
 - [Observability](nodes/observability.md)
 - [Observability Instrumentation](nodes/observability-instrumentation.md)
 - [Occupancy](nodes/occupancy.md)
+- [Occupancy-Aware GEMM Execution Planning](nodes/occupancy-aware-gemm-planning.md)
 - [OCR Evaluation](nodes/ocr-evaluation.md)
 - [On-Policy Distillation](nodes/on-policy-distillation.md)
 - [On-Policy RL with Optimal Reward Baseline](nodes/on-policy-optimal-baseline.md)
@@ -1111,6 +1146,7 @@ _Last rebuilt: 2026-12-01_
 - [Optimizer Time-to-Quality Evaluation](nodes/optimizer-time-to-quality.md)
 - [Origin-Private File System](nodes/origin-private-file-system.md)
 - [Out-of-Core Processing](nodes/out-of-core-processing.md)
+- [Out-of-Tree GPU Compiler Extensions](nodes/out-of-tree-compiler-extension.md)
 - [OverlayFS](nodes/overlayfs.md)
 - [Overlong-Response Reward Shaping](nodes/overlong-response-reward-shaping.md)
 - [Package-Install Target Validation](nodes/package-install-target-validation.md)
@@ -1136,6 +1172,7 @@ _Last rebuilt: 2026-12-01_
 - [Permutation Feature Importance](nodes/permutation-feature-importance.md)
 - [Persistent Agent Improvement](nodes/persistent-agent-improvement.md)
 - [Persistent Kernel Execution](nodes/persistent-kernel-execution.md)
+- [Persistent Asynchronous Normalization Staging](nodes/persistent-normalization-staging.md)
 - [pgai](nodes/pgai.md)
 - [pgai Vectorizer](nodes/pgai-vectorizer.md)
 - [pgvector](nodes/pgvector.md)
@@ -1282,6 +1319,7 @@ _Last rebuilt: 2026-12-01_
 - [SASS (GPU Machine Code)](nodes/sass.md)
 - [Scalar Embedding Quantization](nodes/scalar-embedding-quantization.md)
 - [Scalar Field](nodes/scalar-field.md)
+- [Matrix-Instruction Scale-Layout Packing](nodes/scale-layout-packing.md)
 - [Scan (prefix)](nodes/scan.md)
 - [Scatter](nodes/scatter.md)
 - [Scenario-Based Agent Testing](nodes/scenario-based-agent-testing.md)
@@ -1352,6 +1390,7 @@ _Last rebuilt: 2026-12-01_
 - [Stochastic Differential Equation](nodes/stochastic-differential-equation.md)
 - [Stochastic Process](nodes/stochastic-process.md)
 - [Straight-Through Estimator](nodes/straight-through-estimator.md)
+- [Stream-K Work-Centric GEMM Scheduling](nodes/stream-k.md)
 - [Streaming Inter-Accelerator Dataflow](nodes/streaming-inter-accelerator-dataflow.md)
 - [Streaming Multiprocessor](nodes/streaming-multiprocessor.md)
 - [Streaming Voice-Agent Pipeline](nodes/streaming-voice-agent-pipeline.md)
@@ -1380,6 +1419,7 @@ _Last rebuilt: 2026-12-01_
 - [Temporal Knowledge Graph](nodes/temporal-knowledge-graph.md)
 - [Tensor](nodes/tensor.md)
 - [Tensor Core](nodes/tensor-core.md)
+- [Tensor-Memory Accumulator Handoff](nodes/tensor-memory-handoff.md)
 - [Tensor parallelism](nodes/tensor-parallelism.md)
 - [Tensorized Sparse Attention](nodes/tensorized-sparse-attention.md)
 - [TensorRT](nodes/tensorrt.md)
@@ -1394,6 +1434,7 @@ _Last rebuilt: 2026-12-01_
 - [Three-Way Merge](nodes/three-way-merge.md)
 - [Tiered KV Cache](nodes/tiered-kv-cache.md)
 - [Tiered Model-Weight Placement](nodes/tiered-model-weight-placement.md)
+- [Tile Shape and Wave Quantization](nodes/tile-wave-quantization.md)
 - [Timestamped Video Retrieval](nodes/timestamped-video-retrieval.md)
 - [Tiny-Subset Overfit Test](nodes/tiny-subset-overfit-test.md)
 - [Translation Lookaside Buffer](nodes/tlb.md)
@@ -1459,6 +1500,7 @@ _Last rebuilt: 2026-12-01_
 - [W4A16 Weight-Only Kernel](nodes/w4a16-weight-only-kernel.md)
 - [Warp](nodes/warp.md)
 - [Warp Shuffle](nodes/warp-shuffle.md)
+- [Warp-Specialized Asynchronous GEMM Pipeline](nodes/warp-specialized-gemm-pipeline.md)
 - [Web Text Extraction](nodes/web-text-extraction.md)
 - [WebGPU Inference](nodes/webgpu-inference.md)
 - [Weight-Load Amortization](nodes/weight-load-amortization.md)
@@ -1471,15 +1513,20 @@ _Last rebuilt: 2026-12-01_
 - [Worktree Isolation for Coding Agents](nodes/worktree-isolation-for-agents.md)
 - [Write-Ahead Logging (WAL)](nodes/write-ahead-logging.md)
 - [Writeback](nodes/writeback.md)
+- [Zero-Copy Operand Layout Reinterpretation](nodes/zero-copy-layout-reinterpretation.md)
 - [Zero Redundancy Optimizer](nodes/zero-redundancy-optimizer.md)
 
-## 🏷️ By field (cut the graph) — 15 top-level / 76 leaf fields
+## 🏷️ By field (cut the graph) — 16 top-level / 78 leaf fields
 
 ### algorithms (22)
 
 - **algorithms** (21) — [Binary Search](nodes/binary-search.md), [Binary Search Tree](nodes/binary-search-tree.md), [Deque](nodes/deque.md), [Directed Acyclic Graph](nodes/directed-acyclic-graph.md), [Dynamic Array](nodes/dynamic-array.md), [Flow Network](nodes/flow-network.md), [Graph (Adjacency List)](nodes/graph.md), [Hash Map](nodes/hash-map.md), [Hash Set](nodes/hash-set.md), [Heap](nodes/heap.md), [Key–Value Mapping](nodes/key-value.md), [Linked List](nodes/linked-list.md), [Minimum-Cost Flow](nodes/minimum-cost-flow.md), [Multi-Armed Bandit](nodes/multi-armed-bandit.md), [Predecessor Query](nodes/predecessor-query.md), [Queue](nodes/queue.md), [Residual Network](nodes/residual-network.md), [Shortest Path](nodes/shortest-path.md), [Stack](nodes/stack.md), [Trie](nodes/trie.md), [Union-Find](nodes/union-find.md)
 
   - **algorithms/graphs** (1) — [Minimum Spanning Tree](nodes/minimum-spanning-tree.md)
+
+### compilers (1)
+
+  - **compilers/extensions** (1) — [Out-of-Tree GPU Compiler Extensions](nodes/out-of-tree-compiler-extension.md)
 
 ### computing (4)
 
@@ -1513,13 +1560,13 @@ _Last rebuilt: 2026-12-01_
 
   - **distributed-systems/web** (1) — [Crawl Frontier](nodes/crawl-frontier.md)
 
-### gpu (38)
+### gpu (62)
 
 - **gpu** (34) — [Atomic Operation](nodes/atomic-operation.md), [Bank Conflict](nodes/bank-conflict.md), [Compute Capability](nodes/compute-capability.md), [CPU vs GPU](nodes/cpu-vs-gpu.md), [Cubin and Fatbinary](nodes/cubin.md), [CUDA Graph Replay for Inference](nodes/cuda-graph-replay.md), [CUDA Kernel](nodes/cuda-kernel.md), [CUDA Stream](nodes/cuda-stream.md), [CUDA Thread Hierarchy](nodes/cuda-thread-hierarchy.md), [Fused Multiply-Add](nodes/fma.md), [GigaThread Engine](nodes/gigathread.md), [GPU Data Flow](nodes/gpu-data-flow.md), [GPU Kernel Benchmarking](nodes/gpu-kernel-benchmarking.md), [GPU Memory Spaces](nodes/gpu-memory-spaces.md), [GPU Recomputation–Memory Trade-off](nodes/gpu-recomputation-tradeoff.md), [GPUDirect (P2P/RDMA)](nodes/gpudirect.md), [JIT vs AOT Compilation](nodes/jit-vs-aot-compilation.md), [Kernel Fusion](nodes/kernel-fusion.md), [Memory Coalescing](nodes/memory-coalescing.md), [NCCL](nodes/nccl.md), [NVLink](nodes/nvlink.md), [Occupancy](nodes/occupancy.md), [Persistent Kernel Execution](nodes/persistent-kernel-execution.md), [PTX (Parallel Thread Execution)](nodes/ptx.md), [Register Pressure](nodes/register-pressure.md), [SASS (GPU Machine Code)](nodes/sass.md), [Shared Memory](nodes/shared-memory.md), [SIMT](nodes/simt.md), [Streaming Multiprocessor](nodes/streaming-multiprocessor.md), [Tensor Core](nodes/tensor-core.md), [TensorRT](nodes/tensorrt.md), [Thread Synchronization](nodes/thread-synchronization.md), [Warp](nodes/warp.md), [Warp Shuffle](nodes/warp-shuffle.md)
 
   - **gpu/memory** (1) — [High-Bandwidth Memory](nodes/high-bandwidth-memory.md)
 
-  - **gpu/programming-models** (3) — [GPU Interprocess Memory Sharing](nodes/gpu-interprocess-memory-sharing.md), [GPU Tile Programming](nodes/gpu-tile-programming.md), [Kernel Autotuning](nodes/kernel-autotuning.md)
+  - **gpu/programming-models** (27) — [Bias-Seeded Matrix Accumulation](nodes/bias-seeded-accumulation.md), [Cache-Aware GEMM Tile Ordering](nodes/cache-aware-tile-ordering.md), [Chiplet-Aware Tile Scheduling](nodes/chiplet-aware-tile-scheduling.md), [Cluster Launch Control Tile Scheduling](nodes/cluster-launch-control.md), [Multi-CTA Cooperative Matrix Multiplication](nodes/cooperative-cta-matmul.md), [Deterministic Normalization Parameter Gradients](nodes/deterministic-normalization-gradients.md), [Deterministic Split-K Matrix Multiplication](nodes/deterministic-split-k.md), [Direct Global-to-Shared Operand Staging](nodes/direct-global-to-shared-copy.md), [Dual-Orientation Block-Scale Outputs](nodes/dual-orientation-block-scales.md), [Fused Normalization and Block-Scaled Quantization](nodes/fused-normalization-quantization.md), [Transpose-Based GEMM Operand Swapping](nodes/gemm-operand-swapping.md), [GPU Interprocess Memory Sharing](nodes/gpu-interprocess-memory-sharing.md), [GPU Tile Programming](nodes/gpu-tile-programming.md), [Inter-Wave Memory-Compute Pipelining](nodes/inter-wave-pipelining.md), [Kernel Autotuning](nodes/kernel-autotuning.md), [Kernel Eligibility Guards and Tail Handling](nodes/kernel-eligibility-contract.md), [Intra-Workgroup Split-K Reduction](nodes/local-split-k.md), [Non-Power-of-Two Tile Decomposition](nodes/non-power-of-two-tiles.md), [Normalization Row Ownership and Reduction Layout](nodes/normalization-row-layout.md), [Occupancy-Aware GEMM Execution Planning](nodes/occupancy-aware-gemm-planning.md), [Persistent Asynchronous Normalization Staging](nodes/persistent-normalization-staging.md), [Matrix-Instruction Scale-Layout Packing](nodes/scale-layout-packing.md), [Stream-K Work-Centric GEMM Scheduling](nodes/stream-k.md), [Tensor-Memory Accumulator Handoff](nodes/tensor-memory-handoff.md), [Tile Shape and Wave Quantization](nodes/tile-wave-quantization.md), [Warp-Specialized Asynchronous GEMM Pipeline](nodes/warp-specialized-gemm-pipeline.md), [Zero-Copy Operand Layout Reinterpretation](nodes/zero-copy-layout-reinterpretation.md)
 
 ### languages (48)
 
@@ -1547,7 +1594,7 @@ _Last rebuilt: 2026-12-01_
 
   - **math/statistics** (4) — [Hypothesis Testing](nodes/hypothesis-testing.md), [Quantile](nodes/quantile.md), [Variance](nodes/variance.md), [Winner Selection Bias](nodes/winner-selection-bias.md)
 
-### ml (563)
+### ml (567)
 
   - **ml/agents** (90) — [Access-Based Memory Decay](nodes/access-based-memory-decay.md), [Agent Clarification Policy](nodes/agent-clarification-policy.md), [Agent-Computer Interface](nodes/agent-computer-interface.md), [Agent Edit Interface](nodes/agent-edit-interface.md), [Agent Execution Harness](nodes/agent-execution-harness.md), [Agent Harness Interoperability](nodes/agent-harness-interoperability.md), [Agent Harness Transfer](nodes/agent-harness-transfer.md), [Agent Interaction Trajectories](nodes/agent-interaction-trajectories.md), [Agent Memory](nodes/agent-memory.md), [Entity Resolution in Agent Memory](nodes/agent-memory-entity-resolution.md), [Agent-Memory Lifecycle Hooks](nodes/agent-memory-lifecycle.md), [Agent-Memory Read Projections](nodes/agent-memory-read-projections.md), [Agent-Memory Reconciliation](nodes/agent-memory-reconciliation.md), [Agent Observation Ledger](nodes/agent-observation-ledger.md), [Agent Plan Artifact](nodes/agent-plan-artifact.md), [Agent Session State](nodes/agent-session-state.md), [Agent Side-Effect Invariants](nodes/agent-side-effect-invariants.md), [Agent Skill Package](nodes/agent-skill-package.md), [Agent Task Cost](nodes/agent-task-cost.md), [Agent Task Planning](nodes/agent-task-planning.md), [Agent Trajectory Fine-Tuning](nodes/agent-trajectory-fine-tuning.md), [Agent Validation Hooks](nodes/agent-validation-hooks.md), [Agent Verification Loop](nodes/agent-verification-loop.md), [Agent Workflow Graph](nodes/agent-workflow-graph.md), [Agent Workload Identity](nodes/agent-workload-identity.md), [Agentic Retrieval-Augmented Generation](nodes/agentic-rag.md), [Browser-Based UI Verification](nodes/browser-based-ui-verification.md), [Candidate Response Synthesis](nodes/candidate-response-synthesis.md), [Caption-Indexed Image Memory](nodes/caption-indexed-image-memory.md), [Coding-Agent Loop Ablation](nodes/coding-agent-loop-ablation.md), [Coding-Agent Workflow Composition](nodes/coding-agent-workflow-composition.md), [Context Engineering](nodes/context-engineering.md), [Cross-Harness Trace Normalization](nodes/cross-harness-trace-normalization.md), [Decision-Context-Aware Assistance](nodes/decision-context-assistance.md), [Decision-Score Action Gate](nodes/decision-score-action-gate.md), [Dependency-Aware Agent Decomposition](nodes/dependency-aware-agent-decomposition.md), [Diagnosis\u2013Prescription Separation](nodes/diagnosis-prescription-separation.md), [Document Input API](nodes/document-input-api.md), [Durable Agent Execution](nodes/durable-agent-execution.md), [Durable Agent Task Board](nodes/durable-agent-task-board.md), [Durable Interactive Artifact](nodes/durable-interactive-artifact.md), [Feasibility-Aware Triage](nodes/feasibility-aware-triage.md), [Graph Memory](nodes/graph-memory.md), [Hierarchical Memory Abstraction](nodes/hierarchical-memory-abstraction.md), [Hosted Server-Tool Execution](nodes/hosted-server-tool-execution.md), [Hybrid Parametric\u2013Retrieval Memory](nodes/hybrid-parametric-retrieval-memory.md), [Importance-Triggered Reflection](nodes/importance-triggered-reflection.md), [Jailbreak Attack](nodes/jailbreak-attack.md), [Lossy Context Compaction](nodes/lossy-context-compaction.md), [MCP Apps](nodes/mcp-apps.md), [Write-Time Memory Importance Estimation](nodes/memory-importance-estimation.md), [Memory-Model Query Protocol](nodes/memory-model-query-protocol.md), [Model-Output Sensitive-Data Filter](nodes/model-output-sensitive-data-filter.md), [Multi-Agent Orchestration](nodes/multi-agent-orchestration.md), [Multi-Agent Scaling Evaluation](nodes/multi-agent-scaling-evaluation.md), [Multi-Agent State Reduction](nodes/multi-agent-state-reduction.md), [Multi-Factor Memory Retrieval](nodes/multi-factor-memory-retrieval.md), [Optimizer Experiment Memory](nodes/optimizer-experiment-memory.md), [Parametric Memory Model](nodes/parametric-memory-model.md), [Periodic Agent Workflow](nodes/periodic-agent-workflow.md), [Persistent Agent Improvement](nodes/persistent-agent-improvement.md), [Population-Based Program Search](nodes/population-program-search.md), [Portable Agent Memory](nodes/portable-agent-memory.md), [Prompt Injection](nodes/prompt-injection.md), [ReAct Agent Loop](nodes/react-agent-loop.md), [Reflective Memory Consolidation](nodes/reflective-memory-consolidation.md), [Repository Agent Instructions](nodes/repository-agent-instructions.md), [Research Design Checkpoint](nodes/research-design-checkpoint.md), [Retrieved Policy Authority](nodes/retrieved-policy-authority.md), [Reusable Agent Playbook](nodes/reusable-agent-playbook.md), [Sandboxed Code Execution](nodes/sandboxed-code-execution.md), [Scheduled Artifact Refresh](nodes/scheduled-artifact-refresh.md), [Schema-Guided Agent Memory](nodes/schema-guided-agent-memory.md), [Scoped Tool-Argument References](nodes/scoped-tool-argument-references.md), [Score-History Prompt Optimization](nodes/score-history-prompt-optimization.md), [Semantic Intent Routing](nodes/semantic-intent-routing.md), [Semantic Response Cache](nodes/semantic-response-cache.md), [Sensitive-Read Outbound Correlation](nodes/sensitive-read-outbound-correlation.md), [Shared Agent Collaboration Room](nodes/shared-agent-collaboration-room.md), [Skill Procedure Consolidation](nodes/skill-procedure-consolidation.md), [Source-Grounded Numerical Verification](nodes/source-grounded-numerical-verification.md), [Stateful Coding-Agent Evaluation](nodes/stateful-coding-agent-evaluation.md), [Task Underspecification](nodes/task-underspecification.md), [Temporal Knowledge Graph](nodes/temporal-knowledge-graph.md), [Tool-Call Execution Contract](nodes/tool-call-execution-contract.md), [Tool-Paged Agent Memory](nodes/tool-paged-agent-memory.md), [Trajectory-Derived Agent Planning](nodes/trajectory-derived-agent-planning.md), [Typed Decision-Model Adaptation](nodes/typed-decision-model-adaptation.md), [Version-Controlled Agent Memory](nodes/version-controlled-agent-memory.md), [Worktree Isolation for Coding Agents](nodes/worktree-isolation-for-agents.md)
 
@@ -1567,7 +1614,7 @@ _Last rebuilt: 2026-12-01_
 
     - **ml/llm/evaluation** (2) — [Effective Context Utilization](nodes/effective-context-utilization.md), [LLM Text Watermarking](nodes/llm-text-watermarking.md)
 
-    - **ml/llm/inference** (82) — [Activation-Aware Weight Quantization](nodes/activation-aware-weight-quantization.md), [Adaptive Model-and-Effort Routing](nodes/adaptive-model-effort-routing.md), [Adaptive Provider-Endpoint Routing](nodes/adaptive-provider-endpoint-routing.md), [Asynchronous Inference Batch](nodes/asynchronous-inference-batch.md), [Attention Backend Dispatch](nodes/attention-backend-dispatch.md), [Batch-Invariant Inference](nodes/batch-invariant-inference.md), [Beam Search Decoding](nodes/beam-search-decoding.md), [Bounded KV Replay](nodes/bounded-kv-replay.md), [Cache-Aware Inference Routing](nodes/cache-aware-inference-routing.md), [Causal Encoder–Decoder for Autoregressive Serving](nodes/causal-encoder-decoder.md), [Chunked Prefill](nodes/chunked-prefill.md), [Cluster-Indexed Sparse Attention](nodes/cluster-indexed-sparse-attention.md), [Confidence-Scheduled Verification](nodes/confidence-scheduled-verification.md), [Context Window](nodes/context-window.md), [Continuous Batching](nodes/continuous-batching.md), [Contrastive Search Decoding](nodes/contrastive-search-decoding.md), [Cursor-Prefix Tokenization](nodes/cursor-prefix-tokenization.md), [Double Quantization](nodes/double-quantization.md), [Fixed-Choice Logit Scoring](nodes/fixed-choice-logit-scoring.md), [Fleet Inference Orchestration](nodes/fleet-inference-orchestration.md), [FP8 KV Cache](nodes/fp8-kv-cache.md), [Generation Stopping Criteria](nodes/generation-stopping-criteria.md), [GPTQ Weight Quantization](nodes/gptq.md), [Greedy Decoding Reproducibility](nodes/greedy-decoding-reproducibility.md), [Hadamard Outlier Mixing for Quantization](nodes/hadamard-outlier-mixing.md), [Hardware-Aware Inference Autotuning](nodes/hardware-aware-inference-autotuning.md), [Hierarchical Sparse Attention Index](nodes/hierarchical-sparse-attention-index.md), [In-Region Inference Routing](nodes/in-region-inference-routing.md), [Inference Accelerator Comparison](nodes/inference-accelerator-comparison.md), [Reproducible Inference Benchmark Protocol](nodes/inference-benchmark-protocol.md), [Inference Context Parallelism](nodes/inference-context-parallelism.md), [Inference Cost Break-Even](nodes/inference-cost-break-even.md), [Inference Parallelism Selection](nodes/inference-parallelism-selection.md), [Inference Request Scheduling](nodes/inference-request-scheduling.md), [Kernel-to-Serving Speedup Transfer](nodes/kernel-to-serving-speedup.md), [KV-cache](nodes/kv-cache.md), [KV-Cache Quantization](nodes/kv-quantization.md), [Latency-Driven Inference Scaling](nodes/latency-driven-inference-scaling.md), [Length-Aware Inference Routing](nodes/length-aware-inference-routing.md), [LLM Inference Memory Budget](nodes/llm-inference-memory-budget.md), [LLM.int8 Mixed-Precision Decomposition](nodes/llm-int8.md), [LLM Sampling Controls](nodes/llm-sampling-controls.md), [LLM Serving Metric Triangulation](nodes/llm-serving-metric-triangulation.md), [Local LLM Inference](nodes/local-llm-inference.md), [Model Bandwidth Utilization](nodes/model-bandwidth-utilization.md), [Model Weight Streaming](nodes/model-weight-streaming.md), [Mixture-of-Experts Expert Offloading](nodes/moe-expert-offloading.md), [Multi-Model Inference Residency](nodes/multi-model-inference-residency.md), [Multi-Turn Token Accounting](nodes/multi-turn-token-accounting.md), [NF4 Codebook Quantization](nodes/nf4-codebook-quantization.md), [Non-Uniform KV Quantization](nodes/nonuniform-kv-quantization.md), [Numeric Precision Formats](nodes/numeric-precision-formats.md), [Paged attention](nodes/paged-attention.md), [Post-Training Quantization](nodes/post-training-quantization.md), [Prefill-Decode Disaggregation](nodes/prefill-decode-disaggregation.md), [Prefill vs Decode](nodes/prefill-vs-decode.md), [Prefix Caching](nodes/prefix-caching.md), [Progressive Diffusion Distillation](nodes/progressive-diffusion-distillation.md), [Prompt Caching](nodes/prompt-caching.md), [Prompt Rewriting](nodes/prompt-rewriting.md), [Provider Failover Semantics](nodes/provider-failover-semantics.md), [Quantization](nodes/quantization.md), [Recurrent-Depth KV Sharing](nodes/recurrent-depth-kv-sharing.md), [Per-Request Token Budget](nodes/request-token-budget.md), [Residual High-Precision KV Buffer](nodes/residual-kv-buffer.md), [Roofline Model](nodes/roofline-model.md), [Selective KV-Cache Recomputation](nodes/selective-kv-cache-recomputation.md), [Session-Level Model Affinity](nodes/session-model-affinity.md), [Shared KV-Cache Service](nodes/shared-kv-cache-service.md), [SmoothQuant Activation Smoothing](nodes/smoothquant.md), [Sparse KV Outlier Storage](nodes/sparse-kv-outlier-storage.md), [Speculative Decoding](nodes/speculative-decoding.md), [Speculative Tree Decoding](nodes/speculative-tree-decoding.md), [Tiered KV Cache](nodes/tiered-kv-cache.md), [Tiered Model-Weight Placement](nodes/tiered-model-weight-placement.md), [Token Repetition Penalties](nodes/token-repetition-penalties.md), [Transformer Projection Fusion](nodes/transformer-projection-fusion.md), [Verbalized Sampling](nodes/verbalized-sampling.md), [vLLM](nodes/vllm.md), [W4A16 Weight-Only Kernel](nodes/w4a16-weight-only-kernel.md), [WebGPU Inference](nodes/webgpu-inference.md), [Weight-Load Amortization](nodes/weight-load-amortization.md)
+    - **ml/llm/inference** (84) — [Activation-Aware Weight Quantization](nodes/activation-aware-weight-quantization.md), [Adaptive Model-and-Effort Routing](nodes/adaptive-model-effort-routing.md), [Adaptive Provider-Endpoint Routing](nodes/adaptive-provider-endpoint-routing.md), [Asynchronous Inference Batch](nodes/asynchronous-inference-batch.md), [Attention Backend Dispatch](nodes/attention-backend-dispatch.md), [Batch-Invariant Inference](nodes/batch-invariant-inference.md), [Beam Search Decoding](nodes/beam-search-decoding.md), [Bounded KV Replay](nodes/bounded-kv-replay.md), [Cache-Aware Inference Routing](nodes/cache-aware-inference-routing.md), [Causal Encoder–Decoder for Autoregressive Serving](nodes/causal-encoder-decoder.md), [Chunked Prefill](nodes/chunked-prefill.md), [Cluster-Indexed Sparse Attention](nodes/cluster-indexed-sparse-attention.md), [Confidence-Scheduled Verification](nodes/confidence-scheduled-verification.md), [Context Window](nodes/context-window.md), [Continuous Batching](nodes/continuous-batching.md), [Contrastive Decoding](nodes/contrastive-decoding.md), [Contrastive Search Decoding](nodes/contrastive-search-decoding.md), [Cursor-Prefix Tokenization](nodes/cursor-prefix-tokenization.md), [Double Quantization](nodes/double-quantization.md), [Fixed-Choice Logit Scoring](nodes/fixed-choice-logit-scoring.md), [Fleet Inference Orchestration](nodes/fleet-inference-orchestration.md), [FP8 KV Cache](nodes/fp8-kv-cache.md), [Generation Stopping Criteria](nodes/generation-stopping-criteria.md), [GPTQ Weight Quantization](nodes/gptq.md), [Greedy Decoding Reproducibility](nodes/greedy-decoding-reproducibility.md), [Hadamard Outlier Mixing for Quantization](nodes/hadamard-outlier-mixing.md), [Hardware-Aware Inference Autotuning](nodes/hardware-aware-inference-autotuning.md), [Hierarchical Sparse Attention Index](nodes/hierarchical-sparse-attention-index.md), [In-Region Inference Routing](nodes/in-region-inference-routing.md), [Inference Accelerator Comparison](nodes/inference-accelerator-comparison.md), [Reproducible Inference Benchmark Protocol](nodes/inference-benchmark-protocol.md), [Inference Context Parallelism](nodes/inference-context-parallelism.md), [Inference Cost Break-Even](nodes/inference-cost-break-even.md), [Inference Parallelism Selection](nodes/inference-parallelism-selection.md), [Inference Request Scheduling](nodes/inference-request-scheduling.md), [Kernel-to-Serving Speedup Transfer](nodes/kernel-to-serving-speedup.md), [KV-cache](nodes/kv-cache.md), [KV-Cache Quantization](nodes/kv-quantization.md), [Latency-Driven Inference Scaling](nodes/latency-driven-inference-scaling.md), [Length-Aware Inference Routing](nodes/length-aware-inference-routing.md), [LLM Inference Memory Budget](nodes/llm-inference-memory-budget.md), [LLM.int8 Mixed-Precision Decomposition](nodes/llm-int8.md), [LLM Sampling Controls](nodes/llm-sampling-controls.md), [LLM Serving Metric Triangulation](nodes/llm-serving-metric-triangulation.md), [Local LLM Inference](nodes/local-llm-inference.md), [Local Model Serving Contract](nodes/local-model-serving-contract.md), [Model Bandwidth Utilization](nodes/model-bandwidth-utilization.md), [Model Weight Streaming](nodes/model-weight-streaming.md), [Mixture-of-Experts Expert Offloading](nodes/moe-expert-offloading.md), [Multi-Model Inference Residency](nodes/multi-model-inference-residency.md), [Multi-Turn Token Accounting](nodes/multi-turn-token-accounting.md), [NF4 Codebook Quantization](nodes/nf4-codebook-quantization.md), [Non-Uniform KV Quantization](nodes/nonuniform-kv-quantization.md), [Numeric Precision Formats](nodes/numeric-precision-formats.md), [Paged attention](nodes/paged-attention.md), [Post-Training Quantization](nodes/post-training-quantization.md), [Prefill-Decode Disaggregation](nodes/prefill-decode-disaggregation.md), [Prefill vs Decode](nodes/prefill-vs-decode.md), [Prefix Caching](nodes/prefix-caching.md), [Progressive Diffusion Distillation](nodes/progressive-diffusion-distillation.md), [Prompt Caching](nodes/prompt-caching.md), [Prompt Rewriting](nodes/prompt-rewriting.md), [Provider Failover Semantics](nodes/provider-failover-semantics.md), [Quantization](nodes/quantization.md), [Recurrent-Depth KV Sharing](nodes/recurrent-depth-kv-sharing.md), [Per-Request Token Budget](nodes/request-token-budget.md), [Residual High-Precision KV Buffer](nodes/residual-kv-buffer.md), [Roofline Model](nodes/roofline-model.md), [Selective KV-Cache Recomputation](nodes/selective-kv-cache-recomputation.md), [Session-Level Model Affinity](nodes/session-model-affinity.md), [Shared KV-Cache Service](nodes/shared-kv-cache-service.md), [SmoothQuant Activation Smoothing](nodes/smoothquant.md), [Sparse KV Outlier Storage](nodes/sparse-kv-outlier-storage.md), [Speculative Decoding](nodes/speculative-decoding.md), [Speculative Tree Decoding](nodes/speculative-tree-decoding.md), [Tiered KV Cache](nodes/tiered-kv-cache.md), [Tiered Model-Weight Placement](nodes/tiered-model-weight-placement.md), [Token Repetition Penalties](nodes/token-repetition-penalties.md), [Transformer Projection Fusion](nodes/transformer-projection-fusion.md), [Verbalized Sampling](nodes/verbalized-sampling.md), [vLLM](nodes/vllm.md), [W4A16 Weight-Only Kernel](nodes/w4a16-weight-only-kernel.md), [WebGPU Inference](nodes/webgpu-inference.md), [Weight-Load Amortization](nodes/weight-load-amortization.md)
 
     - **ml/llm/operations** (1) — [Prompt Versioning](nodes/prompt-versioning.md)
 
@@ -1577,9 +1624,11 @@ _Last rebuilt: 2026-12-01_
 
     - **ml/llm/training** (25) — [Advantage Baseline in Policy Optimization](nodes/advantage-baseline.md), [Causal Attention Validation](nodes/causal-attention-validation.md), [Causal Language-Model Training](nodes/causal-language-model-training.md), [Context Parallelism](nodes/context-parallelism.md), [Data parallelism](nodes/data-parallelism.md), [Direct Preference Optimization](nodes/direct-preference-optimization.md), [Distillation Divergence Objective](nodes/distillation-divergence-objective.md), [Expert parallelism (MoE)](nodes/expert-parallelism.md), [FSDP / ZeRO](nodes/fsdp.md), [GShard Automatic Model Sharding](nodes/gshard-automatic-model-sharding.md), [LLM Policy Optimization Method Selection](nodes/llm-policy-optimization-method-selection.md), [Model FLOPs Utilization](nodes/model-flops-utilization.md), [On-Policy Distillation](nodes/on-policy-distillation.md), [Overlong-Response Reward Shaping](nodes/overlong-response-reward-shaping.md), [Pipeline parallelism](nodes/pipeline-parallelism.md), [Reinforcement Learning from Human Feedback](nodes/reinforcement-learning-from-human-feedback.md), [Rollout–Trainer Probability Consistency](nodes/rollout-trainer-probability-consistency.md), [Sequence Response Distillation](nodes/sequence-response-distillation.md), [Success-Filtered Self-Training](nodes/success-filtered-self-training.md), [Tensor parallelism](nodes/tensor-parallelism.md), [3D Parallelism](nodes/three-dimensional-parallelism.md), [Token-versus-Sequence Loss Weighting](nodes/token-sequence-loss-weighting.md), [Training Memory Budget](nodes/training-memory-budget.md), [Training-Signal Selection for Language Models](nodes/training-signal-selection.md), [Zero Redundancy Optimizer](nodes/zero-redundancy-optimizer.md)
 
+  - **ml/model-optimization** (1) — [Composition of Model Compression Methods](nodes/model-compression-composition.md)
+
   - **ml/model-portability** (17) — [API-Key Usage Guardrail](nodes/api-key-usage-guardrail.md), [Computation graph](nodes/computation-graph.md), [Embedding Checkpoint Contract](nodes/embedding-checkpoint-contract.md), [Execution provider](nodes/execution-provider.md), [Graph optimization](nodes/graph-optimization.md), [Intermediate representation](nodes/intermediate-representation.md), [Model Alias Pinning](nodes/model-alias-pinning.md), [Multimodal Chat-Template Alignment](nodes/multimodal-chat-template-alignment.md), [Multimodal Model-Input Contract](nodes/multimodal-input-contract.md), [ONNX (Open Neural Network Exchange)](nodes/onnx.md), [ONNX Runtime](nodes/onnx-runtime.md), [Operator set](nodes/operator-set.md), [Parameter-Patch Manifest](nodes/parameter-patch-manifest.md), [Model-Provider Capability Matrix](nodes/provider-capability-matrix.md), [Provider Data-Policy Routing](nodes/provider-data-policy-routing.md), [Text-Embedding API Contract](nodes/text-embedding-api-contract.md), [Versioned Inference Configuration](nodes/versioned-inference-configuration.md)
 
-  - **ml/regression** (1) — [Quantile Regression](nodes/quantile-regression.md)
+  - **ml/regression** (2) — [Elastic Net Regularization](nodes/elastic-net.md), [Quantile Regression](nodes/quantile-regression.md)
 
   - **ml/reinforcement-learning** (25) — [Asymmetric Policy-Ratio Clipping](nodes/asymmetric-policy-clipping.md), [Bellman Equation](nodes/bellman-equation.md), [Clipped Importance-Sampling Policy Optimization](nodes/cispo.md), [Code-Generation Quality Reward](nodes/code-generation-quality-reward.md), [DAPO](nodes/dapo.md), [Dr. GRPO](nodes/dr-grpo.md), [Dynamic Sampling of Informative Reward Groups](nodes/dynamic-reward-group-sampling.md), [Generalized Advantage Estimation](nodes/generalized-advantage-estimation.md), [Geometric-Mean Policy Optimization](nodes/geometric-mean-policy-optimization.md), [Group Relative Policy Optimization](nodes/group-relative-policy-optimization.md), [Group Sequence Policy Optimization](nodes/group-sequence-policy-optimization.md), [LitePPO](nodes/lite-ppo.md), [Markov Decision Process](nodes/markov-decision-process.md), [Model-Free Learning](nodes/model-free-learning.md), [On-Policy RL with Optimal Reward Baseline](nodes/on-policy-optimal-baseline.md), [Proximal Policy Optimization](nodes/proximal-policy-optimization.md), [REINFORCE Plus Plus](nodes/reinforce-plus-plus.md), [REINFORCE Policy Gradient](nodes/reinforce-policy-gradient.md), [Reinforcement Learning from Verifiable Rewards](nodes/reinforcement-learning-from-verifiable-rewards.md), [ReMax](nodes/remax.md), [REINFORCE Leave-One-Out](nodes/rloo.md), [Soft Adaptive Policy Optimization](nodes/soft-adaptive-policy-optimization.md), [Value-model-based Augmented PPO](nodes/vapo.md), [Verifiable Reward Design](nodes/verifiable-reward-design.md), [VinePPO](nodes/vine-ppo.md)
 

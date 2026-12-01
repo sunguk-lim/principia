@@ -6142,6 +6142,246 @@
         "idempotent-operation-key": "Explains the server-side contract required to suppress duplicate logical submissions.",
         "measurement": "Separates request success, task completion, coverage and full operational cost."
       }
+    },
+    "direct-global-to-shared-copy": {
+      "objective": "Explain direct global-to-shared operand staging through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "shared-memory": "Defines the block-local destination, payload staging and reader ownership.",
+        "thread-synchronization": "Grounds transfer readiness and safe reuse after all consumers finish."
+      }
+    },
+    "warp-specialized-gemm-pipeline": {
+      "objective": "Explain warp-specialized asynchronous gemm pipeline through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "direct-global-to-shared-copy": "Provides the asynchronous operand-delivery stage and its slot lifetime.",
+        "tensor-core": "Defines the matrix-operation consumer and accumulator work.",
+        "warp": "Defines the worker groups assigned specialized pipeline roles."
+      }
+    },
+    "tensor-memory-handoff": {
+      "objective": "Explain tensor-memory accumulator handoff through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "warp-specialized-gemm-pipeline": "Establishes separate matrix and epilogue stages whose accumulator ownership must be coordinated."
+      }
+    },
+    "cluster-launch-control": {
+      "objective": "Explain cluster launch control tile scheduling through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "persistent-kernel-execution": "Defines the resident worker that acquires and processes another launch unit.",
+        "cuda-thread-hierarchy": "Defines block and cluster work ownership rather than independent host jobs."
+      }
+    },
+    "cooperative-cta-matmul": {
+      "objective": "Explain multi-cta cooperative matrix multiplication through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "tensor-core": "Defines the matrix operation whose supported execution spans participating blocks.",
+        "thread-synchronization": "Grounds collective completion and buffer-release obligations."
+      }
+    },
+    "deterministic-split-k": {
+      "objective": "Explain deterministic split-k matrix multiplication through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "matrix-multiplication": "Defines M/N output tiles and the K reduction being partitioned.",
+        "cuda-thread-hierarchy": "Defines the independent device work items used for each K partition.",
+        "floating-point-reduction-order": "Distinguishes fixed-environment repeatability from unsplit numerical identity."
+      }
+    },
+    "tile-wave-quantization": {
+      "objective": "Explain tile shape and wave quantization through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "gpu-tile-programming": "Defines the logical tiles counted in scheduling rounds.",
+        "occupancy": "Constrains the concurrent resident capacity independently of total grid work."
+      }
+    },
+    "gemm-operand-swapping": {
+      "objective": "Explain transpose-based gemm operand swapping through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "matrix-multiplication": "Grounds the elementwise proof that the transposed product exchanges the operands.",
+        "tensor": "Defines shapes and indexing views used by the output-stride interpretation."
+      }
+    },
+    "zero-copy-layout-reinterpretation": {
+      "objective": "Explain zero-copy operand layout reinterpretation through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "tensor": "Defines the shaped values whose index-to-address interpretation changes.",
+        "memory-coalescing": "Explains why an allocation-free view can still worsen physical loads."
+      }
+    },
+    "cache-aware-tile-ordering": {
+      "objective": "Explain cache-aware gemm tile ordering through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "gpu-tile-programming": "Defines output tiles sharing operand panels.",
+        "memory-hierarchy": "Explains which storage levels can retain the panels across nearby consumers."
+      }
+    },
+    "non-power-of-two-tiles": {
+      "objective": "Explain non-power-of-two tile decomposition through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "gpu-tile-programming": "Defines the logical output region partitioned into exact subtiles.",
+        "tensor-core": "Grounds the restricted supported matrix-operation widths being composed."
+      }
+    },
+    "inter-wave-pipelining": {
+      "objective": "Explain inter-wave memory-compute pipelining through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "direct-global-to-shared-copy": "Provides the memory stage and explicit readiness/reuse constraints.",
+        "tensor-core": "Provides the matrix-arithmetic stage being overlapped.",
+        "simt": "Defines the wave execution grouping without assuming a cross-vendor lane count."
+      }
+    },
+    "scale-layout-packing": {
+      "objective": "Explain matrix-instruction scale-layout packing through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "quantization": "Defines payload groups and the scales that must remain paired with them.",
+        "gpu-memory-spaces": "Distinguishes shared-storage byte locations from consumer registers.",
+        "memory-coalescing": "Grounds the relation between physical access order and transfer efficiency."
+      }
+    },
+    "kernel-eligibility-contract": {
+      "objective": "Explain kernel eligibility guards and tail handling through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "cuda-kernel": "Defines the specialized execution selected or rejected by dispatch.",
+        "tensor": "Defines the shapes, strides and dtypes constrained by eligibility."
+      }
+    },
+    "stream-k": {
+      "objective": "Explain stream-k work-centric gemm scheduling through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "deterministic-split-k": "Establishes reduction partitioning, partial-result ownership and combination before the work-centric generalization."
+      }
+    },
+    "occupancy-aware-gemm-planning": {
+      "objective": "Explain occupancy-aware gemm execution planning through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "tile-wave-quantization": "Provides the discrete-round term rather than a continuous work estimate.",
+        "deterministic-split-k": "Provides the partitioned execution alternative and workspace/reduction overhead.",
+        "stream-k": "Provides the work-centric alternative compared by the planner.",
+        "kernel-autotuning": "Distinguishes predictive heuristic dispatch from measured configuration search."
+      }
+    },
+    "local-split-k": {
+      "objective": "Explain intra-workgroup split-k reduction through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "deterministic-split-k": "Defines reduction partitioning and the difference from global partial workgroups.",
+        "shared-memory": "Defines the local storage used to exchange wave partials before the local reduction."
+      }
+    },
+    "bias-seeded-accumulation": {
+      "objective": "Explain bias-seeded matrix accumulation through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "matrix-multiplication": "Defines the inner product and output into which the bias is introduced.",
+        "floating-point-reduction-order": "Explains why changing bias position need not preserve bitwise results."
+      }
+    },
+    "chiplet-aware-tile-scheduling": {
+      "objective": "Explain chiplet-aware tile scheduling through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "cache-aware-tile-ordering": "Defines the logical panel-reuse scheduling that is specialized to cache domains.",
+        "memory-hierarchy": "Grounds physically local cache domains and their locality/traffic costs."
+      }
+    },
+    "normalization-row-layout": {
+      "objective": "Explain normalization row ownership and reduction layout through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "layer-normalization": "Defines feature-axis statistics and affine output semantics.",
+        "warp-shuffle": "Provides the within-execution-group exchange used to combine row partials.",
+        "memory-coalescing": "Grounds the contiguous thread-to-feature access mapping."
+      }
+    },
+    "deterministic-normalization-gradients": {
+      "objective": "Explain deterministic normalization parameter gradients through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "layer-normalization": "Defines shared affine parameters and normalized values for each row.",
+        "gradient": "Defines the per-parameter derivatives being accumulated.",
+        "floating-point-reduction-order": "Grounds why fixed local and final reduction orders matter for repeatability."
+      }
+    },
+    "persistent-normalization-staging": {
+      "objective": "Explain persistent asynchronous normalization staging through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "persistent-kernel-execution": "Defines repeated row-block processing by a bounded grid.",
+        "direct-global-to-shared-copy": "Supplies transfer completion and reader-release conditions for the staging ring.",
+        "normalization-row-layout": "Defines row ownership and statistics over the staged values."
+      }
+    },
+    "fused-normalization-quantization": {
+      "objective": "Explain fused normalization and block-scaled quantization through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "normalization-row-layout": "Defines how normalized values are produced and retained on chip.",
+        "quantization": "Defines block scales, payload reconstruction and numerical acceptance.",
+        "kernel-fusion": "Explains avoiding an intermediate write/read while accounting for resource costs."
+      }
+    },
+    "dual-orientation-block-scales": {
+      "objective": "Explain dual-orientation block-scale outputs through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "fused-normalization-quantization": "Defines the common payload and compatible square scaling block.",
+        "scale-layout-packing": "Defines the distinct physical scale representations required by consumers."
+      }
+    },
+    "out-of-tree-compiler-extension": {
+      "objective": "Explain out-of-tree gpu compiler extensions through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "intermediate-representation": "Defines the operations and dialect semantics that a plugin extends.",
+        "jit-vs-aot-compilation": "Places registration and lowering before executable machine-code generation."
+      }
+    },
+    "contrastive-decoding": {
+      "objective": "Explain contrastive decoding through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "probability-distribution": "Defines the expert and amateur token probabilities being contrasted.",
+        "logarithm": "Grounds the difference of log probabilities as a log likelihood ratio.",
+        "llm-sampling-controls": "Provides the single-model decoding baseline distinguished from two-model scoring."
+      }
+    },
+    "elastic-net": {
+      "objective": "Explain elastic net regularization through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "regularization": "Defines loss penalties, L1 sparsity and L2 shrinkage that the mixed objective combines."
+      }
+    },
+    "local-model-serving-contract": {
+      "objective": "Explain local model serving contract through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "local-llm-inference": "Defines numerical execution and local resource constraints independently of service addressing.",
+        "http": "Defines requests, endpoints and responses whose behavior the integration must preserve."
+      }
+    },
+    "model-compression-composition": {
+      "objective": "Explain composition of model compression methods through its invariant, worked instance and validation boundary.",
+      "aliases": [],
+      "prerequisiteReasons": {
+        "post-training-quantization": "Defines a representation conversion and its calibration/acceptance boundary.",
+        "knowledge-distillation": "Defines training transfer whose student is the object subsequently compressed."
+      }
     }
   }
 }

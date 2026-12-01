@@ -21248,6 +21248,839 @@
       "contentHash": "8e1a147dff0152952cd22d12df59691ee8f5e8c45353c250858832ef9a9f3b74",
       "decision": "retain",
       "reason": "Tests the same objective and its limits; no separate mechanism is introduced. The reusable configuration artifact, external metric and held-out selection boundary form the general prompt-program search objective; score-history and reflective search remain distinct already archived specializations."
+    },
+    {
+      "candidateKey": "cand-617528e88bcd0d7c6ab1",
+      "sourceId": "bias-seeded-accumulation",
+      "contentHash": "72714bb852df9f849f6dea145be79d5fa4d0ebc8cf857c93ed43dc628539333e",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Bias-seeded matrix accumulation initializes a matrix-product accumulator with a compatible bias instead of adding that bias in a separate epilogue. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-d1bfe117aa59b75b282b",
+      "sourceId": "bias-seeded-accumulation",
+      "contentHash": "ebaf43efeb91acb926541de975f5b2c041a0f4dd7e8e62e6422307fd2cb686c5",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Bias-Seeded Matrix Accumulation using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-002e8ef69f15f37dc276",
+      "sourceId": "bias-seeded-accumulation",
+      "contentHash": "f60cca38bbe771f9e014acea5c2bed5a10147d85b87f50d0e8196091c09e108f",
+      "decision": "retain",
+      "reason": "The authored worked instance (For one output, products are 1·3 and 2·4 and bias is 5. Zero-seeded accumulation gives 0+3+8=11, then 11+5=16. Bias seeding gives 5+3+8=16. If two reduction partitions are used, seeding both with 5 an) instantiates Bias-Seeded Matrix Accumulation; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-af4332d81d1375411e01",
+      "sourceId": "bias-seeded-accumulation",
+      "contentHash": "aa55d70b3ae8ff2f93a0931742217346029a7dcea50645bf9b6d483198520958",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Bias-Seeded Matrix Accumulation; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-bdad4263d3188bd8a1dd",
+      "sourceId": "cache-aware-tile-ordering",
+      "contentHash": "4e7f51288369198b993867eb2e375f738ba8b4ee3542bf9ae239102d875216d2",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Cache-aware tile ordering schedules matrix-output tiles so nearby work reuses operand panels within the useful cache lifetime. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-f396659a2aaa55db3750",
+      "sourceId": "cache-aware-tile-ordering",
+      "contentHash": "2cb4ead154c45cef64627551dc89aa11ad5bbdbf6b39a6e8c1bc91adb8b99dd7",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Cache-Aware GEMM Tile Ordering using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-923b4214119f0746e523",
+      "sourceId": "cache-aware-tile-ordering",
+      "contentHash": "23dba912204f2e2857dac8757d987632311b9c9a58c118fcfe33a84761e4f2d0",
+      "decision": "retain",
+      "reason": "The authored worked instance (A 2 by 3 grid of output tiles has row indices 0,1 and column indices 0,1,2. The order (0,0),(1,0),(0,1),(1,1),(0,2),(1,2) keeps each B column panel near its two row consumers. Row-major traversal inst) instantiates Cache-Aware GEMM Tile Ordering; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-89bf41768f2dab70d3d3",
+      "sourceId": "cache-aware-tile-ordering",
+      "contentHash": "fc1834660d9f0e2d10f1df990a2dbf44e2112eb42a60632cac63d17528f378fe",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Cache-Aware GEMM Tile Ordering; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-e3505c3ab2096c85c4fb",
+      "sourceId": "chiplet-aware-tile-scheduling",
+      "contentHash": "e5dab407b3b9db90ec78bd44584ffdacbedbc7b777d44e2c59d61d2dbb1d273d",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Chiplet-aware tile scheduling maps logical work so operand-sharing tiles are more likely to use the same chiplet-local cache domain. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-a0671c7ca8df18ec074e",
+      "sourceId": "chiplet-aware-tile-scheduling",
+      "contentHash": "93f49f464f33212dfe7f795eca8eaf81dd91a84d72faef3bf4e40c65b8878a9c",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Chiplet-Aware Tile Scheduling using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-c30b423ff18641bb5e93",
+      "sourceId": "chiplet-aware-tile-scheduling",
+      "contentHash": "14c1843eb8b0e8d36b236bce6ae18f62849ddbf1582a5c50f2b5b74ae0b7a5d8",
+      "decision": "retain",
+      "reason": "The authored worked instance (Suppose a complete group has eight workgroups and two cache domains. A remapping can favor four adjacent logical tiles per domain rather than alternating every logical neighbor across domains. For a f) instantiates Chiplet-Aware Tile Scheduling; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-04ebb1ff4338aac91c14",
+      "sourceId": "chiplet-aware-tile-scheduling",
+      "contentHash": "fe9fce7cab2072f9db3456fb57a29fa970ba63cc46726a6da93da1bf83d7fd90",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Chiplet-Aware Tile Scheduling; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-51620d802e0dc97f9698",
+      "sourceId": "citation-support-validation",
+      "contentHash": "3e36cfd656fc67bd054bd8f81c8a4f72eff8a97437541b611c20c7b2a15abbf2",
+      "decision": "retain",
+      "reason": "The transcript/video identity, exact passage and date-scope example specializes the existing claim-to-source-version support contract. It is retained as provenance validation within Citation Support Validation, not a new media-vendor entity."
+    },
+    {
+      "candidateKey": "cand-f25f47bae5cdff7e7b49",
+      "sourceId": "cluster-launch-control",
+      "contentHash": "4ee566355bda44da181bb059f3f50a0fd5dcd4d8b4d92ae971b77f5cfd3e6653",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Cluster launch control assigns pending GPU work to available running clusters instead of relying only on a static tile assignment. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-05523320c2b82b3987a7",
+      "sourceId": "cluster-launch-control",
+      "contentHash": "22cd6f3e59042ab0d9822b7985c5b64951a73a59108d6c86c6732e3cc9dfe546",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Cluster Launch Control Tile Scheduling using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-172414079c931d94553a",
+      "sourceId": "cluster-launch-control",
+      "contentHash": "12f346f08f91b62cbcf20e998d3adb908d2fbd1749bca3b193d19be9175f3914",
+      "decision": "retain",
+      "reason": "The authored worked instance (Consider six independent tiles with costs [1,1,1,1,1,5] in arbitrary time units and two workers. A static partition can leave one worker idle near the end. Letting each available worker acquire the ne) instantiates Cluster Launch Control Tile Scheduling; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-9a7d99aa547f583eadaf",
+      "sourceId": "cluster-launch-control",
+      "contentHash": "1214f250fcea0aa02b368997a4e0afb131a3555a533d2c03ae03aa88160b0011",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Cluster Launch Control Tile Scheduling; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-a89a2bc015b405e70d29",
+      "sourceId": "contrastive-decoding",
+      "contentHash": "dd6c1fc956f2121a7b093fbffcdb27b9151d661a51df64c1f6e0b354e4e12b34",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Contrastive decoding searches for continuations with high expert-versus-amateur log-probability contrast subject to an expert plausibility constraint. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-4fe3664f894360cf704d",
+      "sourceId": "contrastive-decoding",
+      "contentHash": "db52bf4dbf4a9a5d59fadeae1aca9d7ad4b52d36aaa368f12410f3cbb0a4f07c",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Contrastive Decoding using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-ab203d717d06c7287fde",
+      "sourceId": "contrastive-decoding",
+      "contentHash": "1620a1d52e6d7253702de344a76755693dd5c2f4b7fdd94744f1708692e33a2f",
+      "decision": "retain",
+      "reason": "The authored worked instance (For tokens A,B,C, expert probabilities are [0.6,0.3,0.1] and amateur probabilities [0.8,0.19,0.01]. Their ratios are [0.75, about1.58,10]. With alpha=0.2, the plausibility threshold is 0.12, so C is e) instantiates Contrastive Decoding; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-2b29b143a8cf557fff6b",
+      "sourceId": "contrastive-decoding",
+      "contentHash": "187cd647bdfa231214bef8f5b5e007d04a9ce9c553e5cc79fe42452efc549a67",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Contrastive Decoding; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-0aedcfbc1a1794067d2e",
+      "sourceId": "cooperative-cta-matmul",
+      "contentHash": "b35124fe25e391cb138c7b20f46266afe59318495eb1768c515bdef35bd5af0a",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Multi-CTA cooperative matrix multiplication lets cooperating thread blocks share an instruction-level matrix operation under an explicit collective protocol. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-d575ff521b26f9a77820",
+      "sourceId": "cooperative-cta-matmul",
+      "contentHash": "57fe26af4addcf9f4fc0f3a39ec55e1b013019a16d602f2456fd342a38ac0f8e",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Multi-CTA Cooperative Matrix Multiplication using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-617175566d713f1a1f41",
+      "sourceId": "cooperative-cta-matmul",
+      "contentHash": "6bdb2704abbb171ff7e0a84c638ca3437202e8087db4e1e90956a3f49f902944",
+      "decision": "retain",
+      "reason": "The authored worked instance (In a two-block arrangement, each block owns different output rows and half of an operand panel. The leader waits for the required operand transfers, issues a cooperative operation and signals completi) instantiates Multi-CTA Cooperative Matrix Multiplication; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-05d04cbc6c90ea2c0ba4",
+      "sourceId": "cooperative-cta-matmul",
+      "contentHash": "66372e54ca5574a80940f514209da2c5d6e50c0766b9c663412fe30817f4615a",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Multi-CTA Cooperative Matrix Multiplication; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-9b74cb33b857802eaada",
+      "sourceId": "deterministic-normalization-gradients",
+      "contentHash": "4539fd76b3e6c939ddc6ae2212a4f3fe0ff97fe84a80f59b5d06f6d2e01ac022",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Deterministic normalization parameter gradients use disjoint partial buffers and fixed-order combination instead of racing floating-point updates. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-3e8e3fdc360e0ed126bd",
+      "sourceId": "deterministic-normalization-gradients",
+      "contentHash": "0e54236d60bd4015f665a5cd18f52b4fa170d542e98286cda73d97b28773e1b2",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Deterministic Normalization Parameter Gradients using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-b25f1579f2e209a11234",
+      "sourceId": "deterministic-normalization-gradients",
+      "contentHash": "63cf0b32e427108194dd87f2131d50d91bb138c73f6084351a560e96e0301fe0",
+      "decision": "retain",
+      "reason": "The authored worked instance (At one feature, let three rows have upstream derivatives [1,2,3] and normalized values [2,-1,0.5]. Their scale contributions are [2,-2,1.5] and bias contributions [1,2,3]. Two workgroups covering rows) instantiates Deterministic Normalization Parameter Gradients; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-255d282bd1753274ce78",
+      "sourceId": "deterministic-normalization-gradients",
+      "contentHash": "6ec0dd69c6859fa873803f7f199936650dad85adefcd36f33d21dfa88163dabe",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Deterministic Normalization Parameter Gradients; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-ee3697e5a15cbd3e25c4",
+      "sourceId": "deterministic-split-k",
+      "contentHash": "30a9dd904b7eaffbfdd56d3dccbbbf176f842baf2ae6f1d0766cb92e3caee53f",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Deterministic split-K partitions a matrix reduction across work items and combines disjoint stored partials in a fixed order. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-da1f088e0e87a7f27e0a",
+      "sourceId": "deterministic-split-k",
+      "contentHash": "db7252c29750c848a1cf616ce2e311b0d9dca139a99bf0e7fbdb06fa1badb638",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Deterministic Split-K Matrix Multiplication using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-c28b9a2e32552966b245",
+      "sourceId": "deterministic-split-k",
+      "contentHash": "522617742fb497e4a5b7b7f33d1b8293e59bb168b10797845935aaac72abbaa7",
+      "decision": "retain",
+      "reason": "The authored worked instance (Let one output be the dot product [1,2,3,4] with [5,6,7,8]. Two partitions write 1·5+2·6=17 and 3·7+4·8=53 to different slots. The reduction adds slot 0 then slot 1 to produce 70. For a 2 by 3 output,) instantiates Deterministic Split-K Matrix Multiplication; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-95b828e3fa3ce425dad3",
+      "sourceId": "deterministic-split-k",
+      "contentHash": "71be108a97c2760257565b4580b8e49a61b2e84db81f4e11f44e5fc628e11af2",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Deterministic Split-K Matrix Multiplication; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-42c21a34e3c6c9a5df75",
+      "sourceId": "direct-global-to-shared-copy",
+      "contentHash": "e6039ec2a5b1a6737fda2149943ae6a14a4e93b5908a181b19440824118a1b54",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Direct global-to-shared operand staging transfers a tile into local shared storage without first holding the payload in thread registers. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-05d1810df47ba858f256",
+      "sourceId": "direct-global-to-shared-copy",
+      "contentHash": "b227baf22eed7db19e9160d9c84f57cce3cd113bc394b94d99efccf7bc4b9abc",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Direct Global-to-Shared Operand Staging using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-20514396e2693aa9d218",
+      "sourceId": "direct-global-to-shared-copy",
+      "contentHash": "466ee0fd08bc0a1334ef917582df4d851d05254dd8f0b9dd1185b7a5e19adfe4",
+      "decision": "retain",
+      "reason": "The authored worked instance (Suppose two 8 KiB slots stage three operand tiles. Copy tile 0 into slot A, wait for its transfer, then compute from A while copying tile 1 into B. Tile 2 may enter A only after all tile-0 readers rel) instantiates Direct Global-to-Shared Operand Staging; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-b51f704916b61b33c673",
+      "sourceId": "direct-global-to-shared-copy",
+      "contentHash": "2dbb3659ad0cf0ba4db0cac633b316b5cdf63f7f6dbad41bc34b544b941ec44c",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Direct Global-to-Shared Operand Staging; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-7b9d0b21a086d5cf450f",
+      "sourceId": "dual-orientation-block-scales",
+      "contentHash": "5ff618d2d674cab5b2a5ecac5ef7261627bed5c270fad27d190f298d7b26e6a0",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Dual-orientation block scales encode one compatible square scale grid in the row- and column-oriented layouts needed by different matrix consumers. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-13c807df08e59d866afa",
+      "sourceId": "dual-orientation-block-scales",
+      "contentHash": "43e266f8e65140156f87a815790617b46043f8fdded5600ccaa2fa9925c1bf5b",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Dual-Orientation Block-Scale Outputs using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-d4fa78c0afb9f6b2da80",
+      "sourceId": "dual-orientation-block-scales",
+      "contentHash": "03c47ab78828626291000c3734a768bf00ae7fcf46a226d3812455dbf0dd20be",
+      "decision": "retain",
+      "reason": "The authored worked instance (Take a 4 by 4 value region with one scale s for the whole square. A row-group consumer can receive [s,s,s,s], while a column-group consumer receives another [s,s,s,s] in its required packed layout. Th) instantiates Dual-Orientation Block-Scale Outputs; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-b959605216c6938608c0",
+      "sourceId": "dual-orientation-block-scales",
+      "contentHash": "aa0749b4f4f751e053d6a904d0adb32005e951f2271865c0a45d1ca3aca75f4a",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Dual-Orientation Block-Scale Outputs; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-d65025549bb0caad8748",
+      "sourceId": "elastic-net",
+      "contentHash": "4c60eebe64099d81072b4b92ee13673c042e6c1e0c9ebd9adf5afc089c7c122f",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Elastic Net regularization combines an absolute-value parameter penalty with a squared-parameter penalty to balance sparsity and shrinkage. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-1cb96b033345968154d0",
+      "sourceId": "elastic-net",
+      "contentHash": "3077e3b7225a207a1253ba7627c37dcab6cdf922ddf18f85c169f37422a8b407",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Elastic Net Regularization using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-7c9dcd677c80f6a2e4a3",
+      "sourceId": "elastic-net",
+      "contentHash": "4afee88d267a87c918222858ae296ae6b378cd5be85187dfcd2d71f6e54201cc",
+      "decision": "retain",
+      "reason": "The authored worked instance (Take lambda=2 and rho=0.25. The L1 multiplier is 0.5 and the squared-sum multiplier is 0.75. For w=[2,-1], the absolute sum is3 and squared sum5, so the penalty is0.5·3+0.75·5=5.25. For [1.5,-0.5] it ) instantiates Elastic Net Regularization; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-1532c5224bd390b6e575",
+      "sourceId": "elastic-net",
+      "contentHash": "5d118d2092e711404bd6986ac065c7754f784907baa540a30bfa0a46bc518b16",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Elastic Net Regularization; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-f10bf30b193731422b53",
+      "sourceId": "fused-normalization-quantization",
+      "contentHash": "a519862501ed8bf59aad0423abe28dc4ddaf7121477aaae085cd458ed79c8a93",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Fused normalization and block-scaled quantization produce low-precision values and their scales without materializing an unneeded full-precision normalized tensor. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-f00230647ac44fa61b1b",
+      "sourceId": "fused-normalization-quantization",
+      "contentHash": "64bc8437a7bf4a3b1ae34e8008b855714adbd1516b5f8f3b006cedac728cb37c",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Fused Normalization and Block-Scaled Quantization using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-d9feccbc191f39914135",
+      "sourceId": "fused-normalization-quantization",
+      "contentHash": "07fb0265474e0af3ecde949bb8bc09f44e8a0035ea1fe59f8f3ac0990dc84100",
+      "decision": "retain",
+      "reason": "The authored worked instance (An invented 32 by 32 block contains 1,024 normalized values. Materializing and rereading BF16 adds 1,024·2·2=4,096 useful bytes before cache effects. A fused path can avoid those bytes, then emit the ) instantiates Fused Normalization and Block-Scaled Quantization; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-f328925fd94fd1ee7524",
+      "sourceId": "fused-normalization-quantization",
+      "contentHash": "af92dd7a5f69fcc27bb3770bca3996510821e3c68116d4d95fbfe49664e0fd1a",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Fused Normalization and Block-Scaled Quantization; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-0328aa5bb7dbe26bf237",
+      "sourceId": "gemm-operand-swapping",
+      "contentHash": "bb048b010ec5c4560793f059a4ceea3de7724a611376ffaf4953197869ac0260",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Transpose-based GEMM operand swapping evaluates the transposed product with exchanged operands to map an awkward shape onto a more efficient execution geometry. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-9dd1fdeec5790a7716e4",
+      "sourceId": "gemm-operand-swapping",
+      "contentHash": "8cfcce2460943c154ccb27101c4247f0de7f656e01920485303c6a69acfbd06b",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Transpose-Based GEMM Operand Swapping using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-a0046cb5ead0da64672d",
+      "sourceId": "gemm-operand-swapping",
+      "contentHash": "99d832d63ac09ef81642620cbd7e2eda9eacedf4c8c13842b41ad7daf2d442b4",
+      "decision": "retain",
+      "reason": "The authored worked instance (For A of shape 2 by 4 and B of shape 4 by 6, C has shape 2 by 6. The swapped product uses a 6 by 4 B-transpose and a 4 by 2 A-transpose to produce a 6 by 2 view. Element [j,i] in that view is exactly ) instantiates Transpose-Based GEMM Operand Swapping; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-f0b571288d51ff66b0f6",
+      "sourceId": "gemm-operand-swapping",
+      "contentHash": "1529eb8d7b7a7802f607c9f5b678502d0cbc8aafdc484d6464ee3271ee73a762",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Transpose-Based GEMM Operand Swapping; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-9f070792f89e2acc7514",
+      "sourceId": "gpu-kernel-benchmarking",
+      "contentHash": "d09404a9e64032ffabca8aef47f1a9d73cdcc5dffee6a528b63d0aa4d31b9ecb",
+      "decision": "retain",
+      "reason": "The versioned workload gate, compilation budget and explicit per-shape/geometric-mean/maximum example improve the existing benchmarking objective. These are reviewed measurement/reporting boundaries, not another kernel algorithm or a heading-derived entity."
+    },
+    {
+      "candidateKey": "cand-8b3306175f324ff57ec9",
+      "sourceId": "inter-wave-pipelining",
+      "contentHash": "8698cf1c640bbc97b07eb3e4926f937e6590ae48ec1be021706e2ed9d9b9a856",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Inter-wave pipelining phase-shifts wave groups so one group delivers operands while another executes matrix arithmetic. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-d2916740c1604e6bfa60",
+      "sourceId": "inter-wave-pipelining",
+      "contentHash": "da28dc4b41e773204f9c956514f164d3a429332176f69655c6bf0743a855b559",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Inter-Wave Memory-Compute Pipelining using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-00a2d36d4864c20e3e81",
+      "sourceId": "inter-wave-pipelining",
+      "contentHash": "c3d3a0fef4b8b24c4c7bdac9dcebab825c76ae61eadcfbd0ab8d49784d6ec681",
+      "decision": "retain",
+      "reason": "The authored worked instance (Divide eight waves into groups A and B of four. During one stage A computes on tile 0 while B prepares operands for tile 1. In the next stage their responsibilities advance. If B overwrites an operand) instantiates Inter-Wave Memory-Compute Pipelining; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-eda20bae731cccf1f2a7",
+      "sourceId": "inter-wave-pipelining",
+      "contentHash": "09a19ad5c475cdfdb98a79f51e000559951921f2391898b72160cb08cc37c4b8",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Inter-Wave Memory-Compute Pipelining; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-5f9c549c1f3810c854b1",
+      "sourceId": "kernel-eligibility-contract",
+      "contentHash": "2edd5a45dc6f910f78b01442fdf46b3f8834f901361eda1e935c62f05e83b162",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Kernel eligibility guards select a specialized implementation only when its shape, layout, alignment and option preconditions hold. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-a634f46a373d48dc8e0b",
+      "sourceId": "kernel-eligibility-contract",
+      "contentHash": "602ccf0116031dda353cfe8e6c3deda1c730d2ffcc74d6439f0b987da6600e51",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Kernel Eligibility Guards and Tail Handling using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-b8d8e32c36ae42a90209",
+      "sourceId": "kernel-eligibility-contract",
+      "contentHash": "262f3fec9bfab4133b1a6223632dd25796df29702f23a1a8c5fa8067b0919be5",
+      "decision": "retain",
+      "reason": "The authored worked instance (A specialized kernel requires both output dimensions divisible by 128 and 16-byte-aligned pointers. Shape 256 by 384 can qualify if its pointers and strides satisfy the other guards. Shape 257 by 384 ) instantiates Kernel Eligibility Guards and Tail Handling; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-96463d2df9a9b7d62f93",
+      "sourceId": "kernel-eligibility-contract",
+      "contentHash": "3b7a2e8469aa3300a3c00c29f70dcf88522de9733dcd192894c53fdbb5eeeb9a",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Kernel Eligibility Guards and Tail Handling; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-4e0dc6d7214fbe9f7e47",
+      "sourceId": "local-model-serving-contract",
+      "contentHash": "22323dc79b8804e9395b274c0eb27e669d5b507eeda55bf54174a6490d21f5e1",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: A local model serving contract binds an application to an explicit model endpoint, request/response behavior and resource boundary independently of where inference runs. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-25dba3eea556cf96268f",
+      "sourceId": "local-model-serving-contract",
+      "contentHash": "0e85087ba82ddac8e4475300f9e200f96590f5a052f3cb8c783042b81a2e1870",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Local Model Serving Contract using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-cb91ad9c55b12ab112b9",
+      "sourceId": "local-model-serving-contract",
+      "contentHash": "a960540043f6e9b5615d42976bd990b6c23f07f7d047f4bc5552db4fa92456f1",
+      "decision": "retain",
+      "reason": "The authored worked instance (An application expects one JSON response but a server returns newline-delimited streaming events by default. It may parse the first event as a complete answer and silently truncate output. Select a do) instantiates Local Model Serving Contract; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-90dc6e5a3024faf9b010",
+      "sourceId": "local-model-serving-contract",
+      "contentHash": "f3fce437db59c19be53aca94a13280fea350cd360b3f3daa63f94190ea572980",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Local Model Serving Contract; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-f08434fabd71d8081763",
+      "sourceId": "local-split-k",
+      "contentHash": "e1f98ba8762eb6ef1bf325057c7bd4f4b4abad8f5667c6d2a4a3432a5f636d5c",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Intra-workgroup split-K divides one output tile reduction among waves and combines their local partial accumulators. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-3f765b383d30993d5df9",
+      "sourceId": "local-split-k",
+      "contentHash": "58e8a707dc057d4e6ccf7c4008ef4e169418857e09e3ee3fbf9909f00eb5554d",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Intra-Workgroup Split-K Reduction using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-2da4c794144cfb074623",
+      "sourceId": "local-split-k",
+      "contentHash": "969e569927f6468c446c220ac0873ea1a1d73483046d1b4549a8442162eb8b47",
+      "decision": "retain",
+      "reason": "The authored worked instance (An eight-term dot product has contributions [1,2,3,4,5,6,7,8]. Four waves can sum consecutive pairs into local partials 3,7,11 and15. After the barrier, one declared reduction combines them to 36. The) instantiates Intra-Workgroup Split-K Reduction; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-6a9b8379bfc138d80765",
+      "sourceId": "local-split-k",
+      "contentHash": "54529519c194aa285bba89b30da34b1ea389fd3be5a0b66563be74f61277a5bf",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Intra-Workgroup Split-K Reduction; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-eec82b79d7bbd20d6d22",
+      "sourceId": "model-compression-composition",
+      "contentHash": "12befb7498bf70fdba817e9faadeee9cfc623182ea2d00e58e72ae230a4f78e1",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Model compression composition sequences compatible representation and training changes while measuring their interactions rather than multiplying isolated savings. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-8c34dd8afca9dd8bbf16",
+      "sourceId": "model-compression-composition",
+      "contentHash": "ecdf9ecb6d2e377265d7720c613a88ec1bcf42a8c6be346b4af064b125fa9305",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Composition of Model Compression Methods using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-98e68cb735deb29ead38",
+      "sourceId": "model-compression-composition",
+      "contentHash": "59aa6c2d36c09bd5412f3f0cde76d00c87d8dfb190aa60f59344a448f82db542",
+      "decision": "retain",
+      "reason": "The authored worked instance (Suppose the original uses100 memory units, a student60, and quantizing that student yields25 including metadata. Its observed combined saving is100/25=4 times. Multiplying a separately measured teache) instantiates Composition of Model Compression Methods; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-d9ab16b746d27fba91aa",
+      "sourceId": "model-compression-composition",
+      "contentHash": "a2440df685e04d787a85f5258e6bcec577128e3dbb0b2592e0e30de7824eda66",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Composition of Model Compression Methods; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-25cdd762d9e0411fa01f",
+      "sourceId": "non-power-of-two-tiles",
+      "contentHash": "87cd45658c6a94164134d1ea6407eae4ef52212aa096cf0a1ebb5aa89092d659",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Non-power-of-two tile decomposition composes supported subtiles to cover an awkward logical extent with less padded work. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-867228508554f6656a1a",
+      "sourceId": "non-power-of-two-tiles",
+      "contentHash": "0dc365792a95f0ada7fc620c825fc5c69d593e97666e9abc2ca693b95976ea16",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Non-Power-of-Two Tile Decomposition using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-108f07f2827e3f6003b2",
+      "sourceId": "non-power-of-two-tiles",
+      "contentHash": "fb986998866c2b98c92c5e4c2d80dadaca2580ba0f3120969c170e92f65cee70",
+      "decision": "retain",
+      "reason": "The authored worked instance (A desired width of 208 can be split into widths 128,64 and16. Compared with padding to 256, the logical arithmetic width drops by 48 columns, or 48/256=18.75% of that padded width. Three pieces still ) instantiates Non-Power-of-Two Tile Decomposition; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-8c834c480f83c9e8362b",
+      "sourceId": "non-power-of-two-tiles",
+      "contentHash": "dcb5abada296c7b03b7f104e1bdbf76a899cf7e10f0400da3f88d50a73b8b02e",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Non-Power-of-Two Tile Decomposition; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-ec2fc9789226b7c304b4",
+      "sourceId": "normalization-row-layout",
+      "contentHash": "c7c0f0da0f872f0beb830ee8b3da9082518df9d4138a5f7c5bbe6cc6a22052db",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Normalization row layout assigns features and rows to threads so loads and statistics reductions cooperate efficiently. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-93bd50336d80cf4fb566",
+      "sourceId": "normalization-row-layout",
+      "contentHash": "3841c17cdaef1ef37526d85dc6cfd13588470a2451aa01a061a1cebec9dcec66",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Normalization Row Ownership and Reduction Layout using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-d69795ba757a4c860280",
+      "sourceId": "normalization-row-layout",
+      "contentHash": "8b1aba5f2e51b12dc03fdba9623c133c95c48939d9f164277263eab1e35d67ab",
+      "decision": "retain",
+      "reason": "The authored worked instance (For two rows of 48 features, assign 16 participating lanes to each row and three contiguous values per lane. Each lane forms a local partial over three values, and the 16 lanes combine those partials.) instantiates Normalization Row Ownership and Reduction Layout; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-1426650cd03213ff740b",
+      "sourceId": "normalization-row-layout",
+      "contentHash": "eca463cc5b91dee3d2febc4a0aa4508abd988492d1bf8b889d8d9bd0909f3837",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Normalization Row Ownership and Reduction Layout; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-e8da8be6a8c8f22d955a",
+      "sourceId": "occupancy-aware-gemm-planning",
+      "contentHash": "6c744dd22e534feeb7f56d2daed34fe0cf78565a9ba65f373adc672489a08fc7",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Occupancy-aware GEMM planning compares execution families with a cost model that includes discrete scheduling rounds and reduction overhead. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-c5fdb2bf4bf7c1510a73",
+      "sourceId": "occupancy-aware-gemm-planning",
+      "contentHash": "3362ae9e4cb726cce95160e50ef3cf4f4074c6f388b1bb81e6248e4edfd275a9",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Occupancy-Aware GEMM Execution Planning using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-8c2e7d5cea66e273ef67",
+      "sourceId": "occupancy-aware-gemm-planning",
+      "contentHash": "aff92e3f78cbd805a350f8357bc5cd7936108cc7ff2ff39ff1e75424fb9a79fd",
+      "decision": "retain",
+      "reason": "The authored worked instance (Assume eight available slots and four direct tiles taking 20 time units each, so the direct estimate is 20. Two K partitions create eight partial tiles taking an estimated 11 units, plus 4 units for w) instantiates Occupancy-Aware GEMM Execution Planning; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-a4443edc416586cdf463",
+      "sourceId": "occupancy-aware-gemm-planning",
+      "contentHash": "b4342a3d40be620f72774e0726f81e6ea08bec257baad3f79f94d393d6dc68fb",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Occupancy-Aware GEMM Execution Planning; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-5d534a50543c20b0e703",
+      "sourceId": "out-of-tree-compiler-extension",
+      "contentHash": "a525bcdc1ce69de652385a690ee4da8997f9f98f4293881c0bbb1a314de8d9ad",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: An out-of-tree GPU compiler extension registers additional intermediate operations and lowering passes through a supported plugin boundary. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-6551b887cf1138a73796",
+      "sourceId": "out-of-tree-compiler-extension",
+      "contentHash": "0e5a045fc966ca26e7de18cbb5ac3ac261592685d926b83e1293e4a78bf28988",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Out-of-Tree GPU Compiler Extensions using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-8e7a42c86acf0037fa85",
+      "sourceId": "out-of-tree-compiler-extension",
+      "contentHash": "6f22f567aab9eda94140590a12da5a58aa30742cf98ebae94ff164bcb6cfc864",
+      "decision": "retain",
+      "reason": "The authored worked instance (A hypothetical frontend emits an asynchronous tile-load operation. The extension registers that operation, verifies its operands and lowers it to one backend's supported copy instruction. A second bac) instantiates Out-of-Tree GPU Compiler Extensions; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-ecacd0b030549dda209d",
+      "sourceId": "out-of-tree-compiler-extension",
+      "contentHash": "7f6eaacddad9084d9dc625debcb4639d09bb417f78c1cb22192d403766e62fb4",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Out-of-Tree GPU Compiler Extensions; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-f7542cf3b826fe3d5a66",
+      "sourceId": "persistent-normalization-staging",
+      "contentHash": "21b3d76db931aa30bfc6a9f5636eb43fcfe42213cea059defc1a6b548fc01563",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Persistent normalization staging overlaps transfers of upcoming row blocks with statistics and output work through an explicitly owned buffer ring. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-fa42b5253de94fa07e4e",
+      "sourceId": "persistent-normalization-staging",
+      "contentHash": "7f7f9d087120eb0473e5931b8b10016444b0698804441ba1e65a85d07755466d",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Persistent Asynchronous Normalization Staging using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-ad0a8cd8e7a894757a5c",
+      "sourceId": "persistent-normalization-staging",
+      "contentHash": "7969514e61b94b4f1ca67b8a9f6cfefdc632976cc9cbbe71d207a03d98eb7cb3",
+      "decision": "retain",
+      "reason": "The authored worked instance (A 384-feature row can be staged as three 128-feature chunks instead of a padded 512-feature tile. For 32 BF16 rows, one stage occupies 32·384·2=24,576 bytes, or 24 KiB. Two stages require 48 KiB befor) instantiates Persistent Asynchronous Normalization Staging; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-308a592a83f617fac30e",
+      "sourceId": "persistent-normalization-staging",
+      "contentHash": "a93bc39af28ccc5f491b1e3d37d9367bfb5d88eb56929eceaa9244654047d211",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Persistent Asynchronous Normalization Staging; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-2cf72900a2099736edb0",
+      "sourceId": "scale-layout-packing",
+      "contentHash": "b8a9ebfb76d7f60fc17c9542160ddae08fc7208a3eb4154a3a2d38bdcf609034",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Scale-layout packing arranges quantization metadata in the byte and lane order consumed by a matrix instruction. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-3c130c78bb6cf8c56010",
+      "sourceId": "scale-layout-packing",
+      "contentHash": "475e9fd5846f653f91aa07ac41b8da008f1e0b1cb2ed053a0ff74a0a27a91ce5",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Matrix-Instruction Scale-Layout Packing using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-13bdf62e3434629fb878",
+      "sourceId": "scale-layout-packing",
+      "contentHash": "5241eb1278d93623d758e3df77388a7a2a09610aa045720efddbb06e99407a4d",
+      "decision": "retain",
+      "reason": "The authored worked instance (Let scales s0,s1,s2,s3 be required in that order by one lane. They originally occupy byte offsets 0,128,256,384. Packing them at 0,1,2,3 permits one aligned four-byte load instead of four separate byt) instantiates Matrix-Instruction Scale-Layout Packing; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-e17010d06a729e650c32",
+      "sourceId": "scale-layout-packing",
+      "contentHash": "4ad51afe3504bd0f6ed8c2272378e7a86314a608aada3c4aca6cccbcc9da9407",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Matrix-Instruction Scale-Layout Packing; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-07c5e6a05cd81a29aa60",
+      "sourceId": "stream-k",
+      "contentHash": "16839bfc1d5a71d0bcbc398529c193563ea2df606cf7997bb96b69644c905292",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Stream-K balances matrix multiplication by partitioning tile-and-reduction work rather than assigning only whole output tiles. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-f5bdd4b57c3b54a6f4dc",
+      "sourceId": "stream-k",
+      "contentHash": "0fd32ba6b2c4fc75ad8b6b3e260f2f1d54b4fe43011d88b5cb12759bd2899160",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Stream-K Work-Centric GEMM Scheduling using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-f73526647bf61fb2deca",
+      "sourceId": "stream-k",
+      "contentHash": "f930619f713551701d9a0ae2de2da7626922750f455f9bdcfdbc3c2b5b6293d9",
+      "decision": "retain",
+      "reason": "The authored worked instance (Four output tiles each require six reduction steps, giving 24 tile-step units. Six workers can receive four units each. Worker 0 processes tile 0 steps 0–3; worker 1 processes tile 0 steps 4–5 and til) instantiates Stream-K Work-Centric GEMM Scheduling; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-5907c42b32c64b428537",
+      "sourceId": "stream-k",
+      "contentHash": "95280031514c3ed5fcfe7e1435444019d66dab816e849eded6029f5192eaa969",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Stream-K Work-Centric GEMM Scheduling; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-71420802056b35494328",
+      "sourceId": "tensor-memory-handoff",
+      "contentHash": "c184cbebd44844a02b6843669e404ebfc77eb1744b24c8beb3052220a04eca51",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Tensor-memory handoff separates asynchronous matrix completion, epilogue reads and accumulator-buffer reuse. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-05f3d059f77289319d1e",
+      "sourceId": "tensor-memory-handoff",
+      "contentHash": "cd456fe7860d586f75d1c262d1774527ecb2a2ad4ca6ee3031c37021ea08ae2d",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Tensor-Memory Accumulator Handoff using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-a44d192543f6b4277caa",
+      "sourceId": "tensor-memory-handoff",
+      "contentHash": "20ca028a2ebab6a10b58377e5a53ce10f5f2c1d13620d8f1d3fc2c9f3856f6ac",
+      "decision": "retain",
+      "reason": "The authored worked instance (Use accumulator buffers X and Y. The matrix engine computes tile 0 into X, signals X full, then starts tile 1 in Y. The epilogue copies tile 0 from X into registers and releases X; global stores of th) instantiates Tensor-Memory Accumulator Handoff; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-7b00bbdaaea037d728ae",
+      "sourceId": "tensor-memory-handoff",
+      "contentHash": "fbb89801562f98a3d14704ef9e7aab33c0f6a36e9e3e6e9cad0ecfe5f302f286",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Tensor-Memory Accumulator Handoff; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-4389f01dbc3ae07ce60f",
+      "sourceId": "tile-wave-quantization",
+      "contentHash": "05624e5d0a8440fe1506d5c9b1b726815e871220956806286591e2f8171aced4",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Tile-wave quantization is the discrete scheduling cost created when a tiled workload does not fill an integer number of device execution rounds. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-07cab77cc1e49f65f687",
+      "sourceId": "tile-wave-quantization",
+      "contentHash": "3ef7dbe150213d585d3e341c7f4d52ddafc8be76c01596dc84221a0c2c631256",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Tile Shape and Wave Quantization using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-cc9f22c1d09cc6ca9a9e",
+      "sourceId": "tile-wave-quantization",
+      "contentHash": "9deae91ff5597d5733d041597f49d2ada25680dddacc6ceccfbfa40eb1285d2b",
+      "decision": "retain",
+      "reason": "The authored worked instance (Assume eight equal-speed slots and nine equal-cost tiles. Nine tiles require two rounds, with only one slot busy in the second. If a different tile shape creates sixteen tiles whose per-tile time is 0) instantiates Tile Shape and Wave Quantization; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-58f03326ff78a5c7d54c",
+      "sourceId": "tile-wave-quantization",
+      "contentHash": "1f672db8a176262264822b9f3d1e9017ad710e368489940fedff6bf08a8e7345",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Tile Shape and Wave Quantization; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-5915ea9b12738526435a",
+      "sourceId": "warp-specialized-gemm-pipeline",
+      "contentHash": "4d3b3da58f09e2ed062654cb13cd1b603e6393bab8353ac6113291919032c23b",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: A warp-specialized GEMM pipeline assigns loading, matrix execution and output work to cooperating worker groups with explicit storage lifetimes. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-19626512745211e15dd4",
+      "sourceId": "warp-specialized-gemm-pipeline",
+      "contentHash": "fafb78beba0278d391b058b43a152394e897b53b0ab71ca05e61a3273d567140",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Warp-Specialized Asynchronous GEMM Pipeline using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-3bc4719bf36883eac881",
+      "sourceId": "warp-specialized-gemm-pipeline",
+      "contentHash": "eaef1845dda2d61ee1992318ac39f2b8a3fd9a3374cde77f9a58bb79c5829a80",
+      "decision": "retain",
+      "reason": "The authored worked instance (With two operand slots, a producer fills B while a consumer multiplies from A. Once multiplication has finished reading A, A becomes reusable even if the output stage still handles an older accumulato) instantiates Warp-Specialized Asynchronous GEMM Pipeline; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-42a215c3edc60d25ec0b",
+      "sourceId": "warp-specialized-gemm-pipeline",
+      "contentHash": "bc164beb1e892fa168be7d2f16b0cf9f18a10b6ca29d9c97eeac0549afed5c67",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Warp-Specialized Asynchronous GEMM Pipeline; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-815f43c88868b9d6d793",
+      "sourceId": "zero-copy-layout-reinterpretation",
+      "contentHash": "5aef1f7f0ac1edee81a6eba073cae1ed7f9935ac6c3c4f8367f0961ebc215826",
+      "decision": "retain",
+      "reason": "Defines the single canonical objective: Zero-copy layout reinterpretation changes the indexing view of stored operand bytes without materializing a rearranged tensor. This definition is retained within that entity, not split by its heading."
+    },
+    {
+      "candidateKey": "cand-a67390eed740130f37bf",
+      "sourceId": "zero-copy-layout-reinterpretation",
+      "contentHash": "034118cfb811d0a7a3a11dcb5f2ac64769b794aa316ac6390b95904c8eabbae4",
+      "decision": "retain",
+      "reason": "Explains the invariant and causal operation of Zero-Copy Operand Layout Reinterpretation using its separately reviewed prerequisite placement; its parts jointly teach this objective rather than creating another entity."
+    },
+    {
+      "candidateKey": "cand-035307fe6031b71a5190",
+      "sourceId": "zero-copy-layout-reinterpretation",
+      "contentHash": "80028e1aa5cd3324056689b28cc56e209f58b9c8383588cca4f9fdf3e27f734b",
+      "decision": "retain",
+      "reason": "The authored worked instance (Six stored values [1,2,3,4,5,6] form a 2 by 3 array with element strides [3,1]. A 3 by 2 transposed view uses strides [1,3]; its rows are [1,4], [2,5] and [3,6]. No payload moved. A consumer requiring) instantiates Zero-Copy Operand Layout Reinterpretation; invented values are pedagogical support, not an independent concept."
+    },
+    {
+      "candidateKey": "cand-ee55173e36f5b15bf52e",
+      "sourceId": "zero-copy-layout-reinterpretation",
+      "contentHash": "a0763626037972c08327356890ac6ae62463a3c552ccca9a9218ee116d5a27f1",
+      "decision": "retain",
+      "reason": "The question, counterexample and measurement limits delimit Zero-Copy Operand Layout Reinterpretation; this supporting acceptance boundary does not create an additional learning objective."
+    },
+    {
+      "candidateKey": "cand-14c80cb5f37ff714412e",
+      "sourceId": "gpu-kernel-benchmarking",
+      "contentHash": "c7eaebc2f1a82cc4c726228f9804f92604b6f970cea55de09e28fe369c6300ad",
+      "decision": "retain",
+      "reason": "Isolated live allocation versus allocator reserve, teardown, reset intervals and matched generation boundaries are reviewed measurement-validity conditions inside GPU Kernel Benchmarking. The 12+5 GiB example demonstrates confounding, not an additional model or allocator entity."
     }
   ]
 }

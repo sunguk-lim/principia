@@ -5,10 +5,10 @@ summary: Structured output masks grammar-illegal tokens during decoding so compl
 type: concept
 tags: [ml/llm/reasoning]
 prereqs: [softmax, probability-distribution]
-sources: [https://openai.com/index/introducing-structured-outputs-in-the-api/, https://json-schema.org/overview/what-is-jsonschema]
+sources: [https://openai.com/index/introducing-structured-outputs-in-the-api/, https://json-schema.org/overview/what-is-jsonschema, https://arxiv.org/html/2305.14739v1]
 status: explained
 created: 2026-06-23
-updated: 2026-10-21
+updated: 2026-12-03
 ---
 
 # Structured Output
@@ -160,6 +160,12 @@ role. All of them reduce to the same primitive shown above: track the state,
 compute the legal set, mask illegal logits to $-\infty$, let [[softmax]]
 renormalize over the survivors, sample, advance.
 
+## Composing constraints with contrastive scores
+
+When generation combines two score streams, compute the combined finite logits first and then mask the final vocabulary to grammar-legal tokens. A grammar mask is not a finite model score to subtract: applying negative infinity to the subtracted stream can create positive infinity or an undefined infinity-minus-infinity expression. Renormalize over the legal set; if a separate plausibility filter leaves no legal candidate, follow an explicit recovery or failure policy rather than silently emit an illegal token. Do not manufacture a fallback by ignoring an application constraint.
+
+For invented legal tokens A and B, combined scores 2 and 1 give probabilities e^2/(e^2+e)=0.7311 and 0.2689 after all illegal tokens are excluded. A third, illegal token with score 9 still gets zero probability. This is an algebraic composition rule, not evidence that a particular API exposes the required score-processing controls. Validate parser/schema completion, refusal/truncation paths and value correctness separately; semantically agreeing model streams need not have identical complete distributions.
+
 ## Prerequisites
 
 - [[softmax]]
@@ -168,3 +174,5 @@ renormalize over the survivors, sample, advance.
 
 - [OpenAI, “Introducing Structured Outputs in the API”](https://openai.com/index/introducing-structured-outputs-in-the-api/) — describes compiling JSON Schema to a grammar and dynamically masking invalid next tokens during sampling.
 - [JSON Schema, “What is JSON Schema?”](https://json-schema.org/overview/what-is-jsonschema) — defines JSON Schema as a declarative language for JSON structure and constraints, validated by a schema validator.
+
+- <https://arxiv.org/html/2305.14739v1>

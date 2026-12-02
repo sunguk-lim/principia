@@ -21,4 +21,3 @@ Use contextual probabilities (0.6,0.4) and question-only probabilities (0.8,0.2)
 ## Check your understanding
 
 Does a large weight mean the context is right? No. Disagreement cannot identify the truthful side. Test variable-conflict and no-conflict cases, corrupted contexts, vocabulary alignment and log-base handling. Compare ordinary decoding, fixed-strength CAD and the adaptive rule under matched scoring and generation budgets. Track quality, support, validity, latency and cache memory independently; the published gains apply to its evaluated datasets and models.
-

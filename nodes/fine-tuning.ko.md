@@ -33,4 +33,3 @@ $$\theta \leftarrow \theta - \eta\,\nabla \mathcal{L}_{\text{task}}(\theta)$$
 
 - <https://arxiv.org/abs/2210.11416>
 - <https://huggingface.co/docs/transformers/main/en/chat_templating>
-

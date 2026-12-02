@@ -189,4 +189,3 @@ $-\infty$로 덮어쓴다:
 
 - [OpenAI, “Introducing Structured Outputs in the API”](https://openai.com/index/introducing-structured-outputs-in-the-api/) — JSON 스키마를 문법으로 컴파일하고 샘플링 중 유효하지 않은 다음 토큰을 동적으로 마스킹하는 방식을 설명한다.
 - [JSON Schema, “What is JSON Schema?”](https://json-schema.org/overview/what-is-jsonschema) — JSON 스키마를 JSON 구조와 제약을 선언하는 언어로 정의하고 검증기가 적합성을 검사한다고 설명한다.
-

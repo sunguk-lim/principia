@@ -2754,13 +2754,6 @@
       "reason": "Going down: send() to the wire, one envelope per layer is supporting explanation for the canonical Network Stack objective, not a separately learnable entity."
     },
     {
-      "candidateKey": "cand-4d5c94a8fd970a50ea7d",
-      "sourceId": "fine-tuning",
-      "contentHash": "e0d3b5e6eb71710e3e4c9bc9e649eaafdf0046533cfff08727d8979b78dfb074",
-      "decision": "retain",
-      "reason": "Overview is supporting explanation for the canonical Fine-tuning objective, not a separately learnable entity."
-    },
-    {
       "candidateKey": "cand-4d6267af91354691d9b3",
       "sourceId": "log-record",
       "contentHash": "ce9f8abe97634a268dea1e8a989c8765640216b7605de8991b9c673513319f25",
@@ -22081,6 +22074,411 @@
       "contentHash": "c7eaebc2f1a82cc4c726228f9804f92604b6f970cea55de09e28fe369c6300ad",
       "decision": "retain",
       "reason": "Isolated live allocation versus allocator reserve, teardown, reset intervals and matched generation boundaries are reviewed measurement-validity conditions inside GPU Kernel Benchmarking. The 12+5 GiB example demonstrates confounding, not an additional model or allocator entity."
+    },
+    {
+      "candidateKey": "cand-180ce6ea6ad8a609ad5a",
+      "sourceId": "adaptive-context-aware-decoding",
+      "contentHash": "bf58818d0c60ddf0b8ca851486f252805bf50bf351fac00258bd93252fe0d7a7",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical adaptive-context-aware-decoding entity; it is not an additional entity produced by a heading.",
+      "targetId": "adaptive-context-aware-decoding"
+    },
+    {
+      "candidateKey": "cand-cf6200ed1a27f6dba620",
+      "sourceId": "adaptive-context-aware-decoding",
+      "contentHash": "018caa33eebfc8570ffc2d9f1fa996978aceeb63bdd624861d43fa52c9828fbc",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit adaptive-context-aware-decoding; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-5de60632a7d25f9d9ec8",
+      "sourceId": "blockwise-quantization-storage",
+      "contentHash": "8a4649ae4d4470bb6b9e0994c2b840d0747fe2345ff3fcaea813875efa038c3f",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical blockwise-quantization-storage entity; it is not an additional entity produced by a heading.",
+      "targetId": "blockwise-quantization-storage"
+    },
+    {
+      "candidateKey": "cand-36e3f9a21e4c4a9c8039",
+      "sourceId": "blockwise-quantization-storage",
+      "contentHash": "45a7f24d712a5da96689b15242b4d9b1637fcc684e4d78fdd4db57d68a00aa2f",
+      "decision": "retain",
+      "reason": "Derives nominal-code plus block-metadata accounting and effective bits per value; Q4 layouts illustrate the same storage objective, not a separate numerical algorithm."
+    },
+    {
+      "candidateKey": "cand-74306978158321c3ff29",
+      "sourceId": "blockwise-quantization-storage",
+      "contentHash": "9ec6b35be36d13a572848559f1fc8726717180191fb76d72ce658f1fbf9bcca4",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises blockwise-quantization-storage with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-36336b43a7f8c7e1cdb2",
+      "sourceId": "blockwise-quantization-storage",
+      "contentHash": "aaac384602540d8a384108eaed50835af5de4814d63712a5c1572d95bf3576f1",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit blockwise-quantization-storage; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-4c6c598750a90e0d2f5e",
+      "sourceId": "context-aware-decoding",
+      "contentHash": "d66e130d47bfd810c8f39d387530d6acc7b166a19fb620769f26042ddfc2a7f2",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical context-aware-decoding entity; it is not an additional entity produced by a heading.",
+      "targetId": "context-aware-decoding"
+    },
+    {
+      "candidateKey": "cand-b04851fc5c00886bccfe",
+      "sourceId": "context-aware-decoding",
+      "contentHash": "eb13e12eda7b9414bf92b234efeddd6c84aa8402b8f6aa70617f6517e494f0bc",
+      "decision": "retain",
+      "reason": "Defines matched-prefix conditional distributions and normalized log-ratio reweighting; the equal-distribution invariant and alpha-zero limit qualify this same inference objective."
+    },
+    {
+      "candidateKey": "cand-4eeb49632cda6257010b",
+      "sourceId": "context-aware-decoding",
+      "contentHash": "c35e7bc352eef252a92eb2bf36f5c86ab6e885bb63cdf029a00d96874fcdd84d",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises context-aware-decoding with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-53d9b81759fcc2ea44e5",
+      "sourceId": "context-aware-decoding",
+      "contentHash": "bb5a0b7e09dc76bbaf0806268a5bb9ecf7a683a3cf33a46f1949a36d12d6f42d",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit context-aware-decoding; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-6789367105f3fe262a91",
+      "sourceId": "faithfulness-versus-factuality",
+      "contentHash": "4e7b29efc904104c465b6096e57efb82de8c0649d89b59068d4f6fe73bd8bd5b",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical faithfulness-versus-factuality entity; it is not an additional entity produced by a heading.",
+      "targetId": "faithfulness-versus-factuality"
+    },
+    {
+      "candidateKey": "cand-0f58cd502cb7b8013e8c",
+      "sourceId": "faithfulness-versus-factuality",
+      "contentHash": "06fcb43a3fbdb57d87220399d2c5e189c7fdd77c79164b891d1113fe759d440b",
+      "decision": "retain",
+      "reason": "Separates evidence entailment and independently scoped truth targets with explicit denominators; task-contract caveats prevent conflating the two measurements."
+    },
+    {
+      "candidateKey": "cand-847466327c51d59edf57",
+      "sourceId": "faithfulness-versus-factuality",
+      "contentHash": "d1adae1c053446c3e719bec03d5553a6f2962dd11162c2da978e2f84a930312b",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises faithfulness-versus-factuality with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-143eddf066ab704939f6",
+      "sourceId": "faithfulness-versus-factuality",
+      "contentHash": "4ba9d1b9ab9f4ebdfed942eb383a1f319a90abafb6f6f3e2c2351d00ea00cd6a",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit faithfulness-versus-factuality; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-c8e9a68a9aea2b102527",
+      "sourceId": "fine-tuning",
+      "contentHash": "9ba704220332fa2e7153f2f8fc1d0de459a964a457c4f1f60189d731e74d58da",
+      "decision": "retain",
+      "reason": "Continued weight adaptation is the canonical objective; base continuation versus instruction response examples refine training-data and rendering distinctions without creating a duplicate adaptation entity."
+    },
+    {
+      "candidateKey": "cand-dbc55a7ca5629a265055",
+      "sourceId": "fine-tuning",
+      "contentHash": "3009d98c67cb088740ef237669fc86836534f5d85881c7f494e40b1f20652ce9",
+      "decision": "retain",
+      "reason": "Continued weight adaptation is the canonical objective; base continuation versus instruction response examples refine training-data and rendering distinctions without creating a duplicate adaptation entity."
+    },
+    {
+      "candidateKey": "cand-900b86836a35739505b4",
+      "sourceId": "gguf",
+      "contentHash": "f118dea89a078c2f5ce823e141e5b214feb0c0dc1b69b3a0e9fb5e5fa2b3feb8",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical gguf entity; it is not an additional entity produced by a heading.",
+      "targetId": "gguf"
+    },
+    {
+      "candidateKey": "cand-420813bb0d488c4ded8d",
+      "sourceId": "gguf",
+      "contentHash": "e930e10d65118ddefae6226ec784d23b9f82a042c65c9bd874af6de664a4fa45",
+      "decision": "retain",
+      "reason": "Separates binary container metadata/descriptors from tensor encoding and runtime architecture support; these are the defining compatibility layers of this container."
+    },
+    {
+      "candidateKey": "cand-cdf4b5565e5870ca722b",
+      "sourceId": "gguf",
+      "contentHash": "f5c877f52e5463aa60dbc3ab9a305484d1f30a11af3bb34322e52c241d3022e8",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises gguf with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-2acaa7b84a0a10c5c22f",
+      "sourceId": "gguf",
+      "contentHash": "f88c9af18eb1b71f30f894dd2aeefdfd28916859d0ba90f6fc85927426f41da9",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit gguf; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-8f965e92020a502a2e9a",
+      "sourceId": "jensen-shannon-divergence",
+      "contentHash": "ea83a150c632fa2ca5b444459e8bed8f43a6ef718783558c9f26393d006ba29d",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical jensen-shannon-divergence entity; it is not an additional entity produced by a heading.",
+      "targetId": "jensen-shannon-divergence"
+    },
+    {
+      "candidateKey": "cand-8bb270d41edb20f9f54f",
+      "sourceId": "jensen-shannon-divergence",
+      "contentHash": "627da204aa7e6154849d559ce5429f0d94b95dd62f2c0919d906d11132ccb17c",
+      "decision": "retain",
+      "reason": "Defines midpoint KL averaging, symmetric finite support behavior, logarithm-base bounds and the distinct square-root distance; each clause qualifies the same quantity."
+    },
+    {
+      "candidateKey": "cand-3fc01e982e043ee669af",
+      "sourceId": "jensen-shannon-divergence",
+      "contentHash": "e8d577c9a9a690be537d753e7552db220c0160b0f310af68457c9e2d60bd3a11",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises jensen-shannon-divergence with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-1fcabeec6cef05a4f0b7",
+      "sourceId": "jensen-shannon-divergence",
+      "contentHash": "69b7cbf9f7bbcaf17249c092b1e30e77300a4b8c0bcb81e34a39ece50ed0e51a",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit jensen-shannon-divergence; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-59a3b89c0be3e99f0181",
+      "sourceId": "knowledge-conflict-evaluation",
+      "contentHash": "c796473951a6f0e3bd430ef6e251d5779feec14170c4c83ea4723fd6cd485e75",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical knowledge-conflict-evaluation entity; it is not an additional entity produced by a heading.",
+      "targetId": "knowledge-conflict-evaluation"
+    },
+    {
+      "candidateKey": "cand-b05463e027847b0244e7",
+      "sourceId": "knowledge-conflict-evaluation",
+      "contentHash": "db18b575ee119abdb2ae5ff3980fcfa6ee3db2cbeb5a74babdee8ed711e8737f",
+      "decision": "retain",
+      "reason": "Constructs conflict, aligned and corrupted-context slices and defines matched baseline and truth/support measurements; these are one evaluation design rather than a decoding algorithm."
+    },
+    {
+      "candidateKey": "cand-a217be2dd35bc1831216",
+      "sourceId": "knowledge-conflict-evaluation",
+      "contentHash": "71428da6557acab6396995924b8845a4bc106142331e61dd438c03d6075fc0c5",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises knowledge-conflict-evaluation with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-f07da3fec3688812787b",
+      "sourceId": "knowledge-conflict-evaluation",
+      "contentHash": "9217a70f4aadf91358a89199335676248178c114f090712f858398e816216b7c",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit knowledge-conflict-evaluation; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-3989d1dbdb679788d6d9",
+      "sourceId": "model-artifact-contract",
+      "contentHash": "9e06a0268743f956d1724045dcd91df64b614859bb2e6ac76dc9ec5a741a4a4e",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical model-artifact-contract entity; it is not an additional entity produced by a heading.",
+      "targetId": "model-artifact-contract"
+    },
+    {
+      "candidateKey": "cand-ffa65cdf2d911f79363b",
+      "sourceId": "model-artifact-contract",
+      "contentHash": "dee56ee7d0b86eac6883f7fce6ce307fd5805097b9e82619193e6f75959f0acf",
+      "decision": "retain",
+      "reason": "Binds immutable checkpoint and transformation identity to model configuration, tensor types and preprocessing; loadability and measured performance remain distinct acceptance conditions."
+    },
+    {
+      "candidateKey": "cand-f2c6fc4f84e2976689f4",
+      "sourceId": "model-artifact-contract",
+      "contentHash": "561bcc0bf45067de5d4bad5661c4bfb9dca348adcd2ffba32753318f12ca5c61",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises model-artifact-contract with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-b8f59d3df25a0e6fc4dc",
+      "sourceId": "model-artifact-contract",
+      "contentHash": "92cdfd46e26a38470f93ff803e0346d805b26a11c1c3cd44798ec59d3077ad35",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit model-artifact-contract; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-c7006c13e0c76fcc23de",
+      "sourceId": "model-tokenizer-contract",
+      "contentHash": "bbf49bc6754651cd8adbf0fac0fcab9215919899602fc7e57853b67c4151e726",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical model-tokenizer-contract entity; it is not an additional entity produced by a heading.",
+      "targetId": "model-tokenizer-contract"
+    },
+    {
+      "candidateKey": "cand-b4a463cb916ef45b3255",
+      "sourceId": "model-tokenizer-contract",
+      "contentHash": "e923654da2f0485b211008efc5a688854b37398cfdcf678460dc673fcaef18c3",
+      "decision": "retain",
+      "reason": "Explains the learned input/output meaning of vocabulary IDs, special tokens and rendering under a pinned checkpoint; equal shapes and round trips are insufficient."
+    },
+    {
+      "candidateKey": "cand-20f07057ab3e95c24b31",
+      "sourceId": "model-tokenizer-contract",
+      "contentHash": "a987a5ff7afba1a37243c6c2a78986877b60ed91437533f04242024c90fe00b6",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises model-tokenizer-contract with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-389f2a668be491004352",
+      "sourceId": "model-tokenizer-contract",
+      "contentHash": "208e0f7b4165fefa327571fdcf17b8247d9c384023e0d5deba4c33868a37770e",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit model-tokenizer-contract; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-6f013b212d6b594733f6",
+      "sourceId": "online-feature-lookup",
+      "contentHash": "ee3c4c247dcc86c82fb2c0130946852a6a423ff0c2416ecbd5a778c052f5dfb6",
+      "decision": "retain",
+      "reason": "Materialization and cache staleness refine the existing entity-keyed lookup freshness contract; no new current-versus-historical feature store is implied."
+    },
+    {
+      "candidateKey": "cand-4e7e3535d79f5c7331aa",
+      "sourceId": "paired-context-decoding-state",
+      "contentHash": "8c7fbe862a7ffe1afe6473dba5da90604e7f46d21b8c046e931e67fc7ef9d4c9",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical paired-context-decoding-state entity; it is not an additional entity produced by a heading.",
+      "targetId": "paired-context-decoding-state"
+    },
+    {
+      "candidateKey": "cand-f14498110d225b987acb",
+      "sourceId": "paired-context-decoding-state",
+      "contentHash": "37ca3219655ef5e326309960bb3ddc4b69515a763edfbe445e6b55fc58fbbef7",
+      "decision": "retain",
+      "reason": "Explains separate conditional caches and identical selected output-prefix advancement; prompt sharing and device batching are implementation options constrained by this state invariant."
+    },
+    {
+      "candidateKey": "cand-f665a54e47b76092be55",
+      "sourceId": "paired-context-decoding-state",
+      "contentHash": "d577b273398e31b2935a565a9f3825be78e87e26e1e29580155a32d0d049fbab",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises paired-context-decoding-state with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-55c5e4b0e9a2d56b2a35",
+      "sourceId": "paired-context-decoding-state",
+      "contentHash": "46de8d0d1ec652918499a4e04fc10a6bb658d3949a97d6af484ca6b035648bd1",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit paired-context-decoding-state; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-9c5eda5c9cf917dc16ad",
+      "sourceId": "pinned-host-memory",
+      "contentHash": "d86c822603d03b4ed5b26b52a7dc244e85da81293bb8e3ccdbcd73097f58f275",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical pinned-host-memory entity; it is not an additional entity produced by a heading.",
+      "targetId": "pinned-host-memory"
+    },
+    {
+      "candidateKey": "cand-29eeec78f15e99f57096",
+      "sourceId": "pinned-host-memory",
+      "contentHash": "c0a98f4f679a57090bf47866b88d7c4153f4bc7d7c51b208b6eaea2053fc7582",
+      "decision": "retain",
+      "reason": "Explains resident backing for device transfer eligibility and the separate completion/mutation contract; allocation and pool bounds qualify this memory abstraction."
+    },
+    {
+      "candidateKey": "cand-d22fca28e481aace538d",
+      "sourceId": "pinned-host-memory",
+      "contentHash": "78cc52583a98a8fa96b94488fc340efdf3cac20dd044064ef6a3c038a5045779",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises pinned-host-memory with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-78ffc9976dd0ce8b92ad",
+      "sourceId": "pinned-host-memory",
+      "contentHash": "9980100bc6ca245ec1786e44b3e3b977117be8b29798e9379f008c5183f660d4",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit pinned-host-memory; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-fa6acc0170b532ca29d8",
+      "sourceId": "sensitivity-aware-mixed-precision-quantization",
+      "contentHash": "2bb115b75984d108dd0a51a2806c610a34c82a207206852aa0a80358259b13cf",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical sensitivity-aware-mixed-precision-quantization entity; it is not an additional entity produced by a heading.",
+      "targetId": "sensitivity-aware-mixed-precision-quantization"
+    },
+    {
+      "candidateKey": "cand-3cb2905d490c0877b9ea",
+      "sourceId": "sensitivity-aware-mixed-precision-quantization",
+      "contentHash": "b45b8eac6a8853859db9a8139861f37b6284d4d71bcf0a86fe5d0eb1459dac05",
+      "decision": "retain",
+      "reason": "Allocates numerical widths by measured sensitivity under full-model quality and executable resource constraints, explicitly distinct from fixed-width channel rescaling."
+    },
+    {
+      "candidateKey": "cand-10866cd8cb11b8fffc39",
+      "sourceId": "sensitivity-aware-mixed-precision-quantization",
+      "contentHash": "0393d5ab9f8f24c80d7652075134dc98909289dc985c41c50bef6550e80578d9",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises sensitivity-aware-mixed-precision-quantization with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-0e8ccf6d03635c6aae8b",
+      "sourceId": "sensitivity-aware-mixed-precision-quantization",
+      "contentHash": "a87651d7a7219cdeefffbc98cc0d3786fe3dfef2381f2805bffc11c294d80df5",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit sensitivity-aware-mixed-precision-quantization; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-895b343de1e2527e1f27",
+      "sourceId": "single-device-training-pipeline",
+      "contentHash": "1ffd3f9777c427e530e2ce38039fc5683d099d2e78446ef8a900bf2b3de6af7f",
+      "decision": "resolve",
+      "reason": "The definition resolves to the newly authored canonical single-device-training-pipeline entity; it is not an additional entity produced by a heading.",
+      "targetId": "single-device-training-pipeline"
+    },
+    {
+      "candidateKey": "cand-27f9d00782e64bd8854d",
+      "sourceId": "single-device-training-pipeline",
+      "contentHash": "ac488b5c07713ad3eaf3456063b31e3383c28c1e35d19137a324f83411603bbb",
+      "decision": "retain",
+      "reason": "Coordinates host preparation, transfer, compute and bounded buffer ownership; CUDA stream and pinned-memory primitives are separate prerequisites, not substitutes for the architecture."
+    },
+    {
+      "candidateKey": "cand-4d467204ddd889dcd6c5",
+      "sourceId": "single-device-training-pipeline",
+      "contentHash": "5074e54332d09511954143edf9bc8849060e8bcc9ba66342474117c3fe0542fb",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises single-device-training-pipeline with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-f55082b8d225a21bb1f7",
+      "sourceId": "single-device-training-pipeline",
+      "contentHash": "bb4c47955f1aee77bfec41bacb4c125365a438f00162d77755344f63304f94d2",
+      "decision": "retain",
+      "reason": "Validation and counterexample checks delimit single-device-training-pipeline; they do not establish another independently learnable entity or a universal performance claim."
+    },
+    {
+      "candidateKey": "cand-2bc6a20d1d2af4493d97",
+      "sourceId": "structured-output",
+      "contentHash": "bdd9dd2ff2d97feee932d1353ac982399ada9b1da447acf391c04c45c252484b",
+      "decision": "retain",
+      "reason": "Masking after finite score combination preserves legal support while avoiding infinity subtraction; this is a numerical composition boundary of the existing grammar-constrained generation objective."
+    },
+    {
+      "candidateKey": "cand-174c80b172d1e8011dbe",
+      "sourceId": "adaptive-context-aware-decoding",
+      "contentHash": "6d14716bcb2214de6575516a9f3f493005f5fcf1740e043dee0db023cf87d0b1",
+      "decision": "retain",
+      "reason": "Derives the per-token JSD weight, normalized contrast and separately declared long-form lower bound; these are the mechanism of AdaCAD, grounded in distinct CAD and JSD prerequisite entities."
+    },
+    {
+      "candidateKey": "cand-8be805cf91ac471bc568",
+      "sourceId": "adaptive-context-aware-decoding",
+      "contentHash": "4a47d803c4d03719d22cc0b638c4223a9e1d06b0a6cc44d13c76317c68cd2560",
+      "decision": "retain",
+      "reason": "The independently invented numeric or state example exercises adaptive-context-aware-decoding with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
     }
   ]
 }

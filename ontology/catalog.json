@@ -6382,6 +6382,130 @@
         "post-training-quantization": "Defines a representation conversion and its calibration/acceptance boundary.",
         "knowledge-distillation": "Defines training transfer whose student is the object subsequently compressed."
       }
+    },
+    "context-aware-decoding": {
+      "aliases": [
+        "CAD"
+      ],
+      "objective": "Context-aware decoding amplifies the same language model's context-conditioned token probabilities relative to its question-only probabilities without verifying that the context is true.",
+      "prerequisiteReasons": {
+        "retrieval-augmented-generation": "Supplies the retrieved-evidence conditioning whose influence is being changed.",
+        "probability-distribution": "Defines normalized next-token masses on a shared vocabulary.",
+        "logarithm": "Explains log-ratio scoring and its equivalence to multiplicative reweighting.",
+        "softmax": "Normalizes combined scores into the sampled distribution."
+      }
+    },
+    "jensen-shannon-divergence": {
+      "aliases": [
+        "JSD"
+      ],
+      "objective": "Jensen–Shannon divergence symmetrically compares two distributions through their average, with a log-base-dependent bound distinct from the square-root distance.",
+      "prerequisiteReasons": {
+        "kl-divergence": "Defines the two directional comparisons to the mixture distribution.",
+        "logarithm": "Explains why base-two and natural-log bounds differ."
+      }
+    },
+    "adaptive-context-aware-decoding": {
+      "aliases": [
+        "AdaCAD"
+      ],
+      "objective": "Adaptive context-aware decoding uses token-level distribution disagreement to vary the strength of context-versus-prior contrast rather than fixing one adjustment for every step.",
+      "prerequisiteReasons": {
+        "context-aware-decoding": "Defines the fixed-strength contrastive score that adaptation modifies.",
+        "jensen-shannon-divergence": "Defines the bounded per-step discrepancy used as the adjustment weight."
+      }
+    },
+    "paired-context-decoding-state": {
+      "aliases": [],
+      "objective": "Paired-context decoding maintains separate conditional attention states while feeding the same selected output prefix to both scoring streams.",
+      "prerequisiteReasons": {
+        "context-aware-decoding": "Defines the two conditional score streams and shared output prefix.",
+        "kv-cache": "Explains why keys and values are valid only for their own conditional prefix.",
+        "prefill-vs-decode": "Separates the two prompt computations from their synchronized incremental continuation."
+      }
+    },
+    "faithfulness-versus-factuality": {
+      "aliases": [],
+      "objective": "Context faithfulness asks whether a response is supported by supplied evidence, while factual correctness asks whether it agrees with the independently declared truth criterion.",
+      "prerequisiteReasons": {
+        "retrieval-augmented-generation": "Defines supplied evidence and generated answers as separate stages.",
+        "measurement": "Defines scoring contracts, denominators and independent labels."
+      }
+    },
+    "knowledge-conflict-evaluation": {
+      "aliases": [],
+      "objective": "Knowledge-conflict evaluation separates contextual adherence from independent answer correctness across aligned, conflicting and corrupted evidence conditions.",
+      "prerequisiteReasons": {
+        "faithfulness-versus-factuality": "Distinguishes contextual support from the independent truth target in each cell.",
+        "evaluation-slices": "Defines separately scored conflict, no-conflict and corruption populations."
+      }
+    },
+    "model-artifact-contract": {
+      "aliases": [],
+      "objective": "A model artifact contract binds checkpoint identity, configuration, preprocessing, numerical encoding and executable compatibility instead of treating a filename as a complete specification.",
+      "prerequisiteReasons": {
+        "neural-network": "Explains the learned weights and architecture that the artifact represents.",
+        "subword-tokenization": "Explains preprocessing and token identity needed to interpret inputs and outputs.",
+        "post-training-quantization": "Explains how numerical conversion changes the artifact while preserving provenance requirements.",
+        "tensor": "Defines tensor shapes and numeric element types recorded in manifests."
+      }
+    },
+    "blockwise-quantization-storage": {
+      "aliases": [],
+      "objective": "Blockwise quantization stores packed low-bit values together with reconstruction metadata, so effective bits per weight exceed the nominal code width.",
+      "prerequisiteReasons": {
+        "post-training-quantization": "Defines low-bit codes and reconstruction parameters whose storage is counted.",
+        "tensor": "Defines the tensor dimensions and layouts used when summing encoded payloads."
+      }
+    },
+    "sensitivity-aware-mixed-precision-quantization": {
+      "aliases": [],
+      "objective": "Sensitivity-aware mixed-precision quantization allocates different numerical widths across model components under measured quality and executable resource constraints.",
+      "prerequisiteReasons": {
+        "post-training-quantization": "Defines candidate low-bit conversions and their reconstruction error.",
+        "quality-cost-model-selection": "Defines acceptance under quality and resource constraints rather than one sensitivity score.",
+        "tensor": "Defines per-tensor precision assignment and the shapes determining bytes."
+      }
+    },
+    "gguf": {
+      "aliases": [
+        "GGUF container"
+      ],
+      "objective": "GGUF is a self-describing binary tensor-and-metadata container whose numerical tensor encodings and runtime architecture support remain separate compatibility questions.",
+      "prerequisiteReasons": {
+        "model-artifact-contract": "Defines the provenance and compatibility contract that the container partly serializes.",
+        "tensor": "Defines named dimensions, element encodings and data payloads."
+      }
+    },
+    "model-tokenizer-contract": {
+      "aliases": [],
+      "objective": "A model–tokenizer compatibility contract binds vocabulary IDs, preprocessing, special tokens and prompt rendering to the checkpoint that learned their meaning.",
+      "prerequisiteReasons": {
+        "subword-tokenization": "Defines normalization, segmentation and text-to-ID mapping.",
+        "embedding": "Explains learned input rows indexed by vocabulary IDs.",
+        "causal-language-model-training": "Explains next-token output rows and prompt/response conditioning learned by a checkpoint."
+      }
+    },
+    "single-device-training-pipeline": {
+      "aliases": [],
+      "objective": "A single-device training input pipeline overlaps preparing and transferring future batches with current device computation while preserving batch dependencies and buffer lifetimes.",
+      "prerequisiteReasons": {
+        "cuda-stream": "Defines in-stream order and cross-stream event dependencies.",
+        "pipeline-bottleneck-localization": "Explains identifying the stage that limits pipeline throughput.",
+        "tensor": "Defines the source and device buffers whose contents and lifetimes must be retained.",
+        "pinned-host-memory": "Explains memory eligibility and source-buffer mutation safety for asynchronous copies."
+      }
+    },
+    "pinned-host-memory": {
+      "aliases": [
+        "page-locked host memory"
+      ],
+      "objective": "Pinned host memory keeps a bounded host buffer resident for eligible direct device transfers while leaving ordering, completion and mutation safety to the transfer contract.",
+      "prerequisiteReasons": {
+        "page": "Defines pageable versus resident backing as a page-level memory-management choice.",
+        "dma": "Explains direct device access to stable host backing during a transfer.",
+        "cuda-stream": "Explains ordering, completion and host-return versus device-finish distinctions."
+      }
     }
   }
 }

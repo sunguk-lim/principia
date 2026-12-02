@@ -5,10 +5,10 @@ summary: "Online feature lookup retrieves entity-keyed current feature values ou
 type: concept
 tags: [ml/systems]
 prereqs: [hash-map, categorical-data-encoding, measurement]
-sources: [https://docs.feast.dev/getting-started/components/online-store.md]
+sources: [https://docs.feast.dev/getting-started/components/online-store.md, https://docs.feast.dev/getting-started/concepts/data-ingestion.md]
 status: explained
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 
 # Online Feature Lookup
@@ -35,6 +35,12 @@ Use [[measurement]] to record end-to-end tail latency, per-stage time, missing r
 
 A latest-value online store is not a historical training dataset. Reproducing earlier decisions requires retaining the relevant values or versions under a separate record policy; current values alone can introduce future information into retrospective training.
 
+## Precomputation, materialization and staleness
+
+Precomputing stable features can move expensive work off the prediction path, but serving then depends on a materialized snapshot. Keep entity identity, feature definition version, source event time and materialization time attributable. A cache hit means a stored value exists, not that it meets the request's freshness contract. A time-to-live limits cache residence; it does not prove the underlying source was current when loaded.
+
+For an invented feature computed hourly, an event arriving just after a refresh can wait almost an hour before the next refresh, plus ingestion lag. A five-minute local cache can add further delay depending on invalidation. Moving computation earlier trades request work for freshness and refresh cost; measure both. Test stale values, version mismatches, partial refreshes, concurrent reads and explicit fallback behavior. Feast's materialization copies latest eligible batch feature values into an online store; reproducing historical training still needs point-in-time semantics rather than today's cached value.
+
 ## Prerequisites
 
 - [[hash-map]]
@@ -44,3 +50,5 @@ A latest-value online store is not a historical training dataset. Reproducing ea
 ## Sources
 
 - <https://docs.feast.dev/getting-started/components/online-store.md>
+
+- <https://docs.feast.dev/getting-started/concepts/data-ingestion.md>

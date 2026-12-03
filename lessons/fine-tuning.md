@@ -1,28 +1,19 @@
 # Fine-tuning
 
-## Summary
+## Meaning
 
-**Fine-tuning** continues training an already-trained model on new data so it
-adapts to a specific task.
+Fine-tuning continues weight training from an already learned neural network to adapt its behavior to new data. Full fine-tuning changes all trainable weights; parameter-efficient variants update selected components. Neither scope determines the training objective by itself.
 
-## Grounded explanation
+## Mechanism
 
-Start from a [[neural-network]] whose weights were already learned on a large
-general corpus (pretraining). Then run more [[gradient-descent]] steps on
-task-specific data, updating the weights. Let theta denote the learned weights, eta a positive step size and L_task the task loss:
+[[gradient-descent]] changes parameters in response to a chosen task loss. In supervised autoregressive adaptation, [[causal-language-model-training]] predicts desired response tokens from their given prefixes. The actual chat template and loss mask determine what is supervised. [[token-sequence-loss-weighting]] distinguishes equal-response and equal-token aggregation. Padding, user messages and system messages need explicit inclusion or exclusion rules; a readable request/response pair alone does not specify them.
 
-$$\theta \leftarrow \theta - \eta\,\nabla \mathcal{L}_{\text{task}}(\theta)$$
+Pretraining encourages continuation on a broad corpus. Instruction examples adapt continuation toward answers to requests. The same model still generates token by token, but its weights have changed. Merely placing demonstrations in a fixed model's prompt changes conditioning instead.
 
-*Full* fine-tuning updates **all** the trainable weights. Parameter-efficient alternatives freeze most weights and train a smaller adaptation. This can reduce trainable state but does not eliminate activation, optimizer, data or runtime costs, nor guarantee equal quality.
+## One example
 
-## Base continuation versus instruction adaptation
-
-A base causal language model learns to continue token sequences. Supervised instruction adaptation continues weight training on examples pairing requests with desired responses. The inference operation is still continuation, but the training distribution now teaches how to render an answer rather than merely continue the request. Instructions are training data in this setting, not a separate decoding primitive.
-
-For an invented training pair, the request is “Rewrite this greeting politely: hey” and the target response is “Hello.” Training encourages the target response under the rendered prompt; a held-out request must test whether that behavior generalizes. A model that simply continues the wording of the request has not fulfilled the task even if its continuation is fluent. Conversely, an instruction label does not guarantee factuality, safety or every requested output format.
-
-Training objective, parameter-update scope and input rendering are separate choices. Full or partial parameter updates can both adapt instruction behavior. A checkpoint's suffix is a naming convention, not proof of its training data; inspect its documentation and use its expected chat template. Compare matched held-out requests for task completion, formatting and capability retention. FLAN's primary experiments establish instruction adaptation as a useful method on evaluated tasks, not universal superiority of every checkpoint named Instruct.
+An invented receipt task supplies a request and target `{"total":12}`. Completion-only loss trains the target tokens rather than the user's receipt text. If the mask includes user tokens, or the target drops its final brace, the training task changes. Check rendered tokens and labels before launching a long run. Evaluate on new receipt layouts, not duplicates of training examples.
 
 ## Check your understanding
 
-Does an Instruct suffix change the inference primitive? No. It describes an intended training variant; generation still continues a rendered token sequence. Validate held-out behavior rather than the label.
+Does a lower supervised token loss guarantee schema-valid, correct invoices? No. Token likelihood, completed syntax and semantic values are different acceptance checks. SFT can improve formatting without forbidding every illegal continuation. Compare unchanged-model prompting, fine-tuning and supported constraints at matched budgets; inspect parse failures, wrong values and unrelated capability regressions. Generated teacher answers may supply targets, but their provenance and correctness still need review. An Instruct checkpoint name alone proves none of these properties.

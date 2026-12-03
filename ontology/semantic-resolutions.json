@@ -10169,34 +10169,6 @@
       "reason": "Tests the defining misconception of this concept; not a separate entity."
     },
     {
-      "candidateKey": "cand-a84a671ab346b28b74ca",
-      "sourceId": "self-consistency-decoding",
-      "contentHash": "8ead248faa216f14bcdb50219f2e05e94c62d6afa588493a72d0b5d4681f0141",
-      "decision": "retain",
-      "reason": "Defines the canonical learning objective rather than a second concept."
-    },
-    {
-      "candidateKey": "cand-b81fa11cbe8144a129f1",
-      "sourceId": "self-consistency-decoding",
-      "contentHash": "e92c857e8974141ec971e5c82d55f8163874a28e907fd2683c73dce175109ed0",
-      "decision": "retain",
-      "reason": "Derives the same canonical mechanism from its reviewed prerequisites."
-    },
-    {
-      "candidateKey": "cand-5632c5f2e1892d0af901",
-      "sourceId": "self-consistency-decoding",
-      "contentHash": "f9c859734d02a954b2d8b8e5547a1d296b3e39651b886df90b998993150fb769",
-      "decision": "retain",
-      "reason": "Traces a numerical or operational instance of the same objective, not a new identity."
-    },
-    {
-      "candidateKey": "cand-86d8de53e83dbcf1c4cf",
-      "sourceId": "self-consistency-decoding",
-      "contentHash": "ad772674df651507d1a12443602f1cee5480f8c94bd0fb300fd9d58f8b34244e",
-      "decision": "retain",
-      "reason": "Tests the defining misconception of this concept; not a separate entity."
-    },
-    {
       "candidateKey": "cand-eb4b1430df33413819f5",
       "sourceId": "sensitive-read-outbound-correlation",
       "contentHash": "92011e1330bb8637ba0f580f6a59b466e31fa526960a5f73790262407b1fc930",
@@ -22178,20 +22150,6 @@
       "reason": "Validation and counterexample checks delimit faithfulness-versus-factuality; they do not establish another independently learnable entity or a universal performance claim."
     },
     {
-      "candidateKey": "cand-c8e9a68a9aea2b102527",
-      "sourceId": "fine-tuning",
-      "contentHash": "9ba704220332fa2e7153f2f8fc1d0de459a964a457c4f1f60189d731e74d58da",
-      "decision": "retain",
-      "reason": "Continued weight adaptation is the canonical objective; base continuation versus instruction response examples refine training-data and rendering distinctions without creating a duplicate adaptation entity."
-    },
-    {
-      "candidateKey": "cand-dbc55a7ca5629a265055",
-      "sourceId": "fine-tuning",
-      "contentHash": "3009d98c67cb088740ef237669fc86836534f5d85881c7f494e40b1f20652ce9",
-      "decision": "retain",
-      "reason": "Continued weight adaptation is the canonical objective; base continuation versus instruction response examples refine training-data and rendering distinctions without creating a duplicate adaptation entity."
-    },
-    {
       "candidateKey": "cand-900b86836a35739505b4",
       "sourceId": "gguf",
       "contentHash": "f118dea89a078c2f5ce823e141e5b214feb0c0dc1b69b3a0e9fb5e5fa2b3feb8",
@@ -22479,6 +22437,475 @@
       "contentHash": "4a47d803c4d03719d22cc0b638c4223a9e1d06b0a6cc44d13c76317c68cd2560",
       "decision": "retain",
       "reason": "The independently invented numeric or state example exercises adaptive-context-aware-decoding with explicit inputs and derived outcomes; it is supporting explanation of that objective, not a distinct concept or empirical result."
+    },
+    {
+      "candidateKey": "cand-0fa7176ab6d60da41080",
+      "sourceId": "adjacency-walk-counting",
+      "contentHash": "7124ba301aa476f536757e0b401753e8525b4aac5ce9bbae21d8c8cff22dddb5",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Adjacency Powers and Walk Counting. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-c765402cb2d6ef10ebce",
+      "sourceId": "adjacency-walk-counting",
+      "contentHash": "b6d4e18ab73dde9ef21669ace5d1bea99d6f60ec3c91471753cbf7606711edf2",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Adjacency Powers and Walk Counting. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-c24c025ad91306239093",
+      "sourceId": "adjacency-walk-counting",
+      "contentHash": "c106ea3c60da4202d45c33a8e469be4ef85519b61e114241b86fa53776af33b2",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Adjacency Powers and Walk Counting. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-a82049ed0e87d1849d1b",
+      "sourceId": "adjacency-walk-counting",
+      "contentHash": "74b15e53516d10ef7dcaa022a81bc2d902795cc5967d3a864e390832d2d49742",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Adjacency Powers and Walk Counting. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-c675bd465bbfc58e0c0e",
+      "sourceId": "compressed-sparse-row-storage",
+      "contentHash": "82eb95829094e6828fcc7d701c7cabe6c55fc763158c1afd0f1bdebb7b48f236",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Compressed Sparse Row Storage. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-bf9919aa23eabad768e9",
+      "sourceId": "compressed-sparse-row-storage",
+      "contentHash": "1d0f294453fe8d0926a64ed04a39770bb44da895e17d1cea6e92feea7eb45d4d",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Compressed Sparse Row Storage. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-f40000e64cd8c5acf1b4",
+      "sourceId": "compressed-sparse-row-storage",
+      "contentHash": "3effa2e45e4fc74928a9efb695fa1059046005bbd2a78619526a286c5b5828ed",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Compressed Sparse Row Storage. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-4548d9ef3fb495c448b7",
+      "sourceId": "f1-score",
+      "contentHash": "6b03890cdb7eed0cdb9d178ead888841d31ed469f1496419f1d76e17900694e4",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of F1 Score and Prevalence Baselines. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-9819dc510edff1445219",
+      "sourceId": "f1-score",
+      "contentHash": "80b0b26a8a17c5243728bb469a0f647964eadd57e549219e7f605a165e8ac245",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of F1 Score and Prevalence Baselines. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-1d701462cec08f73bc53",
+      "sourceId": "f1-score",
+      "contentHash": "722a711312d376bdb2b712b50ccabd2dc9f940fcd27dbc9f96ff980e15793ca4",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of F1 Score and Prevalence Baselines. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-92bddfa9d979ddc2a12e",
+      "sourceId": "f1-score",
+      "contentHash": "840447c757b25b328a8de538e41719d46142f1e019741da5a30128624f2456ee",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of F1 Score and Prevalence Baselines. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-dbc55a7ca5629a265055",
+      "sourceId": "fine-tuning",
+      "contentHash": "3009d98c67cb088740ef237669fc86836534f5d85881c7f494e40b1f20652ce9",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Fine-tuning. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-c8e9a68a9aea2b102527",
+      "sourceId": "fine-tuning",
+      "contentHash": "9ba704220332fa2e7153f2f8fc1d0de459a964a457c4f1f60189d731e74d58da",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Fine-tuning. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-47bcab6433b385a671d4",
+      "sourceId": "fine-tuning",
+      "contentHash": "5a4d2f079fb62e2b047348452037aaadc65e1fc55369e90a5781f5222a2f3681",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Fine-tuning. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-5b05d2e7d462bd465c16",
+      "sourceId": "graph-query-user-defined-function",
+      "contentHash": "86c65f91e496c9d7449e2fbce9bfe2058ec0eb86524f51698a44c34d551fa0d8",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Graph Query User-Defined Function. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-369cf3fbedd313f89e63",
+      "sourceId": "graph-query-user-defined-function",
+      "contentHash": "ebc8e24e9a31c8508833b6f1056c905b9c079fd426025aed85cc9ab2dca9d732",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Graph Query User-Defined Function. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-ede521e45bb9f85c0d00",
+      "sourceId": "graph-query-user-defined-function",
+      "contentHash": "139356df791079906e92e18c83828a35671105d538e4306b3e81ce876327a0af",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Graph Query User-Defined Function. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-7bb4586a0564902b9862",
+      "sourceId": "graph-query-user-defined-function",
+      "contentHash": "aa445174158ae1c69cde107e9f5ce8c193b726e73703ed46e9df0af5e4a336a3",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Graph Query User-Defined Function. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-a6b6287dac654728599e",
+      "sourceId": "graph-tenant-isolation",
+      "contentHash": "4a0a6b100376ff7428047cd4a39d7880d8deb7ba1cef67c078e5c0eec7968077",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Graph Tenant Isolation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-626dfbb38358f2473936",
+      "sourceId": "graph-tenant-isolation",
+      "contentHash": "b4bd91e32721d41bff5305fa12cc8431683c6d748e83b32ec6e1770e592c771a",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Graph Tenant Isolation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-c21e9cad292ae80dd684",
+      "sourceId": "graph-tenant-isolation",
+      "contentHash": "037588608ec0a3c299e2acf4093b96580c5572522e836dbc7251995454fcc346",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Graph Tenant Isolation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-5cc8f30df9427cd331ab",
+      "sourceId": "graph-tenant-isolation",
+      "contentHash": "fa0e43243c098046e29c16662e3d93cad1249adc7ea683bfdc1d506fcfaf246e",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Graph Tenant Isolation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-b39651e83fd251d06ebd",
+      "sourceId": "graph-workload-benchmarking",
+      "contentHash": "264d130a6db0c790b6ba86b3ac352622bd8f120f351a691b7e45fc71d3650b65",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Graph Workload Benchmarking. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-8faf32e837b8702b108a",
+      "sourceId": "graph-workload-benchmarking",
+      "contentHash": "1fe08c2590c69444c1313dfc7c77a95c1d4bb29f96b9aa3edd65a82601701a60",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Graph Workload Benchmarking. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-c6e90e0efa55863c6cf9",
+      "sourceId": "graph-workload-benchmarking",
+      "contentHash": "2ac9c109985dcd2513f566590cc837cef62d85cf0738c8348890ec650ad30a9e",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Graph Workload Benchmarking. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-062b20ffcc5a823aca14",
+      "sourceId": "graph-workload-benchmarking",
+      "contentHash": "0ce5fab84b1bdf350d17e8a486882cee35cb42c12f216a731a4459b1d4b260b2",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Graph Workload Benchmarking. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-082b3fee6ba502313dc5",
+      "sourceId": "json-schema-validation",
+      "contentHash": "4f49f78105776d0bea3786a48621aedbf4947dfea19dedb83f65d173257a5d98",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of JSON Schema Validation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-b81c0713f323bcf3bce7",
+      "sourceId": "json-schema-validation",
+      "contentHash": "f7d9cdd09bb7c3840746ed843fe06596b0b85e113f6bc05b7ee3b1e8338b33da",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of JSON Schema Validation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-42cf4073c4aba3905bf7",
+      "sourceId": "json-schema-validation",
+      "contentHash": "6ce509592eb9bbcb460de7f8199b6ca0bb3711ce45904ffff3920a614249a201",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of JSON Schema Validation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-a2abbc9834885ff31225",
+      "sourceId": "json-schema-validation",
+      "contentHash": "a7b04f286601c122dd7c56847832d06fc80b15275b51c7290a30bb3b1d4d2916",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of JSON Schema Validation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-d9125b7d48298fdf68c4",
+      "sourceId": "learned-security-policy-promotion",
+      "contentHash": "43a7ac00dab85a816787a497fce05c9910bae2c9748546b828a6d1599e14adc4",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Learned Security Policy Promotion. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-2536209e8632d4a58ed9",
+      "sourceId": "learned-security-policy-promotion",
+      "contentHash": "6c177b5990cb4fe1ce1ab3e1bd236f12ed768acadd3d150d99c2f52bc9d67ba5",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Learned Security Policy Promotion. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-1715cf8fb10ce5fe8f5e",
+      "sourceId": "learned-security-policy-promotion",
+      "contentHash": "cd3ebbbd7d3d7adfec127c701ab201c7400d8c88a20b4bf44a677450a6671116",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Learned Security Policy Promotion. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-935b1f58703d1f6f40a8",
+      "sourceId": "learned-security-policy-promotion",
+      "contentHash": "28a7935062d8401215d0edf7922edd2b09640cbba76b21220cc858045f9ff29c",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Learned Security Policy Promotion. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-c024126add5d2a5357e2",
+      "sourceId": "on-demand-tool-discovery",
+      "contentHash": "2b54c0a51937526c035d1c8d5412db1ea68ad4056f4daddcb2b8b5e9f2d85909",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of On-Demand Tool Discovery. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-e349b09eeb4d10abd87f",
+      "sourceId": "on-demand-tool-discovery",
+      "contentHash": "3ffb4f608868afc94e81f2eb4052cd7518b4df2fb0f17ef0b925a525dd2c3922",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of On-Demand Tool Discovery. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-a48f1bba6e0d2b096fa2",
+      "sourceId": "on-demand-tool-discovery",
+      "contentHash": "b63eb4a75d08595720ea99179c044d5ce173aa5b6ebf762048d915c2fd63a42b",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of On-Demand Tool Discovery. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-3ef66de8899619ba4317",
+      "sourceId": "on-demand-tool-discovery",
+      "contentHash": "0323b5c054d122c374b1258b899b2b7662debb78fd0e0bfaaf6d8c9aeff13558",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of On-Demand Tool Discovery. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-5b11167558c2bf5cfa0d",
+      "sourceId": "pseudo-label-reward-evaluation",
+      "contentHash": "2a762537108e6471c42f42b95d523b6963b7df9cc7eef30928fdf8d58e74dec4",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Pseudo-Label and Reward Evaluation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-7a7079b4e009fbe11bb4",
+      "sourceId": "pseudo-label-reward-evaluation",
+      "contentHash": "9716a6d170069fff3fb7e82f595043b5ebea63e712dfa77601b280cbe8415213",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Pseudo-Label and Reward Evaluation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-863597c0eadd8a39775c",
+      "sourceId": "pseudo-label-reward-evaluation",
+      "contentHash": "fd57f2157bf1deefb1b32fc0a0a04079b2dc19bce42006d555bf2953acc04977",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Pseudo-Label and Reward Evaluation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-caab4cd8545a10e002d4",
+      "sourceId": "pseudo-label-reward-evaluation",
+      "contentHash": "edeea3c5d668d296cb2668b46bcbe13e444955b1c03437855e78d9dbc336e29a",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Pseudo-Label and Reward Evaluation. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-f6f33e34726b766fc7bf",
+      "sourceId": "reasoning-answer-extraction",
+      "contentHash": "9f990ae8c15c485f97ccb5af701b3281c267b4bf0d7a3b9192a3f22083ce5085",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Reasoning and Final-Answer Extraction. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-5afa2315f5adc56e4788",
+      "sourceId": "reasoning-answer-extraction",
+      "contentHash": "537fba26cd9eb7c6769b9d050ce8015d37579e628e7b8f786469be4e8a40078c",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Reasoning and Final-Answer Extraction. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-be26a5edb8b51a483a82",
+      "sourceId": "reasoning-answer-extraction",
+      "contentHash": "e7422a239a6b4d9ebf1d97c94d272158f272d6f3412cf7ac4ba40e8866a4658f",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Reasoning and Final-Answer Extraction. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-9f82c156922d622c9e09",
+      "sourceId": "reasoning-answer-extraction",
+      "contentHash": "4a126fb067e171b11a472a170d8b6878ef22c90c43fc857587d88889b9667927",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Reasoning and Final-Answer Extraction. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-64d42480ba2c0bd69e3b",
+      "sourceId": "self-consensus-reward-feedback",
+      "contentHash": "1c60aa92d335988b5c3a5230fada95e493007034af59a6b1a0e8091beb9a1073",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Self-Consensus Reward Feedback. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-94f753ade89b25c520fa",
+      "sourceId": "self-consensus-reward-feedback",
+      "contentHash": "252abeab3f90e5136c89a90a47719237f4f885b16907216a04e6cb3a245e186b",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Self-Consensus Reward Feedback. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-751a0d6997003c208967",
+      "sourceId": "self-consensus-reward-feedback",
+      "contentHash": "4886dd4aec249c048bfbbaf8f131421c7fe8e98360f717f41e40940b31caf07b",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Self-Consensus Reward Feedback. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-6f3c71e9fbf564f53cca",
+      "sourceId": "self-consensus-reward-feedback",
+      "contentHash": "ae800d2aa55218e12b271607e574db21af8f6dbe7c5738f68dc0ec1a7b3a8453",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Self-Consensus Reward Feedback. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-86d8de53e83dbcf1c4cf",
+      "sourceId": "self-consistency-decoding",
+      "contentHash": "ad772674df651507d1a12443602f1cee5480f8c94bd0fb300fd9d58f8b34244e",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Self-Consistency Decoding. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-ce06e9983999cc8d7fc2",
+      "sourceId": "self-consistency-decoding",
+      "contentHash": "daf252fecaba6ddfbcf21fbe3100fb5a4058da2a6406b5fd654dec93b71715aa",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Self-Consistency Decoding. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-a84a671ab346b28b74ca",
+      "sourceId": "self-consistency-decoding",
+      "contentHash": "8ead248faa216f14bcdb50219f2e05e94c62d6afa588493a72d0b5d4681f0141",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Self-Consistency Decoding. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-b81fa11cbe8144a129f1",
+      "sourceId": "self-consistency-decoding",
+      "contentHash": "e92c857e8974141ec971e5c82d55f8163874a28e907fd2683c73dce175109ed0",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Self-Consistency Decoding. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-5632c5f2e1892d0af901",
+      "sourceId": "self-consistency-decoding",
+      "contentHash": "f9c859734d02a954b2d8b8e5547a1d296b3e39651b886df90b998993150fb769",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Self-Consistency Decoding. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-2e450d5ccaa1b0054a2a",
+      "sourceId": "semiring-matrix-product",
+      "contentHash": "950cefe900010cf44d145980f2e1893d169d3e0f89a5b70dfb385b7e839b7fe4",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Semiring Matrix Product. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-6231cb6bd6a922e25e56",
+      "sourceId": "semiring-matrix-product",
+      "contentHash": "ee7b8f98a576fe37bbc016948fb5ab277446197433dc7059b56cbc4bdf7f34c1",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Semiring Matrix Product. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-479f0a1851ee44b35484",
+      "sourceId": "semiring-matrix-product",
+      "contentHash": "56d185db7c24fcc327b1cb03eb26ef31e95e1d94c797ae1538daa09e63be098a",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Semiring Matrix Product. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-7cfaf4d4cae11c3a2d47",
+      "sourceId": "semiring-matrix-product",
+      "contentHash": "327fbd69dc9426791097d6afbc8907b7c7dc69c3140a632dc9e20726bdc34549",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Semiring Matrix Product. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-08e8e6f972bd167aa876",
+      "sourceId": "sparse-graph-traversal",
+      "contentHash": "7bc8edfb51becd6a846f98e55eb207db40ff498b1acc2ade7a1c0e747f9f6046",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Sparse Linear-Algebra Graph Traversal. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-e75b7ad71663cce0e993",
+      "sourceId": "sparse-graph-traversal",
+      "contentHash": "76c4e2fdc3779e76b05117361c87213695ec266e333d64c6dff40a1541e3fef7",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Sparse Linear-Algebra Graph Traversal. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-988f502e81693c509bfa",
+      "sourceId": "sparse-graph-traversal",
+      "contentHash": "d9f0a38402d42d7afbb463fc5a35c73c3a7080be5364f442e94fd906dfd7e62a",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Sparse Linear-Algebra Graph Traversal. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-dd945ce81984cf0ed8bc",
+      "sourceId": "sparse-graph-traversal",
+      "contentHash": "81a4e65f7ef3fefc648a514cb29372f7435d778259af16e6e4b1c739f4419fef",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Sparse Linear-Algebra Graph Traversal. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-3371e5a92efb04e4b89c",
+      "sourceId": "textual-gradient-prompt-optimization",
+      "contentHash": "ab7e2f8cbf03f67e7c1848355026ab96c1e8dbdc3b1e6e41e149c3e8a3710d84",
+      "decision": "retain",
+      "reason": "Delimits the canonical objective with tests, failure cases and a comprehension check of Textual Gradient Prompt Optimization. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-dcfa7b34cabad37cbad0",
+      "sourceId": "textual-gradient-prompt-optimization",
+      "contentHash": "4c6a6f9ecdf67723c75b87b6bc60f4d4beda9f06cffa4f6bba54fa7aef3e85cd",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of Textual Gradient Prompt Optimization. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-00fcbf7c6024609f162e",
+      "sourceId": "textual-gradient-prompt-optimization",
+      "contentHash": "d072d0a0236bcdebd553369b5e14679670190aa774c92baef4a241257e4a6095",
+      "decision": "retain",
+      "reason": "Explains the canonical mechanism and required notation of Textual Gradient Prompt Optimization. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-f12ba18347523fe05496",
+      "sourceId": "textual-gradient-prompt-optimization",
+      "contentHash": "cfd59e5ab826ce0a46bcb9844dcad563a7c761f25fc66fa95e0c1b55b7cc5921",
+      "decision": "retain",
+      "reason": "Demonstrates the canonical mechanism with an invented worked instance of Textual Gradient Prompt Optimization. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
     }
   ]
 }

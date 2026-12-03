@@ -19,3 +19,11 @@ If each path consumes 200 output tokens, five paths consume 1,000 rather than 20
 ## Check your understanding
 
 **Question:** Does unanimous agreement authorize a payment? **Answer:** No. It establishes only agreement under one sampling setup, not truth, permission or a safe external effect.
+
+
+## Correlated-error baseline
+
+On a simplified binary task, suppose three independently sampled answers are each correct with probability 0.6. Majority correctness occurs with exactly two correct answers, probability 3×0.6×0.6×0.4=0.432, or three, probability 0.6×0.6×0.6=0.216. Their sum is 0.648. If the three draws instead always repeat one shared decision that is correct 60% of the time, majority correctness stays 0.6. This contrast changes error dependence, not sample count.
+
+Open-ended answers can split incorrect votes across several values, and parsing can fragment equivalent correct answers. The binary illustration is therefore not a universal prediction for real language-model voting. Estimate correctness on held-out questions and keep ties, extraction failures and unanimous errors visible; more draws can identify a wrong modal answer more confidently.
+

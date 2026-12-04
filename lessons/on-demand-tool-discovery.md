@@ -14,6 +14,12 @@ Redis Context Gateway documents a full mode and a search mode with `search_tools
 
 In an invented support workflow, the full catalog has 100 tools. A ticket question retrieves three ticket definitions; the next step needs billing and triggers a second search. Count both searches, both schema responses, execution inputs, results and any retries. If the right billing tool is absent from the top results, a smaller prompt is not a successful task. A fallback can broaden the search within a budget, but must not expand caller permissions.
 
+## Reference resolution and retention
+
+A discovery result may be a reference, not a definition. Resolve it in trusted runtime code and supply its schema before argument generation. Diagnose retrieval, resolution, schema exposure, argument grounding, authorization and execution separately. A valid deployment-ID string still needs evidence that it identifies the intended deployment.
+
+Compare eager definitions, a compact visible directory and search over a hidden catalog. Retained discovered schemas can avoid repeated searches but accumulate context and become stale. A bounded working set trades rediscovery for smaller later inputs. Recheck current permissions: schema retention does not retain authority.
+
 ## Boundaries and check
 
 Measure task-conditioned tool recall, selection accuracy, argument validity, execution success, complete-turn tokens and tail latency. Compare full-catalog, fixed-subset and on-demand configurations at the same model, task set and backend state. Include ambiguous descriptions, colliding names, catalog updates, unavailable upstreams and unauthorized tools. Catalog descriptions are untrusted metadata and must not override execution policy.

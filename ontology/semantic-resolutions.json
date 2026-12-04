@@ -22906,6 +22906,125 @@
       "contentHash": "cfd59e5ab826ce0a46bcb9844dcad563a7c761f25fc66fa95e0c1b55b7cc5921",
       "decision": "retain",
       "reason": "Demonstrates the canonical mechanism with an invented worked instance of Textual Gradient Prompt Optimization. This is supporting explanation, not a separate entity. Load-bearing primitives are already represented in reviewed prerequisites; optional alternatives and lexical matches are not promoted to required learning."
+    },
+    {
+      "candidateKey": "cand-47e1a752e83f4e310a0f",
+      "sourceId": "gaussian-mixture-model",
+      "contentHash": "f0aa4dcf9f12dec3f03690a5ddc829234fa589d284758ce5ba2758731c094f5b",
+      "decision": "retain",
+      "reason": "Joint covariance/count validation refines model selection inside the GMM mechanism; variance is explicitly grounded and no component is asserted to be a real semantic class."
+    },
+    {
+      "candidateKey": "cand-e1b650076a8f2884cf39",
+      "sourceId": "objective-scoped-agent-state-migration",
+      "contentHash": "1c915e2349e17b0bf521e6af505177c163f729cfb371e91abe0d4f804ad0bcd7",
+      "decision": "retain",
+      "reason": "Defines selective state applicability under an objective shift, distinct from merely moving a memory backend."
+    },
+    {
+      "candidateKey": "cand-2e4aa31cbe1cd74ec3fd",
+      "sourceId": "objective-scoped-agent-state-migration",
+      "contentHash": "8cb1234de6ed501462cfcaf00c210e3134e11b146e011588d09602f8e2f05caa",
+      "decision": "retain",
+      "reason": "Scope filtering, reconciliation and revision preparation implement the same migration decision; foundations are existing prerequisites."
+    },
+    {
+      "candidateKey": "cand-eeedd48fb19056ea171b",
+      "sourceId": "objective-scoped-agent-state-migration",
+      "contentHash": "a6eada261ff6d5976fb1295c2c58ed0d960eb186f68b7282c7063b5d28f3d7c8",
+      "decision": "retain",
+      "reason": "The read-only reporting pivot demonstrates retained facts versus obsolete plans and in-flight state."
+    },
+    {
+      "candidateKey": "cand-025b59dec09082753024",
+      "sourceId": "objective-scoped-agent-state-migration",
+      "contentHash": "d64f21047451c0155b1254f8f7f1d8d16cf94060396383868cbbb059dd9267fd",
+      "decision": "retain",
+      "reason": "Migration fixtures and primary-interface limits test the canonical objective without creating another algorithm."
+    },
+    {
+      "candidateKey": "cand-487175888d045483b170",
+      "sourceId": "on-demand-tool-discovery",
+      "contentHash": "3e1e76964e9960740a37caedb952f5a19630ec817b2701caf366ee5d006253b8",
+      "decision": "retain",
+      "reason": "Retention and freshness delimit repeated use of the discovered working set, rather than introducing a universal new persistence protocol."
+    },
+    {
+      "candidateKey": "cand-879b25d0610230aca2b9",
+      "sourceId": "on-demand-tool-discovery",
+      "contentHash": "a89c5b98713e26a6fc81e746b69faa2a9931e59e762ba483a9d15e11526090a4",
+      "decision": "retain",
+      "reason": "Stage-specific traces test the existing discovery-to-execution handoffs, with execution semantics grounded by its prerequisite."
+    },
+    {
+      "candidateKey": "cand-0a9f306532b2d21bc993",
+      "sourceId": "on-demand-tool-discovery",
+      "contentHash": "733598be5533cdcd2e1a84f8b4e30d719f00dbea8e59fbf0fc3b694196314251",
+      "decision": "retain",
+      "reason": "Reference resolution and eager/directory/hidden arrangements explain how the existing discovery mechanism exposes contracts; preserve them in its article."
+    },
+    {
+      "candidateKey": "cand-86a1943e30ddd18da437",
+      "sourceId": "prompt-template-composition",
+      "contentHash": "116779a6a75c0552d5783b907a2e5e9da624e1a6b7550e0fcbce49c06ab0ada3",
+      "decision": "retain",
+      "reason": "Distinguishes concrete rendering from the existing module signature and prompt optimization entities."
+    },
+    {
+      "candidateKey": "cand-1e9c381eedd6cea85804",
+      "sourceId": "prompt-template-composition",
+      "contentHash": "0f159311a77bf93923dd59b25d250075f54801f6888bed87c8a26ee84e35e1ff",
+      "decision": "retain",
+      "reason": "Rendering composition and explicit variable/trust boundaries are one input-construction mechanism, grounded in signature and prompt-injection prerequisites."
+    },
+    {
+      "candidateKey": "cand-b9fa0b741f28e1799767",
+      "sourceId": "prompt-template-composition",
+      "contentHash": "ad0d8786111b0182607d22092b1ca5cbf20e3010b0478003b5b715108f0eb8b4",
+      "decision": "retain",
+      "reason": "Invoice evidence, missing input and brace fixtures exercise rendering boundaries within the canonical concept."
+    },
+    {
+      "candidateKey": "cand-c29d30e524622bdb630a",
+      "sourceId": "prompt-template-composition",
+      "contentHash": "5ea2854a84e607aa323201819b84678ba9c0f28d70f8461230b0a1f58873d431",
+      "decision": "retain",
+      "reason": "Renderer fixtures and separate model-outcome checks are supporting validation, not independently learned concepts."
+    },
+    {
+      "candidateKey": "cand-de410c162f9bacade5f3",
+      "sourceId": "simpsons-reversal",
+      "contentHash": "e37e598589a35b7a7996f7184d3c016ce686037b2ec9a6673181e6f1e8db9632",
+      "decision": "retain",
+      "reason": "F1 and causal caveats delimit misuse of the reversal identity; they do not assert a new metric or causal mechanism."
+    },
+    {
+      "candidateKey": "cand-1610afd27a8c4a3e8ef9",
+      "sourceId": "simpsons-reversal",
+      "contentHash": "558e937a83d22cb479e0e3234a6347f1cc6df511bbcb0e48220dda446edbff83",
+      "decision": "retain",
+      "reason": "Defines aggregation reversal as the canonical concept and distinguishes it from class imbalance."
+    },
+    {
+      "candidateKey": "cand-897261128a82a24f2e5a",
+      "sourceId": "simpsons-reversal",
+      "contentHash": "86899cef446209cb53c92362f9fe21e52388d84a87f86979beaacd7565bae3c7",
+      "decision": "retain",
+      "reason": "The conditional weighted-sum identity and equal-weight argument are the defining mathematical explanation of reversal."
+    },
+    {
+      "candidateKey": "cand-75772b347eaab105074b",
+      "sourceId": "simpsons-reversal",
+      "contentHash": "f8535d79697c427aec7d6ebabc169fb59509433eeaf2b4507fa69f50aa6ec8a7",
+      "decision": "retain",
+      "reason": "The original easy/hard count table demonstrates the same aggregation mechanism, not an independent entity."
+    },
+    {
+      "candidateKey": "cand-6f3831386f806d1784a4",
+      "sourceId": "agent-harness-transfer",
+      "contentHash": "7ffb7a60e5016eca8ee9c020e29eb926d85cba153c1623e3ee149f21df6a27bc",
+      "decision": "retain",
+      "reason": "Extends transfer to objective shift with selective components and crossed ablations; these are the same behavioral transfer objective, not a second harness-transfer entity."
     }
   ]
 }

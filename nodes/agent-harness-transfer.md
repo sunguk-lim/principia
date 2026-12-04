@@ -8,7 +8,7 @@ prereqs: [agent-execution-harness, tool-call-execution-contract, measurement]
 sources: [https://docs.langchain.com/oss/python/langchain/overview, https://docs.langchain.com/oss/python/langgraph/overview, https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm]
 status: explained
 created: 2026-10-08
-updated: 2026-11-22
+updated: 2026-12-05
 ---
 
 # Agent Harness Transfer
@@ -34,6 +34,15 @@ Transfer can also run in the other direction: keep a harness artifact while repl
 For an invented comparison, model X scores 80 tasks with the original harness and 90 with an evolved version. Model Y scores 85 with the original and 75 with that evolved version. The edit helps X but harms Y; inheriting the 90-task result would hide the interaction. Run both harness versions with each model on the same independent cases before attributing a difference to the harness or model alone. Include schema-valid actions, verified outcomes, premature stopping, loops, permission failures and total cost.
 
 Preserve the exact edit, targeted failure, pre-test prediction, observed fixes and regressions, model and benchmark version. That provenance can help a new optimizer decide what to retest, but it cannot make an old result current. Reject changes that weaken the acceptance oracle or remove an invariant simply to improve the score. Primary harness documentation establishes the runtime boundary; the crossed comparison and record fields here are independent evaluation design, not a claim to reproduce a particular transfer study.
+
+
+## Changing the objective without keeping every optimization
+
+A different objective can invalidate an evolved harness even when the model and tool schemas do not change. Separate general mechanisms, such as resource validation and bounded recovery, from task-specific scoring shortcuts, stopping rules, ranking preferences and retained plans. Neither accumulated optimization effort nor an unchanged interface establishes that every component still helps. Negative transfer here means worse measured new-objective behavior than the declared baseline after carrying over earlier optimizations; it is not proof that past optimization was useless.
+
+For an invented example, retain one model and compare two harness components: clearer tool errors and an aggressive early-stop rule. On 100 independent new-goal tasks, a clean baseline completes 60, errors-only completes 75, stop-only completes 50 and both complete 58. Carrying everything is worse than baseline even though one component transfers well. Adding the stop rule changes success by minus 10 points without the error improvement and minus 17 with it. These crossed results expose an interaction, not merely two isolated component scores.
+
+Evaluate full carryover, a clean baseline and selective carryover on the same new-goal cases, budgets and acceptance rules. Small component sets permit testing every combination; larger staged ablations must state which interactions were not tested. Freeze non-negotiable permissions and effect checks outside the optimizer. Reevaluate old-goal memory separately from tools: a correct historical plan need not be current guidance. Record exact component versions, assumptions, new-goal outcomes and regressions before promoting a selected harness. The factorial logic is grounded in the NIST design reference; these numbers and the selective-transfer procedure are independent examples, not a reported study.
 
 ## Sources
 

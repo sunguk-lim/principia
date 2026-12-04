@@ -1011,7 +1011,8 @@
         "probability-distribution": "The stated objective requires Probability Distribution: the complete explanation applies it in this mechanism: A Gaussian mixture model (GMM) is a latent-variable probability-distribution formed from a finite weighted sum of Gaussian component densities.",
         "likelihood": "The stated objective requires Likelihood: the complete explanation applies it in this mechanism: expectation-maximization uses an expectation step for responsibilities and alternates between computing them and updating weights, means, and covariances to increase the data likelihood. Convergence is to a stationary point, often a local optimum, so initialization and multiple",
         "expectation": "The stated objective requires Expectation: the complete explanation applies it in this mechanism: expectation-maximization uses an expectation step for responsibilities and alternates between computing them and updating weights, means, and covariances to increase the data likelihood. Convergence is to a stationary point, often a local optimum, so initialization and multiple",
-        "expectation-maximization": "The stated objective requires Expectation-Maximization: the complete explanation applies it in this mechanism: expectation-maximization uses an expectation step for responsibilities and alternates between computing them and updating weights, means, and covariances to increase the data likelihood. Convergence is to a stationary point, often a local optimum, so initialization and multiple"
+        "expectation-maximization": "The stated objective requires Expectation-Maximization: the complete explanation applies it in this mechanism: expectation-maximization uses an expectation step for responsibilities and alternates between computing them and updating weights, means, and covariances to increase the data likelihood. Convergence is to a stationary point, often a local optimum, so initialization and multiple",
+        "variance": "Spherical covariance restricts per-component spread to one variance, a load-bearing distinction when comparing covariance structures."
       }
     },
     "geometric-distribution": {
@@ -6636,6 +6637,30 @@
       "objective": "JSON Schema validation checks a parsed JSON instance against declarative type, property and composition constraints, independently of how the instance was generated or whether its values are true.",
       "prerequisiteReasons": {
         "data-serialization": "Separates JSON parsing and represented values from structural schema checks."
+      }
+    },
+    "simpsons-reversal": {
+      "aliases": [],
+      "objective": "Compare conditional and pooled rates through explicit population weights without confusing reversal with class imbalance.",
+      "prerequisiteReasons": {
+        "conditional-probability": "Defines rates within each group and stratum and the weighted aggregation identity."
+      }
+    },
+    "objective-scoped-agent-state-migration": {
+      "aliases": [],
+      "objective": "Migrate retained facts, procedures and state after an objective change without inheriting obsolete authority or execution progress.",
+      "prerequisiteReasons": {
+        "agent-memory-reconciliation": "Distinguishes historical truth from current applicability when comparing retained records.",
+        "agent-session-state": "Separates current-run progress, conversation data and durable memory lifetimes.",
+        "version-controlled-agent-memory": "Prepares a validated state change against a recorded revision and detects concurrent changes."
+      }
+    },
+    "prompt-template-composition": {
+      "aliases": [],
+      "objective": "Render reusable prompt fragments and bound inputs with explicit context and trust boundaries.",
+      "prerequisiteReasons": {
+        "llm-program-signature": "Distinguishes the module input/output contract from concrete rendered conditioning.",
+        "prompt-injection": "Explains why correctly substituted lower-trust text remains untrusted instruction content."
       }
     }
   }

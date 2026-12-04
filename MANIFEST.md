@@ -1,12 +1,12 @@
 # Principia — Concept Graph
 
-_Last rebuilt: 2026-12-04_
+_Last rebuilt: 2026-12-05_
 
-**1046** nodes · **3** axioms · **0** on the frontier
+**1049** nodes · **3** axioms · **0** on the frontier
 
 ✅ World is closed — no missing prerequisites.
 
-## 🌳 Parent (root) nodes — top-level, required by nothing (491)
+## 🌳 Parent (root) nodes — top-level, required by nothing (494)
 
 - [Abstract Factory Pattern](nodes/abstract-factory-pattern.md)
 - [Accessibility-Tree Verification](nodes/accessibility-tree-verification.md)
@@ -315,6 +315,7 @@ _Last rebuilt: 2026-12-04_
 - [Null Object Pattern](nodes/null-object-pattern.md)
 - [NUMA Locality](nodes/numa-locality.md)
 - [Numerical Comparison Contract](nodes/numerical-comparison-contract.md)
+- [Objective-Scoped Agent State Migration](nodes/objective-scoped-agent-state-migration.md)
 - [Occupancy-Aware GEMM Execution Planning](nodes/occupancy-aware-gemm-planning.md)
 - [OCR Evaluation](nodes/ocr-evaluation.md)
 - [On-Demand Tool Discovery](nodes/on-demand-tool-discovery.md)
@@ -351,6 +352,7 @@ _Last rebuilt: 2026-12-04_
 - [Production AI System Boundaries](nodes/production-ai-system-boundaries.md)
 - [Progressive Diffusion Distillation](nodes/progressive-diffusion-distillation.md)
 - [Prompt Rewriting](nodes/prompt-rewriting.md)
+- [Prompt Template Composition](nodes/prompt-template-composition.md)
 - [Prototype Pattern](nodes/prototype-pattern.md)
 - [Python Assertion](nodes/python-assertion.md)
 - [Python Break Statement](nodes/python-break-statement.md)
@@ -423,6 +425,7 @@ _Last rebuilt: 2026-12-04_
 - [Shared Agent Collaboration Room](nodes/shared-agent-collaboration-room.md)
 - [Shared KV-Cache Service](nodes/shared-kv-cache-service.md)
 - [Shared Retrieval Service](nodes/shared-retrieval-service.md)
+- [Simpson's Reversal](nodes/simpsons-reversal.md)
 - [Simulated GPU Device Plugin](nodes/simulated-gpu-device-plugin.md)
 - [Single-Device Training Input Pipeline](nodes/single-device-training-pipeline.md)
 - [Singleton Pattern](nodes/singleton-pattern.md)
@@ -1157,6 +1160,7 @@ _Last rebuilt: 2026-12-04_
 - [Numerical Comparison Contract](nodes/numerical-comparison-contract.md)
 - [NVLink](nodes/nvlink.md)
 - [Object-Oriented Inheritance](nodes/object-oriented-inheritance.md)
+- [Objective-Scoped Agent State Migration](nodes/objective-scoped-agent-state-migration.md)
 - [Observability](nodes/observability.md)
 - [Observability Instrumentation](nodes/observability-instrumentation.md)
 - [Occupancy](nodes/occupancy.md)
@@ -1245,6 +1249,7 @@ _Last rebuilt: 2026-12-04_
 - [Prompt Injection](nodes/prompt-injection.md)
 - [Prompt Program Optimization](nodes/prompt-program-optimization.md)
 - [Prompt Rewriting](nodes/prompt-rewriting.md)
+- [Prompt Template Composition](nodes/prompt-template-composition.md)
 - [Prompt Versioning](nodes/prompt-versioning.md)
 - [Protocol Buffers](nodes/protocol-buffers.md)
 - [Prototype Pattern](nodes/prototype-pattern.md)
@@ -1392,6 +1397,7 @@ _Last rebuilt: 2026-12-04_
 - [Shared Memory](nodes/shared-memory.md)
 - [Shared Retrieval Service](nodes/shared-retrieval-service.md)
 - [Shortest Path](nodes/shortest-path.md)
+- [Simpson's Reversal](nodes/simpsons-reversal.md)
 - [SIMT](nodes/simt.md)
 - [Simulated GPU Device Plugin](nodes/simulated-gpu-device-plugin.md)
 - [Single-Device Training Input Pipeline](nodes/single-device-training-pipeline.md)
@@ -1629,7 +1635,7 @@ _Last rebuilt: 2026-12-04_
 
   - **languages/semantics** (9) — [Closure](nodes/closure.md), [Composition over Inheritance](nodes/composition-over-inheritance.md), [Coroutine](nodes/coroutine.md), [Dynamic Typing](nodes/dynamic-typing.md), [First-Class Function](nodes/first-class-function.md), [Lexical Scoping](nodes/lexical-scoping.md), [Metatable](nodes/metatable.md), [Object-Oriented Inheritance](nodes/object-oriented-inheritance.md), [Static Type Checking](nodes/static-type-checking.md)
 
-### math (100)
+### math (101)
 
   - **math/algebra** (1) — [Complex Number](nodes/complex-number.md)
 
@@ -1647,11 +1653,11 @@ _Last rebuilt: 2026-12-04_
 
   - **math/set-theory** (1) — [Set (membership)](nodes/set.md)
 
-  - **math/statistics** (4) — [Hypothesis Testing](nodes/hypothesis-testing.md), [Quantile](nodes/quantile.md), [Variance](nodes/variance.md), [Winner Selection Bias](nodes/winner-selection-bias.md)
+  - **math/statistics** (5) — [Hypothesis Testing](nodes/hypothesis-testing.md), [Quantile](nodes/quantile.md), [Simpson's Reversal](nodes/simpsons-reversal.md), [Variance](nodes/variance.md), [Winner Selection Bias](nodes/winner-selection-bias.md)
 
-### ml (584)
+### ml (586)
 
-  - **ml/agents** (91) — [Access-Based Memory Decay](nodes/access-based-memory-decay.md), [Agent Clarification Policy](nodes/agent-clarification-policy.md), [Agent-Computer Interface](nodes/agent-computer-interface.md), [Agent Edit Interface](nodes/agent-edit-interface.md), [Agent Execution Harness](nodes/agent-execution-harness.md), [Agent Harness Interoperability](nodes/agent-harness-interoperability.md), [Agent Harness Transfer](nodes/agent-harness-transfer.md), [Agent Interaction Trajectories](nodes/agent-interaction-trajectories.md), [Agent Memory](nodes/agent-memory.md), [Entity Resolution in Agent Memory](nodes/agent-memory-entity-resolution.md), [Agent-Memory Lifecycle Hooks](nodes/agent-memory-lifecycle.md), [Agent-Memory Read Projections](nodes/agent-memory-read-projections.md), [Agent-Memory Reconciliation](nodes/agent-memory-reconciliation.md), [Agent Observation Ledger](nodes/agent-observation-ledger.md), [Agent Plan Artifact](nodes/agent-plan-artifact.md), [Agent Session State](nodes/agent-session-state.md), [Agent Side-Effect Invariants](nodes/agent-side-effect-invariants.md), [Agent Skill Package](nodes/agent-skill-package.md), [Agent Task Cost](nodes/agent-task-cost.md), [Agent Task Planning](nodes/agent-task-planning.md), [Agent Trajectory Fine-Tuning](nodes/agent-trajectory-fine-tuning.md), [Agent Validation Hooks](nodes/agent-validation-hooks.md), [Agent Verification Loop](nodes/agent-verification-loop.md), [Agent Workflow Graph](nodes/agent-workflow-graph.md), [Agent Workload Identity](nodes/agent-workload-identity.md), [Agentic Retrieval-Augmented Generation](nodes/agentic-rag.md), [Browser-Based UI Verification](nodes/browser-based-ui-verification.md), [Candidate Response Synthesis](nodes/candidate-response-synthesis.md), [Caption-Indexed Image Memory](nodes/caption-indexed-image-memory.md), [Coding-Agent Loop Ablation](nodes/coding-agent-loop-ablation.md), [Coding-Agent Workflow Composition](nodes/coding-agent-workflow-composition.md), [Context Engineering](nodes/context-engineering.md), [Cross-Harness Trace Normalization](nodes/cross-harness-trace-normalization.md), [Decision-Context-Aware Assistance](nodes/decision-context-assistance.md), [Decision-Score Action Gate](nodes/decision-score-action-gate.md), [Dependency-Aware Agent Decomposition](nodes/dependency-aware-agent-decomposition.md), [Diagnosis\u2013Prescription Separation](nodes/diagnosis-prescription-separation.md), [Document Input API](nodes/document-input-api.md), [Durable Agent Execution](nodes/durable-agent-execution.md), [Durable Agent Task Board](nodes/durable-agent-task-board.md), [Durable Interactive Artifact](nodes/durable-interactive-artifact.md), [Feasibility-Aware Triage](nodes/feasibility-aware-triage.md), [Graph Memory](nodes/graph-memory.md), [Hierarchical Memory Abstraction](nodes/hierarchical-memory-abstraction.md), [Hosted Server-Tool Execution](nodes/hosted-server-tool-execution.md), [Hybrid Parametric\u2013Retrieval Memory](nodes/hybrid-parametric-retrieval-memory.md), [Importance-Triggered Reflection](nodes/importance-triggered-reflection.md), [Jailbreak Attack](nodes/jailbreak-attack.md), [Lossy Context Compaction](nodes/lossy-context-compaction.md), [MCP Apps](nodes/mcp-apps.md), [Write-Time Memory Importance Estimation](nodes/memory-importance-estimation.md), [Memory-Model Query Protocol](nodes/memory-model-query-protocol.md), [Model-Output Sensitive-Data Filter](nodes/model-output-sensitive-data-filter.md), [Multi-Agent Orchestration](nodes/multi-agent-orchestration.md), [Multi-Agent Scaling Evaluation](nodes/multi-agent-scaling-evaluation.md), [Multi-Agent State Reduction](nodes/multi-agent-state-reduction.md), [Multi-Factor Memory Retrieval](nodes/multi-factor-memory-retrieval.md), [On-Demand Tool Discovery](nodes/on-demand-tool-discovery.md), [Optimizer Experiment Memory](nodes/optimizer-experiment-memory.md), [Parametric Memory Model](nodes/parametric-memory-model.md), [Periodic Agent Workflow](nodes/periodic-agent-workflow.md), [Persistent Agent Improvement](nodes/persistent-agent-improvement.md), [Population-Based Program Search](nodes/population-program-search.md), [Portable Agent Memory](nodes/portable-agent-memory.md), [Prompt Injection](nodes/prompt-injection.md), [ReAct Agent Loop](nodes/react-agent-loop.md), [Reflective Memory Consolidation](nodes/reflective-memory-consolidation.md), [Repository Agent Instructions](nodes/repository-agent-instructions.md), [Research Design Checkpoint](nodes/research-design-checkpoint.md), [Retrieved Policy Authority](nodes/retrieved-policy-authority.md), [Reusable Agent Playbook](nodes/reusable-agent-playbook.md), [Sandboxed Code Execution](nodes/sandboxed-code-execution.md), [Scheduled Artifact Refresh](nodes/scheduled-artifact-refresh.md), [Schema-Guided Agent Memory](nodes/schema-guided-agent-memory.md), [Scoped Tool-Argument References](nodes/scoped-tool-argument-references.md), [Score-History Prompt Optimization](nodes/score-history-prompt-optimization.md), [Semantic Intent Routing](nodes/semantic-intent-routing.md), [Semantic Response Cache](nodes/semantic-response-cache.md), [Sensitive-Read Outbound Correlation](nodes/sensitive-read-outbound-correlation.md), [Shared Agent Collaboration Room](nodes/shared-agent-collaboration-room.md), [Skill Procedure Consolidation](nodes/skill-procedure-consolidation.md), [Source-Grounded Numerical Verification](nodes/source-grounded-numerical-verification.md), [Stateful Coding-Agent Evaluation](nodes/stateful-coding-agent-evaluation.md), [Task Underspecification](nodes/task-underspecification.md), [Temporal Knowledge Graph](nodes/temporal-knowledge-graph.md), [Tool-Call Execution Contract](nodes/tool-call-execution-contract.md), [Tool-Paged Agent Memory](nodes/tool-paged-agent-memory.md), [Trajectory-Derived Agent Planning](nodes/trajectory-derived-agent-planning.md), [Typed Decision-Model Adaptation](nodes/typed-decision-model-adaptation.md), [Version-Controlled Agent Memory](nodes/version-controlled-agent-memory.md), [Worktree Isolation for Coding Agents](nodes/worktree-isolation-for-agents.md)
+  - **ml/agents** (92) — [Access-Based Memory Decay](nodes/access-based-memory-decay.md), [Agent Clarification Policy](nodes/agent-clarification-policy.md), [Agent-Computer Interface](nodes/agent-computer-interface.md), [Agent Edit Interface](nodes/agent-edit-interface.md), [Agent Execution Harness](nodes/agent-execution-harness.md), [Agent Harness Interoperability](nodes/agent-harness-interoperability.md), [Agent Harness Transfer](nodes/agent-harness-transfer.md), [Agent Interaction Trajectories](nodes/agent-interaction-trajectories.md), [Agent Memory](nodes/agent-memory.md), [Entity Resolution in Agent Memory](nodes/agent-memory-entity-resolution.md), [Agent-Memory Lifecycle Hooks](nodes/agent-memory-lifecycle.md), [Agent-Memory Read Projections](nodes/agent-memory-read-projections.md), [Agent-Memory Reconciliation](nodes/agent-memory-reconciliation.md), [Agent Observation Ledger](nodes/agent-observation-ledger.md), [Agent Plan Artifact](nodes/agent-plan-artifact.md), [Agent Session State](nodes/agent-session-state.md), [Agent Side-Effect Invariants](nodes/agent-side-effect-invariants.md), [Agent Skill Package](nodes/agent-skill-package.md), [Agent Task Cost](nodes/agent-task-cost.md), [Agent Task Planning](nodes/agent-task-planning.md), [Agent Trajectory Fine-Tuning](nodes/agent-trajectory-fine-tuning.md), [Agent Validation Hooks](nodes/agent-validation-hooks.md), [Agent Verification Loop](nodes/agent-verification-loop.md), [Agent Workflow Graph](nodes/agent-workflow-graph.md), [Agent Workload Identity](nodes/agent-workload-identity.md), [Agentic Retrieval-Augmented Generation](nodes/agentic-rag.md), [Browser-Based UI Verification](nodes/browser-based-ui-verification.md), [Candidate Response Synthesis](nodes/candidate-response-synthesis.md), [Caption-Indexed Image Memory](nodes/caption-indexed-image-memory.md), [Coding-Agent Loop Ablation](nodes/coding-agent-loop-ablation.md), [Coding-Agent Workflow Composition](nodes/coding-agent-workflow-composition.md), [Context Engineering](nodes/context-engineering.md), [Cross-Harness Trace Normalization](nodes/cross-harness-trace-normalization.md), [Decision-Context-Aware Assistance](nodes/decision-context-assistance.md), [Decision-Score Action Gate](nodes/decision-score-action-gate.md), [Dependency-Aware Agent Decomposition](nodes/dependency-aware-agent-decomposition.md), [Diagnosis\u2013Prescription Separation](nodes/diagnosis-prescription-separation.md), [Document Input API](nodes/document-input-api.md), [Durable Agent Execution](nodes/durable-agent-execution.md), [Durable Agent Task Board](nodes/durable-agent-task-board.md), [Durable Interactive Artifact](nodes/durable-interactive-artifact.md), [Feasibility-Aware Triage](nodes/feasibility-aware-triage.md), [Graph Memory](nodes/graph-memory.md), [Hierarchical Memory Abstraction](nodes/hierarchical-memory-abstraction.md), [Hosted Server-Tool Execution](nodes/hosted-server-tool-execution.md), [Hybrid Parametric\u2013Retrieval Memory](nodes/hybrid-parametric-retrieval-memory.md), [Importance-Triggered Reflection](nodes/importance-triggered-reflection.md), [Jailbreak Attack](nodes/jailbreak-attack.md), [Lossy Context Compaction](nodes/lossy-context-compaction.md), [MCP Apps](nodes/mcp-apps.md), [Write-Time Memory Importance Estimation](nodes/memory-importance-estimation.md), [Memory-Model Query Protocol](nodes/memory-model-query-protocol.md), [Model-Output Sensitive-Data Filter](nodes/model-output-sensitive-data-filter.md), [Multi-Agent Orchestration](nodes/multi-agent-orchestration.md), [Multi-Agent Scaling Evaluation](nodes/multi-agent-scaling-evaluation.md), [Multi-Agent State Reduction](nodes/multi-agent-state-reduction.md), [Multi-Factor Memory Retrieval](nodes/multi-factor-memory-retrieval.md), [Objective-Scoped Agent State Migration](nodes/objective-scoped-agent-state-migration.md), [On-Demand Tool Discovery](nodes/on-demand-tool-discovery.md), [Optimizer Experiment Memory](nodes/optimizer-experiment-memory.md), [Parametric Memory Model](nodes/parametric-memory-model.md), [Periodic Agent Workflow](nodes/periodic-agent-workflow.md), [Persistent Agent Improvement](nodes/persistent-agent-improvement.md), [Population-Based Program Search](nodes/population-program-search.md), [Portable Agent Memory](nodes/portable-agent-memory.md), [Prompt Injection](nodes/prompt-injection.md), [ReAct Agent Loop](nodes/react-agent-loop.md), [Reflective Memory Consolidation](nodes/reflective-memory-consolidation.md), [Repository Agent Instructions](nodes/repository-agent-instructions.md), [Research Design Checkpoint](nodes/research-design-checkpoint.md), [Retrieved Policy Authority](nodes/retrieved-policy-authority.md), [Reusable Agent Playbook](nodes/reusable-agent-playbook.md), [Sandboxed Code Execution](nodes/sandboxed-code-execution.md), [Scheduled Artifact Refresh](nodes/scheduled-artifact-refresh.md), [Schema-Guided Agent Memory](nodes/schema-guided-agent-memory.md), [Scoped Tool-Argument References](nodes/scoped-tool-argument-references.md), [Score-History Prompt Optimization](nodes/score-history-prompt-optimization.md), [Semantic Intent Routing](nodes/semantic-intent-routing.md), [Semantic Response Cache](nodes/semantic-response-cache.md), [Sensitive-Read Outbound Correlation](nodes/sensitive-read-outbound-correlation.md), [Shared Agent Collaboration Room](nodes/shared-agent-collaboration-room.md), [Skill Procedure Consolidation](nodes/skill-procedure-consolidation.md), [Source-Grounded Numerical Verification](nodes/source-grounded-numerical-verification.md), [Stateful Coding-Agent Evaluation](nodes/stateful-coding-agent-evaluation.md), [Task Underspecification](nodes/task-underspecification.md), [Temporal Knowledge Graph](nodes/temporal-knowledge-graph.md), [Tool-Call Execution Contract](nodes/tool-call-execution-contract.md), [Tool-Paged Agent Memory](nodes/tool-paged-agent-memory.md), [Trajectory-Derived Agent Planning](nodes/trajectory-derived-agent-planning.md), [Typed Decision-Model Adaptation](nodes/typed-decision-model-adaptation.md), [Version-Controlled Agent Memory](nodes/version-controlled-agent-memory.md), [Worktree Isolation for Coding Agents](nodes/worktree-isolation-for-agents.md)
 
   - **ml/ai-systems** (3) — [Decision–Actuation Consistency](nodes/decision-actuation-consistency.md), [Model Context Protocol](nodes/model-context-protocol.md), [Production AI System Boundaries](nodes/production-ai-system-boundaries.md)
 
@@ -1675,7 +1681,7 @@ _Last rebuilt: 2026-12-04_
 
     - **ml/llm/operations** (1) — [Prompt Versioning](nodes/prompt-versioning.md)
 
-    - **ml/llm/programming** (5) — [Bootstrapped Demonstration Search](nodes/bootstrapped-demonstration-search.md), [Joint Prompt Configuration Search](nodes/joint-prompt-configuration-search.md), [LLM Program Signature](nodes/llm-program-signature.md), [Prompt Program Optimization](nodes/prompt-program-optimization.md), [Textual Gradient Prompt Optimization](nodes/textual-gradient-prompt-optimization.md)
+    - **ml/llm/programming** (6) — [Bootstrapped Demonstration Search](nodes/bootstrapped-demonstration-search.md), [Joint Prompt Configuration Search](nodes/joint-prompt-configuration-search.md), [LLM Program Signature](nodes/llm-program-signature.md), [Prompt Program Optimization](nodes/prompt-program-optimization.md), [Prompt Template Composition](nodes/prompt-template-composition.md), [Textual Gradient Prompt Optimization](nodes/textual-gradient-prompt-optimization.md)
 
     - **ml/llm/reasoning** (8) — [Chain-of-Thought](nodes/chain-of-thought.md), [In-Context Learning](nodes/in-context-learning.md), [Intrinsic Self-Correction](nodes/intrinsic-self-correction.md), [Latent Reasoning](nodes/latent-reasoning.md), [Self-Consistency Decoding](nodes/self-consistency-decoding.md), [Structured Output](nodes/structured-output.md), [Test-Time Compute](nodes/test-time-compute.md), [Tree-Search Decoding](nodes/tree-search-decoding.md)
 

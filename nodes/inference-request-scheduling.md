@@ -8,7 +8,7 @@ prereqs: [prefill-vs-decode, llm-inference-memory-budget, continuous-batching, q
 sources: [https://docs.vllm.ai/en/latest/configuration/optimization/, https://docs.vllm.ai/en/latest/design/paged_attention/, https://arxiv.org/abs/2309.06180]
 status: explained
 created: 2026-10-02
-updated: 2026-10-20
+updated: 2026-12-06
 ---
 
 # Inference Request Scheduling
@@ -30,6 +30,14 @@ Replay a representative mix of prompt lengths, output lengths, concurrency, and 
 A [[chunked-prefill]] scheduling iteration has both a work budget and a state-capacity constraint. In a decode-prioritizing chunked policy, each active ordinary decode may consume one scheduled token; unused token budget can go to prompt chunks. For a hypothetical 12-token budget with five one-token decodes, seven prompt tokens fit. A 20-token waiting prefill can consume seven now and continue later. This is a toy accounting example, not a promise about kernel duration or a universal scheduler order; speculative steps and other architectures can have different work units.
 
 A token budget does not reserve all future KV growth. If live state no longer fits, the scheduler may preempt a request and later recompute its prefix, trading useful progress for temporary capacity. vLLM V1 documentation describes recomputation preemption and a decode-first chunked-prefill policy; verify the deployed version rather than inferring all engines use it. Admission caps, smaller token budgets, more cache capacity and parallelism can change pressure, with communication or latency costs. Measure preemptions, recomputed tokens, waiting time and tail latency, and validate cancellation and resumed output. Two stages sharing an iteration is not evidence that prefill and decode have identical execution semantics.
+
+## Future growth, completed prefixes and resumed tokens
+
+Dynamic allocation and maximum-length reservation solve different problems. Reserving every request's maximum permitted output can prevent a particular future-growth shortage, but consumes capacity even when most answers stop early. Allocating blocks as sequences grow can improve use of resident memory while requiring a defined response when another block cannot be obtained. With an invented capacity of 100 token-state units, four requests using 15 units each occupy 60 now. Reserving 30 per request would require 120 and admit at most three; incremental allocation admits all four initially but cannot let all reach 30 without waiting, release or recovery. This example ignores block rounding and shared prefixes, so it illustrates the policy trade rather than an engine's exact capacity formula.
+
+Completion and cache eviction must not be confused with preemption. Reusable blocks no longer referenced by active requests can be reclaimed without pausing a running answer. Reclaiming state still required by a request instead needs a supported pause/recovery path. Under recomputation preemption, retain the original prompt and already generated token identities, run them forward to rebuild missing attention state, then continue generating. The client need not receive a resampled replacement for the already emitted text, but it still waits for scheduling and rebuild work. Partial/block-aware implementations can retain some state; verify the deployed policy.
+
+Test realistic output-length distributions, successive growth, repeated preemption, cancellation and priority. Measure queue delay, preemptions, rebuilt tokens, occupancy and streaming gaps together. A smaller active-request limit may reduce pauses while increasing time to first token. Neither reservation nor incremental allocation universally wins; compare under the same memory and tail-latency requirements.
 
 ## Prerequisites
 

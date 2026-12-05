@@ -8,7 +8,7 @@ prereqs: [agent-plan-artifact, agent-workflow-graph, agent-verification-loop]
 sources: [https://arxiv.org/abs/2305.04091, https://docs.langchain.com/oss/python/langgraph/graph-api]
 status: explained
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-06
 ---
 
 # Agent Task Planning
@@ -32,6 +32,14 @@ For a fictional schema change, the plan first inspects consumers, then changes a
 ## Check your understanding
 
 Should a failed check always trigger a larger plan? No. A local diagnosed defect can need one repair; missing authority or an unavailable dependency can require an explicit stop. Compare direct execution and planning on the same tasks, measuring omitted steps, infeasible actions, revisions, final success, latency and cost. Include changed evidence and misleading initial assumptions. A plan should improve decisions and auditability without turning every trivial action into a ceremony.
+
+## Planner and executor are separate contracts
+
+A planner proposes a next action; an executor validates and performs an action under the application's control. Keeping these roles separate lets planning strategies change without giving the proposal authority to redefine tool interfaces, permissions, budgets or completion checks. They can be distinct components in one process; separate machines or separate models are not required.
+
+For an invented file-repair task, the planner proposes writing a patch and then running a test. The executor checks the permitted checkout, arguments and current revision before writing, returns the observed result, and applies the remaining step budget. A denied write becomes an observation for replanning, not a reason to silently broaden permissions. The planner can revise its proposed patch, but cannot turn a denied operation into success by editing the outcome record.
+
+Compare fixed plans, observation-driven replanning and direct execution with the executor contract held constant. Test stale plans, invalid tool arguments, duplicate proposals and changing state. Swapping an executor requires compatibility and effect-boundary checks; a planner's plausible explanation does not establish that any action ran. LangGraph's graph API motivates explicit state, nodes and controlled transitions; this role split is a design distinction, not a claim that all planning frameworks enforce it automatically.
 
 ## Prerequisites
 

@@ -6662,6 +6662,70 @@
         "llm-program-signature": "Distinguishes the module input/output contract from concrete rendered conditioning.",
         "prompt-injection": "Explains why correctly substituted lower-trust text remains untrusted instruction content."
       }
+    },
+    "agent-workflow-complexity-control": {
+      "objective": "Agent workflow complexity control limits or penalizes brittle program growth while selecting changes on independent task utility and invariant checks.",
+      "prerequisiteReasons": {
+        "persistent-agent-improvement": "Defines the retained change and independent promotion gate being constrained.",
+        "adaptive-validation-overfitting": "Explains why repeated search can fit reused evaluation feedback."
+      }
+    },
+    "dependency-aware-context-assembly": {
+      "objective": "Dependency-aware context assembly selects evidence together with mandatory corrections or qualifications so a token budget cannot separate a claim from information required to interpret it.",
+      "prerequisiteReasons": {
+        "context-engineering": "Defines the bounded model input being assembled.",
+        "retrieved-policy-authority": "Separates approved eligibility and precedence from untrusted source assertions."
+      }
+    },
+    "context-assembly-replay": {
+      "objective": "Context assembly replay reconstructs an exact model-input packet from versioned evidence, assembly rules and serialization while distinguishing input reproducibility from output determinism.",
+      "prerequisiteReasons": {
+        "context-engineering": "Defines the input-selection and rendering process being replayed.",
+        "dataset-lineage": "Explains revision and transformation provenance needed to reconstruct inputs."
+      }
+    },
+    "stream-agent-deployment": {
+      "objective": "Stream-processing agent deployment connects continuously arriving events to bounded recoverable agent work while controlling state order, backlog and duplicate effects.",
+      "prerequisiteReasons": {
+        "durable-event-inbox": "Defines persisted acceptance, retry identity and duplicate-delivery handling.",
+        "durable-agent-execution": "Defines recovery of multi-step processing and uncertain external actions."
+      }
+    },
+    "request-response-agent-deployment": {
+      "objective": "Request-response agent deployment exposes bounded agent work through an API while separating transport delivery, task completion, session state and external-action outcomes.",
+      "prerequisiteReasons": {
+        "http": "Defines request, response and transport-level result semantics.",
+        "durable-agent-execution": "Explains continued execution and uncertain effects beyond a live connection.",
+        "agent-session-state": "Separates conversation continuity from fresh run execution state."
+      }
+    },
+    "on-device-agent-deployment": {
+      "objective": "On-device agent deployment places model execution and application-owned control on a user device while explicitly managing lifecycle, resource use, tool authority and network egress.",
+      "prerequisiteReasons": {
+        "local-llm-inference": "Defines the local model execution and physical resource constraints.",
+        "durable-agent-execution": "Explains task recovery across device-process loss and uncertain actions."
+      }
+    },
+    "model-graph-capture-contract": {
+      "objective": "A model graph capture contract states which input-dependent behavior, shapes, state and operators an exported executable preserves rather than inferring equivalence from one successful trace.",
+      "prerequisiteReasons": {
+        "computation-graph": "Explains the operations and dependencies represented by an executable graph.",
+        "model-artifact-contract": "Defines the immutable artifact and compatibility evidence to which capture assumptions attach."
+      }
+    },
+    "model-registry-contract": {
+      "objective": "A model registry contract separates immutable model versions and lineage from mutable promotion aliases and from evidence that a serving process actually loaded a version.",
+      "prerequisiteReasons": {
+        "model-artifact-contract": "Defines model identity, preprocessing and executable compatibility being versioned.",
+        "application-containerization": "Explains how runtime dependencies are packaged separately from registry selection."
+      }
+    },
+    "classification-metric-uncertainty": {
+      "objective": "Classification metric uncertainty estimates variation in declared scores from sampled labeled outcomes while preserving dependence, metric definitions and the scope of model fitting.",
+      "prerequisiteReasons": {
+        "f1-score": "Defines the nonlinear count-based statistic and averaging conventions being recomputed.",
+        "paired-benchmark-uncertainty": "Defines resampling, paired outcomes and dependence-aware uncertainty."
+      }
     }
   }
 }

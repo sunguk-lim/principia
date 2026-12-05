@@ -8,7 +8,7 @@ prereqs: [conditional-probability]
 sources: [https://scikit-learn.org/stable/modules/calibration.html]
 status: explained
 created: 2026-09-02
-updated: 2026-09-02
+updated: 2026-12-06
 ---
 
 # Model Calibration
@@ -34,6 +34,14 @@ Suppose ten independent loan applications each receive a default probability nea
 Calibration does not imply accuracy or discrimination. A model that predicts the base rate $0.20$ for every case can be calibrated when 20% default, yet it cannot rank risky cases. Conversely, a model may rank cases perfectly but emit scores such as $0.99$ where only 80% are positive.
 
 A calibrator learns a mapping from raw model scores to estimated event frequencies using data not used to fit the original model. Keeping that data separate matters: fitting on training predictions sees unusually optimistic scores and can produce an optimistic mapping. Validation should report the reliability curve and the number of examples in each bin, since an apparently large gap from a nearly empty bin is uncertain.
+
+## Calibration depends on the evaluated population
+
+The conditional frequency in a reliability diagram belongs to a particular population and time. A score bin can be calibrated in one mixture and miscalibrated after its composition changes, even when each subgroup's behavior is unchanged. For an invented score bin where every prediction is 0.6, group A has positive frequency 0.8 and group B has 0.4. Equal numbers from A and B give (0.8+0.4)/2=0.6. A later mixture with one quarter A and three quarters B gives 0.25×0.8+0.75×0.4=0.5. The same score is now too large for that mixed bin by 0.1. These stipulated frequencies illustrate distribution dependence; they do not identify the real cause of an observed shift.
+
+Reevaluate reliability on recent representative labeled data, report bin counts and relevant groups, and separate fitting a calibrator from testing it. A calibrator learned on the old population is not automatically valid after a change. Reweighting requires justified sampling or shift assumptions and sufficient overlap; it is not a substitute for labels under arbitrary changes in the outcome relationship. Delayed labels can make the newest reliability estimate provisional. Recheck threshold decisions separately: well-calibrated probabilities do not choose an application's error costs.
+
+The calibration identity and held-out fitting procedure are grounded in the scikit-learn reference. The population-mixture example above follows directly from conditional frequencies; it is not an empirical claim that any particular recalibration method fixes all distribution shifts.
 
 ## Prerequisites
 

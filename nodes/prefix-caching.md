@@ -5,10 +5,10 @@ summary: Prefix caching reuses compatible attention state across requests with a
 type: concept
 tags: [ml/llm/inference]
 prereqs: [kv-cache]
-sources: [https://raw.githubusercontent.com/vllm-project/vllm/main/docs/features/automatic_prefix_caching.md, https://raw.githubusercontent.com/vllm-project/vllm/main/docs/design/prefix_caching.md]
+sources: [https://raw.githubusercontent.com/vllm-project/vllm/main/docs/features/automatic_prefix_caching.md, https://raw.githubusercontent.com/vllm-project/vllm/main/docs/design/prefix_caching.md, https://docs.vllm.ai/en/latest/design/prefix_caching/]
 status: explained
 created: 2026-06-23
-updated: 2026-10-20
+updated: 2026-12-06
 ---
 
 # Prefix Caching
@@ -124,6 +124,14 @@ The equality argument is mathematical, not a guarantee of bitwise equality acros
 
 A hit removes redundant prefix prefill; a new suffix and every later generated query still need attention to retained context. For example, reuse 8,000 prefix tokens and append 20 new tokens: only 20 token states need new prefill, but those states still interact with the earlier history, and decode still reads the required prior state. A cached-input discount therefore does not imply negligible generation latency. Measure prefill saved, actual state bytes, decode latency, cache misses and tenant-isolation behavior separately.
 
+## Active references and eviction
+
+Request completion does not necessarily erase its reusable prefix blocks. A block can remain indexed for future reuse while becoming available for reclamation. Conversely, another active request may still reference a shared block, so completing one owner does not make that state reclaimable. In vLLM's documented V1 design, touching a reusable block increases its reference count and removes it from the free queue; completing a request releases its references. Reusing a cached free block for different tokens removes the old cache identity.
+
+In an invented case, requests A and B share one immutable block. Its active reference count is two. A completes, reducing the count to one, so the block must remain valid for B. B completes, reducing the count to zero; retaining it as a cache candidate can help a later matching request, but an allocation may evict it. Eviction then costs future recomputation, not a pause for a request still using that block. Reference-count and queue updates must obey the implementation's synchronization contract.
+
+Validate shared completion, simultaneous reuse and eviction, cancellation and reset. Track active references, reusable unreferenced blocks and genuinely free capacity separately. Cache hit rate alone cannot establish memory safety or isolation, and a reference count is a lifetime mechanism, not an authorization grant.
+
 ## Prerequisites
 
 - [[kv-cache]]
@@ -133,3 +141,5 @@ A hit removes redundant prefix prefill; a new suffix and every later generated q
 - <https://raw.githubusercontent.com/vllm-project/vllm/main/docs/features/automatic_prefix_caching.md>
 
 - <https://raw.githubusercontent.com/vllm-project/vllm/main/docs/design/prefix_caching.md>
+
+- <https://docs.vllm.ai/en/latest/design/prefix_caching/>

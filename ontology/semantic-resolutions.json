@@ -23025,6 +23025,349 @@
       "contentHash": "7ffb7a60e5016eca8ee9c020e29eb926d85cba153c1623e3ee149f21df6a27bc",
       "decision": "retain",
       "reason": "Extends transfer to objective shift with selective components and crossed ablations; these are the same behavioral transfer objective, not a second harness-transfer entity."
+    },
+    {
+      "candidateKey": "cand-6b22755facad382ff8ec",
+      "sourceId": "agent-task-planning",
+      "contentHash": "08f62c72015a7966c17a765e358988a3548b4107f3c02b4ea50e1cf4c67bc450",
+      "decision": "retain",
+      "reason": "Planner proposals versus executor authority is a directly relevant control boundary for the existing task-planning objective, with an original file-repair example and no new planning algorithm. The section improves the existing canonical explanation at the reviewed scope."
+    },
+    {
+      "candidateKey": "cand-54b7d22efd570185e17c",
+      "sourceId": "agent-workflow-complexity-control",
+      "contentHash": "da3f4dbe39a8e3fbdb2f68d6d6a6d422d2eb96eb8c00d4c1a5d1e8f12e5e5806",
+      "decision": "retain",
+      "reason": "This section teaches the constraint/penalty selection contract for one workflow-complexity objective; it is not a separate model-weight regularizer. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-d19dcc012c1dd0608373",
+      "sourceId": "agent-workflow-complexity-control",
+      "contentHash": "52526a58a67442cdf7c93936f1ca4b2ca30db14c78271622fe0bf8dd7b0c6143",
+      "decision": "retain",
+      "reason": "This section teaches the constraint/penalty selection contract for one workflow-complexity objective; it is not a separate model-weight regularizer. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-c5b42ccbe0977c44e8ba",
+      "sourceId": "agent-workflow-complexity-control",
+      "contentHash": "1576c6929707a757814bfc602b13d9b21fad70735025b63ee37b8a247e732604",
+      "decision": "retain",
+      "reason": "This section teaches the constraint/penalty selection contract for one workflow-complexity objective; it is not a separate model-weight regularizer. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-32b1ff12812a49ac562b",
+      "sourceId": "agent-workflow-complexity-control",
+      "contentHash": "d61ade4ae1739b9de7963e995d1a6666408146067aab0aee8e1f898f49940fc4",
+      "decision": "retain",
+      "reason": "This section teaches the constraint/penalty selection contract for one workflow-complexity objective; it is not a separate model-weight regularizer. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-e505a2e2b602e071bcb6",
+      "sourceId": "agent-workflow-complexity-control",
+      "contentHash": "d2b9b3956129a3b00292f88333ca57a4759ce7636148897269a5145a76651699",
+      "decision": "retain",
+      "reason": "This section teaches the constraint/penalty selection contract for one workflow-complexity objective; it is not a separate model-weight regularizer. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-1842801a0c3342f14c64",
+      "sourceId": "classification-metric-uncertainty",
+      "contentHash": "f85562fa7a4ec2ebceeea1a5282c0157e408e4e036b9dcc5164d7a38ef334223",
+      "decision": "retain",
+      "reason": "This section explains resampling a complete nonlinear classification statistic and the evaluation-population boundary; the count example is not a separate F1 identity. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-c245738b64b4420a1b6e",
+      "sourceId": "classification-metric-uncertainty",
+      "contentHash": "cb224004593d8b480b2969b850ec9fe496ba8c82a1433e82ddb38f0e06c350cf",
+      "decision": "retain",
+      "reason": "This section explains resampling a complete nonlinear classification statistic and the evaluation-population boundary; the count example is not a separate F1 identity. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-4112951db8678df1ac32",
+      "sourceId": "classification-metric-uncertainty",
+      "contentHash": "2567518d71525431ef1273ffb1a7f8c2b0a799b58c807cb9eaf21e12fa52f352",
+      "decision": "retain",
+      "reason": "This section explains resampling a complete nonlinear classification statistic and the evaluation-population boundary; the count example is not a separate F1 identity. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-c886d246688634a1748d",
+      "sourceId": "classification-metric-uncertainty",
+      "contentHash": "89fcb4339ca775358f7de713c5608a4f814ce7f62c65302aea8329023ddb7234",
+      "decision": "retain",
+      "reason": "This section explains resampling a complete nonlinear classification statistic and the evaluation-population boundary; the count example is not a separate F1 identity. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-cc5976bc6bd1ab65e750",
+      "sourceId": "classification-metric-uncertainty",
+      "contentHash": "f4643fa10fda1f14371ebf74487c508cf53f884fbf61e7a042b79073cad9413c",
+      "decision": "retain",
+      "reason": "This section explains resampling a complete nonlinear classification statistic and the evaluation-population boundary; the count example is not a separate F1 identity. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-f9480d483c1bf4a2ba06",
+      "sourceId": "context-assembly-replay",
+      "contentHash": "dbb3837b85a09e209b964deb8a12dc56e34ef21fa798203993d0090eff26ec90",
+      "decision": "retain",
+      "reason": "This section explains reconstruction evidence and its exact-input boundary; output determinism and retention limitations qualify that replay contract rather than create a second objective. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-43e36b0c01d0db750880",
+      "sourceId": "context-assembly-replay",
+      "contentHash": "cfa34360b01b2ee0b68dbb702703d4ed6b9bab0baf58d7d3c67b7bb278d5b952",
+      "decision": "retain",
+      "reason": "This section explains reconstruction evidence and its exact-input boundary; output determinism and retention limitations qualify that replay contract rather than create a second objective. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-b2edf95d54909434c04d",
+      "sourceId": "context-assembly-replay",
+      "contentHash": "564cf24cf4d91dca83d05dcdf7f37509ba91a0eafe12224424f66f50e59771ff",
+      "decision": "retain",
+      "reason": "This section explains reconstruction evidence and its exact-input boundary; output determinism and retention limitations qualify that replay contract rather than create a second objective. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-58c5c19a63ad214c44da",
+      "sourceId": "context-assembly-replay",
+      "contentHash": "0c04e65f34fe2fe3264d2b86d978ef32a29bafecc14d59fd043683f4d27924ce",
+      "decision": "retain",
+      "reason": "This section explains reconstruction evidence and its exact-input boundary; output determinism and retention limitations qualify that replay contract rather than create a second objective. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-13014f79ac19f1a142f6",
+      "sourceId": "context-assembly-replay",
+      "contentHash": "d3fae49f3054eca2cd5a0bf856171638f724a29c59a56acf868b68061fb82f42",
+      "decision": "retain",
+      "reason": "This section explains reconstruction evidence and its exact-input boundary; output determinism and retention limitations qualify that replay contract rather than create a second objective. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-93b22330d12f5d80dda1",
+      "sourceId": "dependency-aware-context-assembly",
+      "contentHash": "845d0e8f0c0c23ffd51c4cd7fc66b19efaabc921bc614998197316833acae1bf",
+      "decision": "retain",
+      "reason": "This section explains evidence-group feasibility and preservation of required qualifications in one bounded assembly mechanism; the example does not introduce another evidence-ranking entity. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-691a0a012d8916c61905",
+      "sourceId": "dependency-aware-context-assembly",
+      "contentHash": "4adb62e268a599154068bace9ea8d611d9088a5d7f258a30d9442d16453045f1",
+      "decision": "retain",
+      "reason": "This section explains evidence-group feasibility and preservation of required qualifications in one bounded assembly mechanism; the example does not introduce another evidence-ranking entity. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-97c2ec998a3126ad0713",
+      "sourceId": "dependency-aware-context-assembly",
+      "contentHash": "4bde4a66cbea031a1dbcc568e16dee05f836c13e08b68e10df7acf084a6c6e2c",
+      "decision": "retain",
+      "reason": "This section explains evidence-group feasibility and preservation of required qualifications in one bounded assembly mechanism; the example does not introduce another evidence-ranking entity. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-a2308642afa475046d3b",
+      "sourceId": "dependency-aware-context-assembly",
+      "contentHash": "bfec9265c31c13f86f5dd9935a864c5e5459b5fd2bb78fd6364ca1eca239b0db",
+      "decision": "retain",
+      "reason": "This section explains evidence-group feasibility and preservation of required qualifications in one bounded assembly mechanism; the example does not introduce another evidence-ranking entity. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-ab95588603f11583f3df",
+      "sourceId": "dependency-aware-context-assembly",
+      "contentHash": "1ffe9e8d797ef49fba3b7d7d527cf52dc8bcb322c422db1f4deca690948fb09c",
+      "decision": "retain",
+      "reason": "This section explains evidence-group feasibility and preservation of required qualifications in one bounded assembly mechanism; the example does not introduce another evidence-ranking entity. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-f05452ee61742bfda408",
+      "sourceId": "inference-request-scheduling",
+      "contentHash": "e0de109ff61ef44240e3f8d496e848883ff8459145f455dcacac74019e5a98ee",
+      "decision": "retain",
+      "reason": "Reservation, live-cache growth and recovery describe the existing scheduler capacity objective; completed-state eviction is explicitly contrasted with active-request preemption, not relabeled as one mechanism. The section improves the existing canonical explanation at the reviewed scope."
+    },
+    {
+      "candidateKey": "cand-cc78f96e6d1ada7d522b",
+      "sourceId": "model-calibration",
+      "contentHash": "05db72eaaef41a3fe2b4f003c4088db88539ce6110c00f95c687b9d1d16020e0",
+      "decision": "retain",
+      "reason": "The mixture example derives distribution dependence directly from conditional frequencies; it qualifies interpretation of the existing calibration identity without proposing an ungrounded universal shift correction. The section improves the existing canonical explanation at the reviewed scope."
+    },
+    {
+      "candidateKey": "cand-5e955a9bdfe789055ae8",
+      "sourceId": "model-graph-capture-contract",
+      "contentHash": "ede99bc3fed49d6ed3ede9384392a202b5ae854cc2f281e9328b3a888573ad51",
+      "decision": "retain",
+      "reason": "This section explains preservation of program behavior under graph capture; the branch counterexample and TorchScript deprecation are contract evidence and scope, not separate export entities. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-38a3b33793874cd1b91e",
+      "sourceId": "model-graph-capture-contract",
+      "contentHash": "32b95d320955f86d2efd9c2ec69b512c1adb3a3441b64b62c9ada815c4efe7a9",
+      "decision": "retain",
+      "reason": "This section explains preservation of program behavior under graph capture; the branch counterexample and TorchScript deprecation are contract evidence and scope, not separate export entities. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-2a9eca710bdb17adddf5",
+      "sourceId": "model-graph-capture-contract",
+      "contentHash": "d1eb63d2197a776701dd3ea651e8dae8356ad752e66e956f1a8279c0d9fa2d54",
+      "decision": "retain",
+      "reason": "This section explains preservation of program behavior under graph capture; the branch counterexample and TorchScript deprecation are contract evidence and scope, not separate export entities. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-7d460eceba2850f139a6",
+      "sourceId": "model-graph-capture-contract",
+      "contentHash": "8914f025d4d27dc85b1b5f3fb91810968e3a90c1609e00d66ea364ea48e57025",
+      "decision": "retain",
+      "reason": "This section explains preservation of program behavior under graph capture; the branch counterexample and TorchScript deprecation are contract evidence and scope, not separate export entities. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-413abb3964917732c965",
+      "sourceId": "model-graph-capture-contract",
+      "contentHash": "dc8b7eb012f2c4105795ab718d04a22ba8bb2d7198d1c6c602f8c90c170b1690",
+      "decision": "retain",
+      "reason": "This section explains preservation of program behavior under graph capture; the branch counterexample and TorchScript deprecation are contract evidence and scope, not separate export entities. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-d2f1e48ae4bdd6f75e07",
+      "sourceId": "model-registry-contract",
+      "contentHash": "31d36557443a3edf791e9cfc6c545e8823253a7449d35009981bf6d90fb6acbd",
+      "decision": "retain",
+      "reason": "This section explains the distinction between immutable versions, mutable selection and observed deployment; the worker-reload example supports that one registry contract. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-87c8d15214f40b3efd67",
+      "sourceId": "model-registry-contract",
+      "contentHash": "effa94bcf4f2d8d8409f653ff90130080ebe922fc448380a65b770a1e7ca14a3",
+      "decision": "retain",
+      "reason": "This section explains the distinction between immutable versions, mutable selection and observed deployment; the worker-reload example supports that one registry contract. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-d6bc691aea2cd2cc35b2",
+      "sourceId": "model-registry-contract",
+      "contentHash": "ded06a73582971c04360964ba856978acb2ba7c2553a329b1f6c0bd57531985d",
+      "decision": "retain",
+      "reason": "This section explains the distinction between immutable versions, mutable selection and observed deployment; the worker-reload example supports that one registry contract. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-00518e48142bf0c97db4",
+      "sourceId": "model-registry-contract",
+      "contentHash": "4f3db87747efc479ea7c15ed20fb44e5974f3bcf893c700f0a32ec8b721c3eb5",
+      "decision": "retain",
+      "reason": "This section explains the distinction between immutable versions, mutable selection and observed deployment; the worker-reload example supports that one registry contract. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-3853eaeed069a9456f28",
+      "sourceId": "model-registry-contract",
+      "contentHash": "b586a2e8934992f319bc8334b99479aaf7d37c7d5a31c4779757be0799de468f",
+      "decision": "retain",
+      "reason": "This section explains the distinction between immutable versions, mutable selection and observed deployment; the worker-reload example supports that one registry contract. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-ae23e4170c8cfb755f00",
+      "sourceId": "on-device-agent-deployment",
+      "contentHash": "c2c1b82a91aa8d1afc152b79d5844c97e54d7893949d1a37c866250abad8859b",
+      "decision": "retain",
+      "reason": "This section coordinates device model placement, lifecycle recovery and egress boundaries as one deployment objective, inheriting local-inference and recovery foundations. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-f07693a15cc10a20bc52",
+      "sourceId": "on-device-agent-deployment",
+      "contentHash": "e02ffbf1fa8f7cd38734d2bb73cc6418f41eb9f12b3590db04bacff3e0975be4",
+      "decision": "retain",
+      "reason": "This section coordinates device model placement, lifecycle recovery and egress boundaries as one deployment objective, inheriting local-inference and recovery foundations. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-4168a40075e3249553a3",
+      "sourceId": "on-device-agent-deployment",
+      "contentHash": "7e21f5945b103421d9ba8b5fc318e161ec4b14b043491c3ff513ab7eecc96b2a",
+      "decision": "retain",
+      "reason": "This section coordinates device model placement, lifecycle recovery and egress boundaries as one deployment objective, inheriting local-inference and recovery foundations. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-8fc21121503ccb2b9b19",
+      "sourceId": "on-device-agent-deployment",
+      "contentHash": "c488cf9eecb00ea876d87d258ce2ab760000e363d937714582388b7bf9f5f413",
+      "decision": "retain",
+      "reason": "This section coordinates device model placement, lifecycle recovery and egress boundaries as one deployment objective, inheriting local-inference and recovery foundations. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-c06da94e98595f834151",
+      "sourceId": "on-device-agent-deployment",
+      "contentHash": "a86baf7f4267381896dd47c35288b67a5c12343e7925612f45c9a210ee7c1506",
+      "decision": "retain",
+      "reason": "This section coordinates device model placement, lifecycle recovery and egress boundaries as one deployment objective, inheriting local-inference and recovery foundations. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-049549a15db00e31f4a5",
+      "sourceId": "prefix-caching",
+      "contentHash": "4c3008957b3bd9e7da35968112146c95c2ae8b341a6dccda4e390da89a54f971",
+      "decision": "retain",
+      "reason": "Shared block references and reclaimability explain the lifetime contract already implicit in cross-request prefix reuse; the two-request count example is support, not a standalone allocator concept. The section improves the existing canonical explanation at the reviewed scope."
+    },
+    {
+      "candidateKey": "cand-4dbc6671d712cfdd0586",
+      "sourceId": "request-response-agent-deployment",
+      "contentHash": "e8c49598db48f3fed1036420aa1b3c2f1740e4b8861027dac22ddc427b5d9fc1",
+      "decision": "retain",
+      "reason": "This section explains transport-versus-task lifecycle for an API-hosted agent; cancellation and retries qualify that same outcome contract. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-16dac82b9a14786863b6",
+      "sourceId": "request-response-agent-deployment",
+      "contentHash": "1ef9e4448780e77bb9516fdcd3a2125cee02b0a36527a1c96f0bcb29c1940801",
+      "decision": "retain",
+      "reason": "This section explains transport-versus-task lifecycle for an API-hosted agent; cancellation and retries qualify that same outcome contract. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-dad2e61bb03022ea43a2",
+      "sourceId": "request-response-agent-deployment",
+      "contentHash": "2bba21dd6becd8be752a7f563070a9fd9304a4fdec3f340f51ad24b9e84c203d",
+      "decision": "retain",
+      "reason": "This section explains transport-versus-task lifecycle for an API-hosted agent; cancellation and retries qualify that same outcome contract. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-e4b3f889ba65f8a0ec89",
+      "sourceId": "request-response-agent-deployment",
+      "contentHash": "f7f403ff0e00408e392c3468f2f684a44d6f7137f19244c5207a0f252917e6fe",
+      "decision": "retain",
+      "reason": "This section explains transport-versus-task lifecycle for an API-hosted agent; cancellation and retries qualify that same outcome contract. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-2510bec3153b088e9bf7",
+      "sourceId": "request-response-agent-deployment",
+      "contentHash": "615aea901bf5d509fa92da92e34dfc2543aaff122bc8d675512ee2f5ced87bab",
+      "decision": "retain",
+      "reason": "This section explains transport-versus-task lifecycle for an API-hosted agent; cancellation and retries qualify that same outcome contract. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-3fc3063199c1231232f6",
+      "sourceId": "stream-agent-deployment",
+      "contentHash": "48c06f35cbe67d7de286ab8596bb9d0041ec2bb1d56d1989358de579449697a1",
+      "decision": "retain",
+      "reason": "This section coordinates event acceptance, partition state and recoverable processing for one continuous deployment objective; inbox and recovery foundations remain in existing prerequisites. It defines the node identity."
+    },
+    {
+      "candidateKey": "cand-704566df5fac44708dcb",
+      "sourceId": "stream-agent-deployment",
+      "contentHash": "00688e46b2be0c56024ff09739c0758c1a3c8ddf005c8c9d1d8bb03c29cdf013",
+      "decision": "retain",
+      "reason": "This section coordinates event acceptance, partition state and recoverable processing for one continuous deployment objective; inbox and recovery foundations remain in existing prerequisites. It explains the node mechanism using declared prerequisite links."
+    },
+    {
+      "candidateKey": "cand-ff3cf2690891ba667d94",
+      "sourceId": "stream-agent-deployment",
+      "contentHash": "31a0e2c94bae6a2f5c79c8a3fecab436bf0d41c150433102563fd5cf4bf4f8db",
+      "decision": "retain",
+      "reason": "This section coordinates event acceptance, partition state and recoverable processing for one continuous deployment objective; inbox and recovery foundations remain in existing prerequisites. It is an original worked instance of that mechanism."
+    },
+    {
+      "candidateKey": "cand-e909ff079ac8417da056",
+      "sourceId": "stream-agent-deployment",
+      "contentHash": "e840370f4c89391506452c2bc09c8f7efbfaccd4d86210021a0155c78175c2cb",
+      "decision": "retain",
+      "reason": "This section coordinates event acceptance, partition state and recoverable processing for one continuous deployment objective; inbox and recovery foundations remain in existing prerequisites. It bounds the explanation and distinguishes primary support from illustrative design."
+    },
+    {
+      "candidateKey": "cand-8183f5660c5b003f95bf",
+      "sourceId": "stream-agent-deployment",
+      "contentHash": "751d29cbbe130f5a503c5e78c7c87cd8744071e867411a72e6994b20687c4306",
+      "decision": "retain",
+      "reason": "This section coordinates event acceptance, partition state and recoverable processing for one continuous deployment objective; inbox and recovery foundations remain in existing prerequisites. It tests understanding and states concrete failure cases."
     }
   ]
 }

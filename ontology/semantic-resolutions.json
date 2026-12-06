@@ -23368,6 +23368,188 @@
       "contentHash": "751d29cbbe130f5a503c5e78c7c87cd8744071e867411a72e6994b20687c4306",
       "decision": "retain",
       "reason": "This section coordinates event acceptance, partition state and recoverable processing for one continuous deployment objective; inbox and recovery foundations remain in existing prerequisites. It tests understanding and states concrete failure cases."
+    },
+    {
+      "candidateKey": "cand-509900067103697b4287",
+      "sourceId": "agent-harness-interoperability",
+      "contentHash": "cae6c50c9a551120031432b068bff3ab807e38fddbef1afe4b7ca04742f90659",
+      "decision": "retain",
+      "reason": "Typed chunks, tool outcomes and final stop reasons refine the existing runtime-conformance objective. The example demonstrates why adapter compatibility must retain those distinctions."
+    },
+    {
+      "candidateKey": "cand-e6c7818a65b4cd7eeb78",
+      "sourceId": "agent-plan-artifact",
+      "contentHash": "d2e575263d73a41aa97e99a40d3a221c6e3496389f9d2633f2e12f7af3148755",
+      "decision": "retain",
+      "reason": "The work order already owns intended changes and checks; the export fixture example makes its acceptance evidence explicit rather than splitting a second synonymous planning artifact."
+    },
+    {
+      "candidateKey": "cand-11313ef02b3bc8f0b45f",
+      "sourceId": "agent-response-policy-validation",
+      "contentHash": "417e50a5c5274388f57acf486b700b28873a76127438b983871467e885326001",
+      "decision": "retain",
+      "reason": "Tests the same objective of buffered pre-disclosure message review against approved rules and observed action outcomes and states its evidence limits; these are evaluation boundaries, not independent entities."
+    },
+    {
+      "candidateKey": "cand-8bca7d1b5011ec2d996c",
+      "sourceId": "agent-response-policy-validation",
+      "contentHash": "2f689f741d8c71f2933b365f9386ca44b51982014f15f7aa99fb6e367306ca42",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of buffered pre-disclosure message review against approved rules and observed action outcomes. Existing supporting concepts retain their own identities; this section is not a second entity."
+    },
+    {
+      "candidateKey": "cand-e76e9c6c6e2e09a6ff46",
+      "sourceId": "agent-response-policy-validation",
+      "contentHash": "3d0a3539ce879f57362ab6f82997f9d7900bb1c74c380bddfeffa667d6e9913a",
+      "decision": "retain",
+      "reason": "Derives buffered pre-disclosure message review against approved rules and observed action outcomes using the reviewed prerequisite placement. The steps are explanatory parts of that objective, not separately named entities."
+    },
+    {
+      "candidateKey": "cand-880a2d83b124c93a1c36",
+      "sourceId": "agent-response-policy-validation",
+      "contentHash": "c8bbe73195a1871cd8600326f2b3e94b21d73bdc4541a46b4ae58608cdcab119",
+      "decision": "retain",
+      "reason": "The original numerical or event trace demonstrates buffered pre-disclosure message review against approved rules and observed action outcomes. The instance supports its owning concept rather than defining another technique."
+    },
+    {
+      "candidateKey": "cand-1801b673f945a82ecb1e",
+      "sourceId": "ai-software-factory",
+      "contentHash": "f490c3481de61463b584aed190430babd53e170a65b3f56d0bda16f1daa5d5c8",
+      "decision": "retain",
+      "reason": "Tests the same objective of end-to-end task, authority and evidence handoffs across software-production stages and states its evidence limits; these are evaluation boundaries, not independent entities."
+    },
+    {
+      "candidateKey": "cand-9da45464df8b9e90b200",
+      "sourceId": "ai-software-factory",
+      "contentHash": "1666a4022aa1a10b0b611d937c1bef8ea81abcd6d2a43bf4ea01e4e1166d3767",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of end-to-end task, authority and evidence handoffs across software-production stages. Existing supporting concepts retain their own identities; this section is not a second entity."
+    },
+    {
+      "candidateKey": "cand-6ec19eda515db50017ce",
+      "sourceId": "ai-software-factory",
+      "contentHash": "e56d1e2dd3eaef6aea3ab21b5dfca12d18d8a23e716b970096e09d53bf6711b1",
+      "decision": "retain",
+      "reason": "Derives end-to-end task, authority and evidence handoffs across software-production stages using the reviewed prerequisite placement. The steps are explanatory parts of that objective, not separately named entities."
+    },
+    {
+      "candidateKey": "cand-561a35823db7cac7ba2b",
+      "sourceId": "ai-software-factory",
+      "contentHash": "1e89870cf91f167716921948f71f9de2ad58958d92f556b92909626b57bea1b7",
+      "decision": "retain",
+      "reason": "The original numerical or event trace demonstrates end-to-end task, authority and evidence handoffs across software-production stages. The instance supports its owning concept rather than defining another technique."
+    },
+    {
+      "candidateKey": "cand-689efba6a80e0f016d84",
+      "sourceId": "classifier-serving-contract",
+      "contentHash": "e4e27abece25ec409d09debc1cd6f75acae391c12be9179769da3b0ba597aee6",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of versioned prediction interfaces including parsed labels, structural validity and semantic correctness. Existing supporting concepts retain their own identities; this section is not a second entity."
+    },
+    {
+      "candidateKey": "cand-f18c2f927e39fe499604",
+      "sourceId": "classifier-serving-contract",
+      "contentHash": "24f2abc1c429bdd2eb2ec6b175eb6a0433edd221df352490d47bf6317f592b32",
+      "decision": "retain",
+      "reason": "The section expands the existing classifier interface contract to label parsing, invalid outputs and denominators; structured output and confusion matrices are separately declared foundations."
+    },
+    {
+      "candidateKey": "cand-8b02020f86283aa8475a",
+      "sourceId": "evolutionary-lineage-diversity",
+      "contentHash": "3dbf775aafd723c120d667c1a0a00cf8051f16f103a0e389f5572868eaf11b1a",
+      "decision": "retain",
+      "reason": "Tests the same objective of ancestry versus behavioral coverage and actual parent selection in one evolutionary archive and states its evidence limits; these are evaluation boundaries, not independent entities."
+    },
+    {
+      "candidateKey": "cand-6c3128bda2c99a43b5be",
+      "sourceId": "evolutionary-lineage-diversity",
+      "contentHash": "24a47be0f22783ec73e87bb2b5abd1a4dfecf6212df67c3067b8605378a892b8",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of ancestry versus behavioral coverage and actual parent selection in one evolutionary archive. Existing supporting concepts retain their own identities; this section is not a second entity."
+    },
+    {
+      "candidateKey": "cand-ce643a47a9f03e1a5375",
+      "sourceId": "evolutionary-lineage-diversity",
+      "contentHash": "fc653dd054cb844787d983d43e3c229cc7a2b9c44a72eedf37aadbd20d4fb83e",
+      "decision": "retain",
+      "reason": "Derives ancestry versus behavioral coverage and actual parent selection in one evolutionary archive using the reviewed prerequisite placement. The steps are explanatory parts of that objective, not separately named entities."
+    },
+    {
+      "candidateKey": "cand-0fc71bc56e44503062d2",
+      "sourceId": "evolutionary-lineage-diversity",
+      "contentHash": "6aef75707259b8e2379d0d53e1731beebc5043d9e4ebf06a1b5b5ab1308b5d8f",
+      "decision": "retain",
+      "reason": "The original numerical or event trace demonstrates ancestry versus behavioral coverage and actual parent selection in one evolutionary archive. The instance supports its owning concept rather than defining another technique."
+    },
+    {
+      "candidateKey": "cand-6bf136eeff84d4de188f",
+      "sourceId": "merge-queue-validation",
+      "contentHash": "5ea4fe8fb1d3452cd3cf82053aaca32f194434412a0f092cd3e5875d83ed82e0",
+      "decision": "retain",
+      "reason": "Tests the same objective of revision-bound validation of the prospective integrated combination and states its evidence limits; these are evaluation boundaries, not independent entities."
+    },
+    {
+      "candidateKey": "cand-1979149f11437367bc40",
+      "sourceId": "merge-queue-validation",
+      "contentHash": "5aabc4def389c5614ddca39aa9f796bcf796afda60365c4ff926a0ec2bde4dac",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of revision-bound validation of the prospective integrated combination. Existing supporting concepts retain their own identities; this section is not a second entity."
+    },
+    {
+      "candidateKey": "cand-a88518f6ce1f3029c65e",
+      "sourceId": "merge-queue-validation",
+      "contentHash": "8583979725865b70c16855326141bf89dd30fbde4e8f7587c9e7fcc3706187d2",
+      "decision": "retain",
+      "reason": "Derives revision-bound validation of the prospective integrated combination using the reviewed prerequisite placement. The steps are explanatory parts of that objective, not separately named entities."
+    },
+    {
+      "candidateKey": "cand-c48e5d0f64dd4fd09843",
+      "sourceId": "merge-queue-validation",
+      "contentHash": "38ec1b759c6ba7db032366788855d4f17b85de2bafad50db1b4be2a3f3a883aa",
+      "decision": "retain",
+      "reason": "The original numerical or event trace demonstrates revision-bound validation of the prospective integrated combination. The instance supports its owning concept rather than defining another technique."
+    },
+    {
+      "candidateKey": "cand-6278a63f1764e718ca95",
+      "sourceId": "population-program-search",
+      "contentHash": "4b6d834443580937b1b3e9b52e6f398b2e014e536e9ec0b835e403d271a01396",
+      "decision": "retain",
+      "reason": "An incumbent-controlled comparison evaluates the existing population search procedure; the original 64/76/71 example clarifies promotion evidence rather than introducing another selection algorithm."
+    },
+    {
+      "candidateKey": "cand-1abfe973d21661b0b37b",
+      "sourceId": "search-trajectory-evaluation",
+      "contentHash": "0090f0e77d0958aef3f52deb99cadfd4c88dbec350360cb90b3d8cc35377de59",
+      "decision": "retain",
+      "reason": "Tests the same objective of fixed-budget quality versus target-hitting cost with whole repeated trajectories and unreached runs and states its evidence limits; these are evaluation boundaries, not independent entities."
+    },
+    {
+      "candidateKey": "cand-6ca967c9cfa44df86c6a",
+      "sourceId": "search-trajectory-evaluation",
+      "contentHash": "2c295b0d8bf3eeef3dce80ce1ffc0caefb90937eda83a6217e436f2104bd9d69",
+      "decision": "retain",
+      "reason": "Defines the canonical objective of fixed-budget quality versus target-hitting cost with whole repeated trajectories and unreached runs. Existing supporting concepts retain their own identities; this section is not a second entity."
+    },
+    {
+      "candidateKey": "cand-049401b6994272543f1a",
+      "sourceId": "search-trajectory-evaluation",
+      "contentHash": "89a07c8ba68d61510a67a8d0a458b8e087af9a19e95a0ff942c67ad7237fc493",
+      "decision": "retain",
+      "reason": "Derives fixed-budget quality versus target-hitting cost with whole repeated trajectories and unreached runs using the reviewed prerequisite placement. The steps are explanatory parts of that objective, not separately named entities."
+    },
+    {
+      "candidateKey": "cand-f5e06eb72f357edbf711",
+      "sourceId": "search-trajectory-evaluation",
+      "contentHash": "ec8fe86a1116015a2382872b18fd0185d5259c122c4ee4e1e0af637db9d8fbcb",
+      "decision": "retain",
+      "reason": "The original numerical or event trace demonstrates fixed-budget quality versus target-hitting cost with whole repeated trajectories and unreached runs. The instance supports its owning concept rather than defining another technique."
+    },
+    {
+      "candidateKey": "cand-067ce0f5fe567256855f",
+      "sourceId": "session-model-affinity",
+      "contentHash": "65bd83ac241a4819731c563896381349ec68a4860a27525c3871c15e1d48c13c",
+      "decision": "retain",
+      "reason": "Conditional first assignment makes the existing session affinity contract coherent under races. Atomic operation is a reviewed foundation; Redis is a documented implementation example, not a distinct synonym or mandatory architecture."
     }
   ]
 }

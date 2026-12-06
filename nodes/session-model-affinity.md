@@ -4,11 +4,11 @@ title: "Session-Level Model Affinity"
 summary: "Session-level model affinity reuses a validated model selection across a bounded task session while retaining eligibility checks, expiry and explicit escape paths."
 type: concept
 tags: [ml/llm/inference]
-prereqs: [adaptive-model-effort-routing, agent-session-state, prompt-caching]
-sources: [https://docs.planoai.dev/guides/llm_router.html#model-affinity]
+prereqs: [adaptive-model-effort-routing, agent-session-state, prompt-caching, atomic-operation]
+sources: [https://docs.planoai.dev/guides/llm_router.html#model-affinity, https://redis.io/docs/latest/commands/set/]
 status: explained
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-07
 ---
 
 # Session-Level Model Affinity
@@ -33,12 +33,25 @@ A fictional four-call repair task is first routed to model A. Tool selection and
 
 Is pinning always cheaper than rerouting? No. An initially poor choice may require more retries than a deliberate switch. Compare full-task cost, success, cache reads and writes, latency and escalation against per-call and fixed-model baselines. Include eviction, expiry, policy changes and failed provider calls. Price ratios alone cannot decide the result, and neither an affinity-cache hit nor a model-name match proves a provider prompt-cache hit.
 
+
+## Coherent first assignment across replicas
+
+A shared store is necessary for shared lookup in one common design, but a separate read followed by an unconditional write can still race. Two replicas may both observe no mapping and independently select different models. Define one authoritative first-assignment decision, using an [[atomic-operation]] such as conditional create, or another explicitly serialized protocol. The losing request must read and use the accepted mapping rather than dispatch with its discarded choice.
+
+For an invented tenant T and session S, replica R1 proposes A while R2 proposes B. R1's conditional create succeeds; R2's fails. Both then use the accepted A mapping, after current eligibility validation. If R2 had already dispatched B before confirming the assignment, a shared database would not undo the inconsistency. Treat an expired or changed mapping as a new versioned boundary, and specify what a request does if it expires between lookup and dispatch.
+
+Redis documents conditional `SET` and expiry as mechanisms; this is a possible design, not a claim that every router implements that exact race protocol. Plano documents local versus Redis-backed affinity state, but shared storage alone does not establish its behavior under every concurrent failure. Test simultaneous first requests, tenant collisions, expiry, store failure and provider-policy revocation. A tenant label supplied by a client must not substitute for authenticated tenant binding.
+
 ## Prerequisites
 
 - [[adaptive-model-effort-routing]]
 - [[agent-session-state]]
 - [[prompt-caching]]
 
+- [[atomic-operation]]
+
 ## Sources
 
 - <https://docs.planoai.dev/guides/llm_router.html#model-affinity>
+
+- <https://redis.io/docs/latest/commands/set/>

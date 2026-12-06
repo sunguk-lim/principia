@@ -8,7 +8,7 @@ prereqs: [agent-harness-transfer, tool-call-execution-contract, agent-session-st
 sources: [https://agentclientprotocol.com/overview/introduction, https://modelcontextprotocol.io/specification/2025-06-18/server/tools, https://agentclientprotocol.com/protocol/session-setup, https://agentclientprotocol.com/protocol/prompt-turn]
 status: explained
 created: 2026-10-14
-updated: 2026-10-26
+updated: 2026-12-07
 ---
 
 # Agent Harness Interoperability
@@ -34,6 +34,15 @@ The artifact contract is equally important. Suppose worker A produces revision `
 Cancellation is a request-and-observation protocol, not proof of rollback. ACP illustrates the distinction: the client sends a cancellation notification, the agent attempts to abort ongoing work, and the original prompt response eventually reports a cancelled stop reason after pending updates. Updates can arrive after the request but before that response. An adapter must still reconcile them. If an artifact or external side effect completed just before cancellation, cancelling does not erase it; inspect the observed receipt and mark an unobserved outcome unknown instead of inventing failure.
 
 A conformance fixture starts task T in runtime A, receives two partial events, sends cancel, then receives a completed-file event before the terminal cancelled response. The correct result retains the file's observed revision and records that the turn was cancelled; it must not label the file nonexistent or silently resume T in B. Test duplicate events, lost terminal responses, permission-request cancellation, missing artifacts and incompatible resume capabilities. A common transport only helps if these semantic distinctions survive translation.
+
+
+## Streaming events versus accepted completion
+
+A stream is a sequence of typed observations, not a sequence of equally authoritative success claims. Preserve session, turn, tool-call and attempt identity when translating content chunks, pending tool requests, progress updates and terminal outcomes. A displayed progress message can be provisional; a tool completion and a final turn response establish different facts. Expose only the content the runtime is authorized to disclose, not assumed private model reasoning.
+
+For an invented turn, the client receives text chunk 1, a tool-start event, a tool error, and finally a budget-exhausted response. The early text must not be promoted to a successful completed answer merely because the transport stayed connected. If the connection instead disappears before the terminal response, record an incomplete observation and reconcile the task; do not infer that tools rolled back. A replay adapter must avoid appending already-applied updates twice, and must declare whether the underlying protocol provides replay or only live notifications.
+
+ACP's prompt-turn specification distinguishes session update variants and the final stop reason; those semantics are stronger than printing arbitrary strings as they arrive. Test tool errors after partial text, cancellation races, lost terminal events and version-incompatible update types. Streaming can improve progress visibility while adding ordering, disclosure and recovery obligations; it is not itself faster verified completion.
 
 ## Prerequisites
 

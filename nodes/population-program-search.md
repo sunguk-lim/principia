@@ -8,7 +8,7 @@ prereqs: [persistent-agent-improvement, pareto-candidate-selection]
 sources: [https://arxiv.org/abs/2507.19457, https://github.com/gepa-ai/gepa]
 status: explained
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-07
 ---
 
 # Population-Based Program Search
@@ -30,6 +30,15 @@ An invented two-stage retriever has query construction followed by citation chec
 ## Check your understanding
 
 Is retaining every historical candidate equivalent to useful population search? No. Selection must actually draw from the archive, and stale scores may no longer match the environment. Record evaluation budget including rejected children, compare with a single-incumbent and random-search baseline, and check held-out quality and contract violations. Preserve a known-good release separately from exploratory parents.
+
+
+## Selecting the selector against an incumbent
+
+A parent-selection rule is itself part of the search procedure. Changing that rule can alter every later proposal, so compare the complete search with the current hand-designed selector as well as uniform sampling. Hold the initial population, task splits, evaluator and resource budget fixed where meaningful. A gain over random sampling is not evidence of a gain over the deployed incumbent.
+
+For an invented fixed budget, random sampling finds a best score of 64, the incumbent 76 and a learned selector 71. The learned rule improves on random by seven points yet loses five against the incumbent. That is evidence against replacing the incumbent under this experiment, not evidence that learning selectors is impossible. Repeat independent searches and assess held-out tasks; differences in initialization or evaluation spend can otherwise explain the result.
+
+Keep the evaluator and release acceptance outside the proposed selector's authority. Version the old and new rules and retain rollback evidence. Changing the policy that proposes candidates is distinct from granting it authority to redefine which candidates count as good.
 
 ## Prerequisites
 

@@ -6030,7 +6030,8 @@
       "prerequisiteReasons": {
         "adaptive-model-effort-routing": "Defines the eligible initial model selection and its switching costs.",
         "agent-session-state": "Defines persistent task history and tool-result continuity separately from routing state.",
-        "prompt-caching": "Defines the eligible provider prefix-cache behavior that pinning may help but cannot guarantee."
+        "prompt-caching": "Defines the eligible provider prefix-cache behavior that pinning may help but cannot guarantee.",
+        "atomic-operation": "A first session assignment must have an indivisible acceptance boundary when replicas race."
       }
     },
     "react-agent-loop": {
@@ -6725,6 +6726,49 @@
       "prerequisiteReasons": {
         "f1-score": "Defines the nonlinear count-based statistic and averaging conventions being recomputed.",
         "paired-benchmark-uncertainty": "Defines resampling, paired outcomes and dependence-aware uncertainty."
+      }
+    },
+    "search-trajectory-evaluation": {
+      "prerequisiteReasons": {
+        "population-program-search": "Defines the evaluated candidate sequence and selection process whose cost-quality trajectory is measured.",
+        "multi-seed-model-comparison": "Grounds repeated complete trajectories, matched random conditions and uncertainty rather than best-seed selection."
+      },
+      "objective": "Compare fixed-budget search outcomes with target-hitting time while retaining failed runs."
+    },
+    "evolutionary-lineage-diversity": {
+      "prerequisiteReasons": {
+        "population-program-search": "Defines parents, mutation, retained candidates and selection to which ancestry and behavior diagnostics apply."
+      },
+      "objective": "Distinguish retained ancestry from actively explored behavioral diversity."
+    },
+    "agent-response-policy-validation": {
+      "prerequisiteReasons": {
+        "retrieved-policy-authority": "Defines the approved, scoped policy revision against which the draft is judged.",
+        "decision-score-action-gate": "Explains conversion of fallible review evidence into application-owned release, repair or stop.",
+        "tool-call-execution-contract": "Separates proposed actions and observed execution receipts from unsupported completion statements."
+      },
+      "objective": "Release or reject a draft using applicable rules and observed action outcomes before disclosure."
+    },
+    "merge-queue-validation": {
+      "prerequisiteReasons": {
+        "continuous-integration": "Provides the repeatable checks whose results must be bound to each prospective combined revision.",
+        "queue": "The integration protocol depends on ordered pending proposals and reconstructs later combinations when earlier entries leave."
+      },
+      "objective": "Explain why individual green branches do not validate their integrated combination."
+    },
+    "ai-software-factory": {
+      "prerequisiteReasons": {
+        "coding-agent-workflow-composition": "Defines the construction controls composed inside the production stages.",
+        "durable-agent-task-board": "Grounds durable task identity, ownership and evidence-backed state transitions across handoffs.",
+        "evaluation-harness-isolation": "Defines independent acceptance authority outside editable candidate work.",
+        "merge-queue-validation": "Defines acceptance of combined revisions after isolated construction."
+      },
+      "objective": "Trace task identity and acceptance authority through an end-to-end software production protocol."
+    },
+    "classifier-serving-contract": {
+      "prerequisiteReasons": {
+        "structured-output": "Distinguishes generation-time schema constraints from post-hoc parsing and semantic class correctness.",
+        "confusion-matrix": "The diagnostic explicitly evaluates valid classification outcomes and label disagreement rather than relying on aggregate accuracy."
       }
     }
   }

@@ -5,10 +5,10 @@ summary: A tiered KV cache moves reusable attention state from scarce GPU memory
 type: concept
 tags: [ml/llm/inference]
 prereqs: [kv-cache, prefix-caching, memory-hierarchy]
-sources: [https://docs.lmcache.ai/mp/index.html, https://llm-d.ai/docs/well-lit-paths/foundations/tiered-prefix-cache, https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md]
+sources: [https://docs.lmcache.ai/mp/index.html, https://llm-d.ai/docs/well-lit-paths/foundations/tiered-prefix-cache, https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md, https://raw.githubusercontent.com/vllm-project/vllm/5446e33049e9457a1d86808b4fb69b494654e6d0/docs/features/kv_offloading_usage.md]
 status: explained
 created: 2026-10-06
-updated: 2026-11-27
+updated: 2026-12-08
 ---
 
 # Tiered KV Cache
@@ -55,6 +55,14 @@ For a hypothetical sequential policy, a first backend reports a miss after 12 ms
 
 Do not attribute this general design option to every release of a named cache service. LMCache's documented multiprocess lookup first reserves available L1 objects and sends remaining keys into its L2 prefetch path; inspect the deployed implementation before claiming that all tiers are queried simultaneously.
 
+## Read/write path asymmetry and recoverable misses
+
+A cache may store through one path and restore through another. A CPU-staged write can create a persistent file that a compatible direct-GPU reader later consumes. Define store completion, format identity, ownership and eviction separately from lookup and restoration. A write acknowledgement should say whether durable bytes are available, merely queued, or resident only in a volatile tier.
+
+For an invented cache block B, a lookup finds an index entry but the backing file was removed. A safe optional-cache contract invalidates that entry, releases incomplete destination state and falls back to recomputation when supported. It must not label the request a hit merely because metadata existed. Bound retries and distinguish a transient I/O failure from an incompatible format. If the same key is requested again, stale metadata must not keep poisoning every attempt.
+
+Inject deletion between lookup and read, partial writes, worker cancellation and rank-specific failure. Preserve active-buffer lifetime until reads complete; recovery must not free another request's live state. Compare useful time saved, failed restores and fallback cost rather than counting all index matches as useful hits. The pinned vLLM guide supplies a concrete distinction between CPU-staged secondary tiers and direct-filesystem access modes. Its supported configurations are versioned implementation facts, not a universal cache contract.
+
 ## Prerequisites
 
 - [[kv-cache]]
@@ -70,3 +78,5 @@ Do not attribute this general design option to every release of a named cache se
 - <https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md>
 
 - <https://docs.lmcache.ai/mp/index.html>
+
+- <https://raw.githubusercontent.com/vllm-project/vllm/5446e33049e9457a1d86808b4fb69b494654e6d0/docs/features/kv_offloading_usage.md>

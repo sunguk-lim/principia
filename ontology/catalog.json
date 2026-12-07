@@ -2644,7 +2644,8 @@
       "prerequisiteReasons": {
         "loss-function": "The stated objective requires Loss function: the complete explanation applies it in this mechanism: A tiny-subset overfit test trains a model repeatedly on a handful of examples and checks whether it can drive their data loss-function very low. It is a plumbing and optimization diagnostic, not evidence that the model will generalize.",
         "gradient-descent": "The stated objective requires Gradient descent: the complete explanation applies it in this mechanism: Full training entangles data loading, augmentation, distributed communication, numerical precision, gradient-descent, and evaluation. Restricting the run to perhaps one batch makes failures cheaper and easier to localize. Use deterministic inputs, turn off stochastic",
-        "regularization": "The stated objective requires Regularization: the complete explanation applies it in this mechanism: Full training entangles data loading, augmentation, distributed communication, numerical precision, gradient-descent, and evaluation. Restricting the run to perhaps one batch makes failures cheaper and easier to localize. Use deterministic inputs, turn off stochastic"
+        "regularization": "The stated objective requires Regularization: the complete explanation applies it in this mechanism: Full training entangles data loading, augmentation, distributed communication, numerical precision, gradient-descent, and evaluation. Restricting the run to perhaps one batch makes failures cheaper and easier to localize. Use deterministic inputs, turn off stochastic",
+        "tensor": "Shape and indexed element identity explain why equal dimensions can conceal a wrong example/position mapping."
       }
     },
     "tlb": {
@@ -6769,6 +6770,64 @@
       "prerequisiteReasons": {
         "structured-output": "Distinguishes generation-time schema constraints from post-hoc parsing and semantic class correctness.",
         "confusion-matrix": "The diagnostic explicitly evaluates valid classification outcomes and label disagreement rather than relying on aggregate accuracy."
+      }
+    },
+    "layered-agent-adaptation": {
+      "aliases": [],
+      "objective": "Layered agent adaptation places a correction in context, scoped records, application policy or model parameters according to its evidence, audience, lifetime and reversibility.",
+      "prerequisiteReasons": {
+        "agent-memory": "Retained versus current-context information is the starting placement distinction.",
+        "agent-execution-harness": "Application policy and release controls are a separate adaptation layer.",
+        "reviewed-knowledge-promotion": "Broader reuse needs evidence and authorization gates, not automatic copying."
+      }
+    },
+    "catastrophic-forgetting": {
+      "aliases": [],
+      "objective": "Catastrophic forgetting is degradation of previously learned task performance when subsequent parameter training changes a shared model.",
+      "prerequisiteReasons": {
+        "fine-tuning": "The phenomenon requires parameter updates, not merely altered input context.",
+        "loss-function": "Conflicting task objectives explain how one improvement can degrade another."
+      }
+    },
+    "tokenizer-aware-grammar-matching": {
+      "aliases": [],
+      "objective": "Tokenizer-aware grammar matching advances a grammar with the actual text or bytes represented by each vocabulary token rather than treating tokens as complete words.",
+      "prerequisiteReasons": {
+        "structured-output": "Prefix-dependent masking is the operation whose legal set is being computed.",
+        "model-tokenizer-contract": "Actual token IDs, tokenizer decoding and padded model-logit width determine mask compatibility."
+      }
+    },
+    "compiled-grammar-lifecycle": {
+      "aliases": [],
+      "objective": "A compiled grammar lifecycle shares tokenizer-bound immutable grammar artifacts while isolating each active sequence's mutable matching state.",
+      "prerequisiteReasons": {
+        "tokenizer-aware-grammar-matching": "Tokenizer-bound legality explains what may be reused and what must remain sequence-specific."
+      }
+    },
+    "grammar-mask-overlap": {
+      "aliases": [],
+      "objective": "Grammar-mask overlap computes next-token legality on the CPU alongside the model forward pass, joining both results before sampling.",
+      "prerequisiteReasons": {
+        "compiled-grammar-lifecycle": "Defines the separate immutable grammar and mutable prefix state driving the mask.",
+        "cuda-stream": "Device ordering and buffer lifetime constrain a correct asynchronous join.",
+        "pipeline-bottleneck-localization": "Measured critical-path changes, rather than enqueue times, establish useful overlap."
+      }
+    },
+    "gpudirect-storage": {
+      "aliases": [],
+      "objective": "GPUDirect Storage provides a supported storage-to-GPU DMA path that can avoid staging payload bytes through host-memory bounce buffers.",
+      "prerequisiteReasons": {
+        "dma": "Direct device transfers explain the payload movement being changed.",
+        "gpu-memory-spaces": "The target memory allocation and its visibility affect path eligibility."
+      }
+    },
+    "tensor-parallel-cache-representation": {
+      "aliases": [],
+      "objective": "Tensor-parallel cache representation distinguishes rank-local KV pages from a versioned canonical format so cache reuse preserves the complete logical state across worker layouts.",
+      "prerequisiteReasons": {
+        "tensor-parallelism": "Worker partitioning creates rank-local ownership and layout differences.",
+        "shared-kv-cache-service": "Shared reuse already needs logical identity, authorization and compatible state.",
+        "tensor": "Cache shapes, axes and element representations must match the consumer."
       }
     }
   }

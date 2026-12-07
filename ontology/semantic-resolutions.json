@@ -23550,6 +23550,209 @@
       "contentHash": "65bd83ac241a4819731c563896381349ec68a4860a27525c3871c15e1d48c13c",
       "decision": "retain",
       "reason": "Conditional first assignment makes the existing session affinity contract coherent under races. Atomic operation is a reviewed foundation; Redis is a documented implementation example, not a distinct synonym or mandatory architecture."
+    },
+    {
+      "candidateKey": "cand-7b6e1e15e615ff9de74c",
+      "sourceId": "catastrophic-forgetting",
+      "contentHash": "cd6a77d6f39cbb85af1d57a9f80349324cb6b3aeb3fe533ecfcdd13081f1ff73",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its boundary, not a second entity."
+    },
+    {
+      "candidateKey": "cand-389050d282ed87f7cf53",
+      "sourceId": "catastrophic-forgetting",
+      "contentHash": "e9ad212c7cbf2d324b38599ed8d99cc169aefdf677fa4f62a18f6949eec75d97",
+      "decision": "retain",
+      "reason": "Derives the owning concept from its declared/inherited prerequisites; operational steps share one learning objective."
+    },
+    {
+      "candidateKey": "cand-fb1aaa416d1ac1ceb6ad",
+      "sourceId": "catastrophic-forgetting",
+      "contentHash": "28d1dcbce16374d657dabaf2d58ad51e515fde1dae3b96da49cf3054e6069b4c",
+      "decision": "retain",
+      "reason": "Replay and isolation are bounded alternatives; the named EWC mechanism already exists as elastic-weight-consolidation. The section does not re-teach EWC or make it a prerequisite to understanding forgetting."
+    },
+    {
+      "candidateKey": "cand-659fd1cf1e73684a9cbd",
+      "sourceId": "catastrophic-forgetting",
+      "contentHash": "a039b6a0576a972df0dac1fdb4f4f5b3636da9c9ecf647414e48fdec9cc7bf3e",
+      "decision": "retain",
+      "reason": "Checks conditions and misconceptions of the owning concept without introducing a new entity."
+    },
+    {
+      "candidateKey": "cand-6d52a23126372538cd9a",
+      "sourceId": "compiled-grammar-lifecycle",
+      "contentHash": "3539cc9ac8051f984d8dc7266e97acfecbf341eae8ce50d53556277019bc4d20",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its boundary, not a second entity."
+    },
+    {
+      "candidateKey": "cand-30d36550cdf7f761a853",
+      "sourceId": "compiled-grammar-lifecycle",
+      "contentHash": "4c1bdca14c1dfb52e7444f8190a707ec206a9140af51bdbc412dc51ee8b3df40",
+      "decision": "retain",
+      "reason": "Derives the owning concept from its declared/inherited prerequisites; operational steps share one learning objective."
+    },
+    {
+      "candidateKey": "cand-8d33e34df73e958b5419",
+      "sourceId": "compiled-grammar-lifecycle",
+      "contentHash": "d69033b40670ea5d353a108c136546d008e2817190ac8b55198fe5a53ac5825e",
+      "decision": "retain",
+      "reason": "Compilation and matcher lifetime, cache bounds and per-sequence isolation are the same reuse objective."
+    },
+    {
+      "candidateKey": "cand-1b8cd7589438c53ef48b",
+      "sourceId": "gpudirect-storage",
+      "contentHash": "6e4f2fe87aa788c3b6f75d599bf6995ede601bee703f45d08665ac9b49d1f9d4",
+      "decision": "retain",
+      "reason": "Direct-path eligibility and performance limits delimit GPUDirect Storage, not a different storage concept."
+    },
+    {
+      "candidateKey": "cand-3ea196f88d6205f1e857",
+      "sourceId": "gpudirect-storage",
+      "contentHash": "ddbf3b4f79ac83fb5a93472e779873b4ed31af7a52d254ac503fd04f4dc351ee",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its boundary, not a second entity."
+    },
+    {
+      "candidateKey": "cand-85d88aa415dc8a01c946",
+      "sourceId": "gpudirect-storage",
+      "contentHash": "f46c159bda0254a810790aec3acf0eead8f83e62d809c55d0dd7181511fde1e0",
+      "decision": "retain",
+      "reason": "Derives the owning concept from its declared/inherited prerequisites; operational steps share one learning objective."
+    },
+    {
+      "candidateKey": "cand-a2746073f952493e2ef5",
+      "sourceId": "gpudirect-storage",
+      "contentHash": "59cc7f39372d521d02bc79661e4c2d8ca3ed3902a86539f0af23776dc23638d9",
+      "decision": "retain",
+      "reason": "A worked trace/arithmetic instance demonstrates the owning mechanism rather than defining a separate concept."
+    },
+    {
+      "candidateKey": "cand-4fc5da65b6611cf621d4",
+      "sourceId": "grammar-mask-overlap",
+      "contentHash": "4d9c5ad8229b1198554faba6fadb01d5d4d83017d55335b9ee548520eccda8f9",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its boundary, not a second entity."
+    },
+    {
+      "candidateKey": "cand-d9d0b8d0c6f13fd3dce2",
+      "sourceId": "grammar-mask-overlap",
+      "contentHash": "d1ccb6179ee246b9013b55d9c09e2eaeb832a6d970d6b2c0ab6f7affbb461599",
+      "decision": "retain",
+      "reason": "Derives the owning concept from its declared/inherited prerequisites; operational steps share one learning objective."
+    },
+    {
+      "candidateKey": "cand-b03cd088324b8b78045c",
+      "sourceId": "grammar-mask-overlap",
+      "contentHash": "a5ecdbaed60bd8874a2810168e6d95f59430dbe3914db2a6faac71b484f01d06",
+      "decision": "retain",
+      "reason": "A worked trace/arithmetic instance demonstrates the owning mechanism rather than defining a separate concept."
+    },
+    {
+      "candidateKey": "cand-c22764cc8df6ebc630ef",
+      "sourceId": "grammar-mask-overlap",
+      "contentHash": "a77fa57581420391678bbd3701a57a5f03d6e05bf7e714720a4140ebc4a064f0",
+      "decision": "retain",
+      "reason": "Checks conditions and misconceptions of the owning concept without introducing a new entity."
+    },
+    {
+      "candidateKey": "cand-79f7c0c4ba31bed5e60b",
+      "sourceId": "layered-agent-adaptation",
+      "contentHash": "8439ed25687c006d6e6c979f7841ce9d7e7a5f38cfb81168c89ab23001865660",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its boundary, not a second entity."
+    },
+    {
+      "candidateKey": "cand-0758015f093848b841f5",
+      "sourceId": "layered-agent-adaptation",
+      "contentHash": "40bbdb0988f954037eb8fb6f170a145aec73b9d7e4fc972d3f2314d507576ac3",
+      "decision": "retain",
+      "reason": "Derives the owning concept from its declared/inherited prerequisites; operational steps share one learning objective."
+    },
+    {
+      "candidateKey": "cand-680138177839e5624059",
+      "sourceId": "layered-agent-adaptation",
+      "contentHash": "9e485f8155fdc7b9227399dcc0919536c51ff765a27f6c2fa8632f4214cf4484",
+      "decision": "retain",
+      "reason": "A worked trace/arithmetic instance demonstrates the owning mechanism rather than defining a separate concept."
+    },
+    {
+      "candidateKey": "cand-60d2193cac6962788270",
+      "sourceId": "layered-agent-adaptation",
+      "contentHash": "aaccddd77567a841d7733f558e19ff6577c9c61be620aedde3c898c56cf43955",
+      "decision": "retain",
+      "reason": "Checks conditions and misconceptions of the owning concept without introducing a new entity."
+    },
+    {
+      "candidateKey": "cand-9b8bf9964afb054fb070",
+      "sourceId": "shared-retrieval-service",
+      "contentHash": "196bd989a49f5d37c7b7a99318feb472797a4d17056e4a3fdf605f4d8c92dd76",
+      "decision": "retain",
+      "reason": "Contrasts deployment ownership with execution consolidation within the shared retrieval-service objective; it teaches no new ranking algorithm."
+    },
+    {
+      "candidateKey": "cand-08a2625819abcec93d76",
+      "sourceId": "tensor-parallel-cache-representation",
+      "contentHash": "ecbefcd8275818e0d3eafc2ddb1a90c8f73d479276058ab1a05f40eea181b47a",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its boundary, not a second entity."
+    },
+    {
+      "candidateKey": "cand-6491ab9acd8b21d1a266",
+      "sourceId": "tensor-parallel-cache-representation",
+      "contentHash": "477e34a3c85b545475e28eac7890e3613dc6a72527a1a217794c4cd1d6e33e85",
+      "decision": "retain",
+      "reason": "Derives the owning concept from its declared/inherited prerequisites; operational steps share one learning objective."
+    },
+    {
+      "candidateKey": "cand-1e52db593e95d6225d27",
+      "sourceId": "tensor-parallel-cache-representation",
+      "contentHash": "c16c28b72118532f91538aeb7ce97bc3956ad62ef1485a0082d0d5d8d5fd3add",
+      "decision": "retain",
+      "reason": "A worked trace/arithmetic instance demonstrates the owning mechanism rather than defining a separate concept."
+    },
+    {
+      "candidateKey": "cand-603e98aa29a0ae9bfc7e",
+      "sourceId": "tensor-parallel-cache-representation",
+      "contentHash": "455ef6d40f682fe982ce2390a3e30e6aae62978867fa2ea6ae84e18b272828f2",
+      "decision": "retain",
+      "reason": "Checks conditions and misconceptions of the owning concept without introducing a new entity."
+    },
+    {
+      "candidateKey": "cand-1d5e38f30fb7d44f35ef",
+      "sourceId": "tiered-kv-cache",
+      "contentHash": "39edc045087b2be18d062a3a6ba334ac1e8c4396fd935222c041fd8d66189942",
+      "decision": "retain",
+      "reason": "Store/restore path contracts and failed-hit recovery are correctness conditions of tiered KV retention/restoration."
+    },
+    {
+      "candidateKey": "cand-d16a883e6406fb33a5e9",
+      "sourceId": "tokenizer-aware-grammar-matching",
+      "contentHash": "2207a8f914635574921d530ef41af2f5756f914eb6e3c9c9bb19f26e1a442a30",
+      "decision": "retain",
+      "reason": "Defines the owning canonical concept and its boundary, not a second entity."
+    },
+    {
+      "candidateKey": "cand-d14fca8e71f3eafe63bb",
+      "sourceId": "tokenizer-aware-grammar-matching",
+      "contentHash": "8d6c7c57c7f3daf0233723ce5b253d9e78fb5ca49241cfc1e554e0495eebf1ed",
+      "decision": "retain",
+      "reason": "Derives the owning concept from its declared/inherited prerequisites; operational steps share one learning objective."
+    },
+    {
+      "candidateKey": "cand-c50ca3be581121caf23d",
+      "sourceId": "tokenizer-aware-grammar-matching",
+      "contentHash": "eb569cc96d8f4b91720c0b55f42ce515f7cd2c8fcbf02ab0db1f8b1498ef1516",
+      "decision": "retain",
+      "reason": "Tokenizer edge cases and completion limits qualify the same grammar-matching objective."
+    },
+    {
+      "candidateKey": "cand-9a924f12553ff816caa0",
+      "sourceId": "tiny-subset-overfit-test",
+      "contentHash": "751ba6b0d8b3318fa32b833d1047e5da13cd681db49dd4e5e0a6be1997db289b",
+      "decision": "retain",
+      "reason": "Coordinate-identified tensor example supports the tiny-subset test data-path diagnostic; it does not certify label correctness or create a new independent entity."
     }
   ]
 }

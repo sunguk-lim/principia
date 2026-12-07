@@ -8,7 +8,7 @@ prereqs: [background-document-indexing, retrieval-authorization-boundary]
 sources: [https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/rag-engine/rag-overview, https://modelcontextprotocol.io/specification/2025-06-18/server/tools, https://learn.microsoft.com/en-us/azure/search/search-indexer-overview]
 status: explained
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-12-08
 ---
 
 # Shared Retrieval Service
@@ -32,6 +32,14 @@ Centralization reduces duplicate work but creates a shared failure domain and ca
 ## Check your understanding
 
 Does a working shared search endpoint prove fresh evidence? No. Query availability and ingestion freshness are separate service properties.
+
+## Shared service versus integrated query execution
+
+A shared API boundary and database-integrated execution are different choices. One shared endpoint may still orchestrate several remote services; one database query may execute lexical retrieval, vector search, fusion and reranking inside an engine. Either can reduce application integration code without eliminating the underlying stages or guaranteeing fresh indexes.
+
+For an invented request, document D is at version 8 while the lexical index exposes version 8 and the vector index exposes version 7. Sending one query does not by itself reconcile those versions. Specify which snapshot or accepted freshness window the query actually promises, how a query encoder is paired with indexed vectors, and what happens when one internal stage times out. Keep stable evidence IDs through reranking and report partial results as partial, not complete success.
+
+Compare integrated and separately orchestrated designs on relevant-answer support, update/deletion visibility, observability, failure isolation, portability and end-to-end latency. Centralized ownership can simplify coordination while increasing coupling. The deployment boundary is an architecture to evaluate, not proof that all consistency and ranking obligations disappear.
 
 ## Prerequisites
 

@@ -23774,6 +23774,20 @@
       "contentHash": "11ff9d111f519698699cf2e8386dfec7d3b31164fc1fa398f981021d73234897",
       "decision": "retain",
       "reason": "Composition of the already declared weight and sequence partition prerequisites supports the existing inference context parallelism objective; it is not a new entity inferred from a heading."
+    },
+    {
+      "candidateKey": "cand-471c499b6f7d2ec09ae1",
+      "sourceId": "pgvector",
+      "contentHash": "10badc3f9bef4f6debfa44d89fb526ee4324c2947cd090e5854316ec2bb07724",
+      "decision": "retain",
+      "reason": "Concrete HNSW parameter, filtering and operating-budget guidance supports choosing and validating pgvector indexes rather than introducing a second index-family entity."
+    },
+    {
+      "candidateKey": "cand-28bc8db78aa407936135",
+      "sourceId": "llm-serving-metric-triangulation",
+      "contentHash": "d493ff5b46edc00ce5d87b987d783aa85f6fed02ec9110bbc080710d3be49088",
+      "decision": "retain",
+      "reason": "Per-request timing boundaries, TPOT arithmetic and SLO-qualified goodput support the existing metric-triangulation objective; this section is not a new entity."
     }
   ]
 }

@@ -5,10 +5,10 @@ summary: "Knowledge distillation trains a student on selected outputs or distrib
 type: concept
 tags: [ml/deep-learning]
 prereqs: [neural-network, probability-distribution, loss-function]
-sources: [https://arxiv.org/abs/1503.02531, https://arxiv.org/abs/1606.07947, https://arxiv.org/abs/2211.17192]
+sources: [https://arxiv.org/abs/1503.02531, https://arxiv.org/abs/1606.07947, https://arxiv.org/abs/2211.17192, https://arxiv.org/abs/1902.03393]
 status: explained
 created: 2026-09-10
-updated: 2026-11-07
+updated: 2026-12-22
 ---
 
 # Knowledge Distillation
@@ -33,6 +33,14 @@ Teacher probabilities are one training signal, not the only one. A retained teac
 
 Distillation changes student weights during training. The deployed student can then generate independently; it does not normally ask the teacher to accept every token. In contrast, [[speculative-decoding]] uses a draft and target-model verification during inference; preserving the target distribution requires its acceptance correction, not merely a second model saying yes. A distilled model can be a draft, so these techniques can be combined, but removing the teacher and retaining target verification are different deployment contracts.
 
+## Teacher quality is not transfer compatibility
+
+A more accurate teacher is not automatically a better source for a fixed student. The student must approximate the particular behavior supplied by the teacher under its own architecture, training data and optimization budget. Increasing teacher size can improve the teacher while making its supervision less effective for that student. Mirzadeh and colleagues demonstrate this capacity-gap effect in image-classification experiments and evaluate an intermediate-sized teacher assistant. Those experiments do not establish that every large language-model teacher harms every small agent.
+
+For an invented comparison, keep one student initialization, task set and training budget fixed. Train it from a smaller teacher, a larger teacher and a larger-teacher-to-assistant path. Measure independent student task success, retained capabilities and total generation/training cost. An assistant adds a training stage and can transfer its own errors; compare direct distillation and ordinary supervised training before attributing a gain to bridging the gap.
+
+Verification and compatibility are separate controls. A correct teacher trajectory may still be hard for a student to learn, while an easy-to-imitate trajectory can be wrong. Filter task outputs using available independent checks, retain provenance, and evaluate the trained student rather than ranking teachers solely by teacher scores. Without controlled student outcomes, neither “always pick the strongest teacher” nor “always insert an assistant” follows.
+
 ## Prerequisites
 
 - [[neural-network]]
@@ -45,3 +53,5 @@ Distillation changes student weights during training. The deployed student can t
 
 - [Kim and Rush, Sequence-Level Knowledge Distillation](https://arxiv.org/abs/1606.07947): teacher-generated sequence supervision, including application to the original model.
 - [Leviathan et al., Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192): inference-time target verification, in contrast to training transfer.
+
+- <https://arxiv.org/abs/1902.03393>: teacher-assistant distillation and capacity-gap experiments, scoped to the evaluated image-classification architectures.

@@ -6,10 +6,11 @@ type: concept
 tags: [databases/vector]
 prereqs: [postgresql, embedding, nearest-neighbor-search, cosine-similarity, database-index]
 sources:
+  - https://github.com/nmslib/hnswlib/blob/master/ALGO_PARAMS.md
   - "https://github.com/pgvector/pgvector — pgvector: open-source vector similarity search for Postgres (README: types, operators, IVFFlat/HNSW indexes)"
 status: explained
 created: 2026-07-01
-updated: 2026-07-01
+updated: 2026-12-22
 ---
 
 # pgvector
@@ -139,3 +140,19 @@ index inside the RDBMS* — is the whole of what pgvector contributes.
 ## Sources
 
 - pgvector README — https://github.com/pgvector/pgvector (the `vector` type; the `<=>`/`<->`/`<#>` distance operators; the HNSW and IVFFlat index types and their `vector_cosine_ops`/`vector_l2_ops` operator classes).
+
+## HNSW tuning and operational validation
+
+A shared SQL query does not imply that an approximate scan searches the entire eligible subset. Planner choice, filtering and finite candidate exploration can still yield fewer than k qualifying neighbors. Keep exact filtered search as a reference with the same vectors, distance function, eligible rows and snapshot. Recall against exact vector neighbors measures approximation loss, not whether the embedding captures the user's intended relevance.
+
+HNSW uses a multilayer navigable graph: upper layers guide search toward a region and the base-layer search retains multiple candidates. Requested result count k and search breadth are different controls. In pgvector, `hnsw.ef_search` controls the search candidate list; hnswlib calls its corresponding search setting `ef` and requires it to be at least k. Increasing this budget usually trades more search work for better recall, not a guarantee of exact results. Construction connectivity `m` and construction breadth `ef_construction` are different again: more connections consume graph storage, while a broader construction search spends work choosing connections. Rebuilding may be needed to change structural choices.
+
+For an invented exact top-ten reference, finding eight of those ten gives recall@10 of 0.8. Sweep search breadth and record recall, p95/p99 latency and throughput under concurrent traffic. Repeat with realistic metadata filters, updates and deletions. A fast unfiltered query on a fresh graph says little about tenant-filtered traffic after months of churn. Use exact search when it already meets the workload; there is no universal collection-size cutoff or guaranteed logarithmic query cost for every graph and distribution.
+
+Budget vectors, graph links, identifiers, metadata, full-precision reranking copies and build-time working memory separately. Reducing vector precision does not compress every component by the same ratio. A replacement index may coexist with the serving index, so a steady-state fit does not establish that rebuilding is safe. Reranking can reorder retrieved candidates but cannot recover a true neighbor absent from the candidate pool. Measure recall after the complete compression and reranking path, not just before compression.
+
+When queries fan out across independent partitions, local candidates must be merged under the same distance and eligibility contract. More partitions can distribute capacity while making completion depend on slow required responses. Compare actual routing, skew and candidate budgets, including selective queries and partial failure. Partitioning can help isolate tenants, but does not itself prove authorization or adequate recall. Deletion visibility and physical storage reclamation likewise need separate engine-specific checks; do not infer one from the other.
+
+The current pgvector README grounds graph parameters, filtering, partitioning and index-memory constraints. The hnswlib parameter documentation independently distinguishes query and construction budgets; its exact option names and maintenance behavior are not promises about PostgreSQL.
+
+- <https://github.com/nmslib/hnswlib/blob/master/ALGO_PARAMS.md>

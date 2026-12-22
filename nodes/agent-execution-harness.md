@@ -8,7 +8,7 @@ prereqs: [tool-call-execution-contract, agent-session-state, measurement]
 sources: [https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents, https://docs.langchain.com/oss/python/langgraph/persistence, https://docs.langchain.com/oss/python/langgraph/interrupts]
 status: explained
 created: 2026-10-02
-updated: 2026-11-07
+updated: 2026-12-22
 ---
 
 # Agent Execution Harness
@@ -55,3 +55,9 @@ Explicit discover-read-edit-test instructions can improve behavior, but cannot e
 - [LangGraph interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts): human-in-the-loop pause and resume.
 
 - <https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents>
+
+## Factual feedback without redefining success
+
+Pass bounded observed diagnostics back to a worker: failing check identity, expected versus observed result, relevant artifact revision and violated constraint. Remove unnecessary hostile framing and do not turn a repair request into permission to hardcode expected outputs or weaken the judge. This is an input-contract choice to evaluate, not proof of a particular internal emotional state.
+
+Keep the original objective, protected acceptance checks and legal stop/escalation paths unchanged. Compare feedback policies on held-out tasks with attempts, actual behavior, test tampering and false completion recorded. A calmer message cannot replace externally enforced separation between worker and evaluator.

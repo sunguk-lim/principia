@@ -10,7 +10,7 @@ sources:
   - "Cobbe et al. 2021, Training Verifiers to Solve Math Word Problems (arXiv:2110.14168) — best-of-N verifier reranking"
 status: explained
 created: 2026-06-23
-updated: 2026-06-23
+updated: 2026-12-22
 ---
 
 # Tree-Search Decoding
@@ -79,9 +79,7 @@ that takes the 70% step never even visits it; branching into the top few steps d
 useless if you can't tell good from bad at the end — you would just have many chains and
 no way to choose. The scorer is the load-bearing, "magic-looking" part, so it deserves
 its justification: the model's *local* next-token probability is a poor judge of whether
-a partial path will ultimately succeed (that is the whole reason greedy fails), but a
-*verifier* — which gets to look at more of the reasoning, or even the final answer — is
-a far better judge of eventual correctness. Tree search routes compute toward the
+a partial path will ultimately succeed (that is the whole reason greedy fails), but a *verifier* — which can inspect more of the partial solution or the final answer — supplies another candidate signal. Its correctness must be evaluated rather than assumed. Tree search routes compute toward the
 branches the verifier rates highly, so the extra forward passes are not spent uniformly;
 they are spent where a *better* judgment says success is likely. That is how raw
 inference compute (more nodes expanded) is converted into accuracy (a correct path
@@ -91,12 +89,10 @@ is the best the scorer could find within the compute you paid — never just the
 greedy guess.
 
 **Compute is nodes expanded; width is the dial.** Every node you expand is forward
-passes, so **nodes expanded = test-time compute**, in the same currency
-[[test-time-compute]] measures (generated tokens / passes). The concept gives you a knob:
+passes, so node count is only a proxy for [[test-time-compute]]: branches can have different generation lengths, verifier calls and tool costs. Record those costs as well as nodes expanded. The concept gives you a knob:
 **branching factor** (how many children per node) times **how many you keep after
 pruning** (the *beam width* $b$, or the $N$ of best-of-N) times **depth** (how many steps
-deep you search). Crank these up and you explore more of the tree and tend to find
-better answers; crank them down and you save compute. Pruning is what keeps the bill
+deep you search). Increasing them explores more of the tree and may find higher-scoring candidates, not necessarily more correct answers; decreasing them reduces search work. Pruning is what keeps the bill
 linear instead of exponential: a beam of width $b$ over depth $d$ with $k$ candidates
 per step expands about $b \times k \times d$ nodes, not $k^d$.
 
@@ -129,10 +125,7 @@ chain's answer is correct":
 | 3 | 0.3 |
 | 4 | 0.5 |
 
-We *select* the argmax — chain 2, score 0.9 — and return its answer. Note this is
-strictly stronger than majority vote: even if chains 1, 3, 4 happened to agree on a
-*wrong* answer (a 3–1 majority), the verifier's 0.9 on chain 2 overrides the popular-but-wrong
-bloc. Compute spent: 4 chains expanded; if each chain is ~30 tokens, that is ~120 tokens
+We *select* the argmax — chain 2, score 0.9 — and return its answer. This is different from majority vote: if chains 1, 3 and 4 agree on a wrong answer and the verifier correctly ranks chain 2 above them, selection succeeds here. A mistaken verifier could instead do worse than voting; the invented score table does not establish a general ordering of methods. Compute spent: 4 chains expanded; if each chain is ~30 tokens, that is ~120 tokens
 — four times a single decode, the price of the search.
 
 **Worked instance, part B — beam search width $b=2$ over 2 steps, where greedy
@@ -182,3 +175,9 @@ buys candidates, the scorer picks the winner, and pruning keeps the budget finit
   Language Models.* arXiv:2305.10601.
 - Cobbe, K. et al. (2021). *Training Verifiers to Solve Math Word Problems.*
   arXiv:2110.14168 (best-of-N verifier reranking).
+
+## Search does not certify its scorer
+
+The best retained branch is best under the declared scores among visited candidates, not necessarily the correct answer. A reward model may rank an incorrect derivation above a correct one, and searching more candidates can find stronger exploits of that proxy. Keep outcome checks independent, sweep a fixed total generation-plus-scoring budget, and inspect where added search stops improving held-out correctness. Summing arbitrary step scores is an illustrative policy, not a calibrated probability of a complete solution.
+
+Monte Carlo tree-search variants allocate visits through selection, expansion, a rollout or value estimate and score backup. For language reasoning, large branching and unreliable estimates of partial-solution value can make the procedure expensive or misleading. This is a feasibility and validation issue, not proof that tree search cannot work. Compare simple full-answer sampling, partial-path pruning and value-guided search at matched budgets, including easy and hard slices. Do not repeat source-specific adoption decisions or universal performance rankings without their original evidence.

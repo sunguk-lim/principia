@@ -8,7 +8,7 @@ prereqs: [multi-agent-orchestration, durable-agent-task-board, agent-workload-id
 sources: [https://spec.matrix.org/v1.16/client-server-api/, https://www.anthropic.com/engineering/multi-agent-research-system]
 status: explained
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-22
 ---
 
 # Shared Agent Collaboration Room
@@ -45,3 +45,9 @@ Test revoked membership, stale history access, wrong-room attachments, duplicate
 
 - <https://spec.matrix.org/v1.16/client-server-api/>
 - <https://www.anthropic.com/engineering/multi-agent-research-system>
+
+## Activation policy and public instructions
+
+Delivery, activation and authority are three separate decisions. A room message can arrive without starting an agent; an explicit mention or reply predicate can limit activation. Preserve stable sender, room and event identity and decide whether edited, replayed or forwarded mentions count. Apply duplicate suppression and current audience checks before the resulting task begins. A mention routes attention; it cannot authorize an otherwise forbidden tool effect.
+
+If a bot profile or description is both publicly visible and injected as instructions, it is a disclosure surface as well as configuration. Keep credentials, private paths and confidential procedures out of public profile text. Inspect the actual product's visibility and configuration contract instead of assuming all room systems share that behavior. Test a busy channel, self-mentions, replayed events and private-to-public handoffs; measure missed intended activations and unwanted runs, not just message delivery.

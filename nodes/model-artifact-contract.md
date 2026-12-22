@@ -4,11 +4,11 @@ title: "Model Artifact Contract"
 summary: "A model artifact contract binds checkpoint identity, configuration, preprocessing, numerical encoding and executable compatibility instead of treating a filename as a complete specification."
 type: concept
 tags: [ml/model-portability]
-prereqs: [neural-network, subword-tokenization, post-training-quantization, tensor]
-sources: [https://huggingface.co/docs/hub/model-cards, https://github.com/ggml-org/ggml/blob/master/docs/gguf.md]
+prereqs: [neural-network, subword-tokenization, post-training-quantization, tensor, http]
+sources: [https://huggingface.co/docs/hub/model-cards, https://github.com/ggml-org/ggml/blob/master/docs/gguf.md, https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Range_requests]
 status: explained
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-22
 ---
 
 # Model Artifact Contract
@@ -41,3 +41,11 @@ Is the smaller file necessarily faster? No. Packing, reconstruction, kernels, co
 
 - <https://huggingface.co/docs/hub/model-cards>
 - <https://github.com/ggml-org/ggml/blob/master/docs/gguf.md>
+
+## Resuming a download preserves identity
+
+An interrupted model download can resume with an [[http]] byte-range request when the server supports it, but the saved prefix must belong to the same representation as the suffix. Bind the partial file to the intended immutable artifact and a suitable server validator. Conditional If-Range handling can return partial content when that validator still matches, or a complete response when it does not.
+
+Validate response status, byte interval and total length before appending. A full HTTP 200 response must not be blindly appended as though it were the requested HTTP 206 suffix. Handle unsatisfiable ranges and changed objects explicitly. Verify the complete artifact against its trusted identity before loading, then use the separate compatibility and quality checks above. Download continuation proves neither integrity nor model correctness.
+
+- <https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Range_requests>

@@ -8,7 +8,7 @@ prereqs: [agent-memory-reconciliation, agent-harness-interoperability, adapter-p
 sources: [https://docs.langchain.com/oss/python/concepts/memory, https://docs.mem0.ai/core-concepts/memory-operations/add, https://agentclientprotocol.com/protocol/session-setup]
 status: explained
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # Portable Agent Memory
@@ -50,3 +50,11 @@ LangGraph documents cross-thread namespaces and store operations; Mem0 documents
 - <https://docs.langchain.com/oss/python/concepts/memory>
 - <https://docs.mem0.ai/core-concepts/memory-operations/add>
 - <https://agentclientprotocol.com/protocol/session-setup>
+
+## Expiry and deletion across derived views
+
+Set separate lifetimes for original episodes, extracted facts, summaries, indexes, cached answers and exports. A retained fact can outlive its supporting conversation; in that case a pointer cannot recover an expired source. Preserve that evidence limitation instead of synthesizing an exact quotation from the fact. Different lifetimes are a policy choice, not proof of a privacy failure or evidence completeness.
+
+A deletion request needs an inventory of derived copies and a declared completion boundary. Remove or invalidate eligible facts, embeddings, summaries and caches; prevent delayed extraction jobs from recreating deleted material by checking current source/deletion revision at acceptance. Physical backups and audit records require an explicit retention/erasure policy rather than an unsupported promise of instantaneous global removal. Current access revocation is a separate read-path requirement.
+
+Test deletion while extraction runs, expired origins with live facts, stale cache responses, export/import and revoked runtime access. Record which stores acknowledged deletion and any retained exceptions. Successful removal from the primary table alone is not end-to-end propagation.

@@ -23753,6 +23753,27 @@
       "contentHash": "751ba6b0d8b3318fa32b833d1047e5da13cd681db49dd4e5e0a6be1997db289b",
       "decision": "retain",
       "reason": "Coordinate-identified tensor example supports the tiny-subset test data-path diagnostic; it does not certify label correctness or create a new independent entity."
+    },
+    {
+      "candidateKey": "cand-117941332fc8fbc21c05",
+      "sourceId": "knowledge-distillation",
+      "contentHash": "ebdf36a35ecfa8a4c1236a9838b774a590dd249321bc69726d4d0ffc4297d75c",
+      "decision": "retain",
+      "reason": "Teacher compatibility qualifies the existing transfer mechanism and compares controlled student outcomes; it belongs in knowledge distillation rather than a synonymous new node."
+    },
+    {
+      "candidateKey": "cand-8e2a1be9cec96055f28c",
+      "sourceId": "inference-context-parallelism",
+      "contentHash": "7d16ef81ab56ab1eb7e35f05f292e3a0f45d4080806525ee4cfd7526b7d3ce0b",
+      "decision": "retain",
+      "reason": "Composition of the already declared weight and sequence partition prerequisites supports the existing inference context parallelism objective; it is not a new entity inferred from a heading."
+    },
+    {
+      "candidateKey": "cand-9c4daee16c7153ca08ce",
+      "sourceId": "inference-context-parallelism",
+      "contentHash": "11ff9d111f519698699cf2e8386dfec7d3b31164fc1fa398f981021d73234897",
+      "decision": "retain",
+      "reason": "Composition of the already declared weight and sequence partition prerequisites supports the existing inference context parallelism objective; it is not a new entity inferred from a heading."
     }
   ]
 }

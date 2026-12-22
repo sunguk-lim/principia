@@ -1,6 +1,6 @@
 # Principia — Concept Graph
 
-_Last rebuilt: 2026-12-08_
+_Last rebuilt: 2026-12-22_
 
 **1070** nodes · **3** axioms · **0** on the frontier
 

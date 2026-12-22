@@ -8,7 +8,7 @@ prereqs: [probability, paired-benchmark-uncertainty, evaluation-oracle-availabil
 sources: [https://arxiv.org/abs/2107.03374, https://raw.githubusercontent.com/openai/human-eval/master/human_eval/evaluation.py]
 status: explained
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-22
 ---
 
 # Pass-at-k Evaluation
@@ -43,3 +43,9 @@ Does pass-at-ten equal the accuracy of a production system returning one selecte
 
 - <https://arxiv.org/abs/2107.03374>
 - <https://raw.githubusercontent.com/openai/human-eval/master/human_eval/evaluation.py>
+
+## At least one success versus every attempt
+
+A repeated-reliability objective asks whether all k attempts succeed, not whether at least one does. Under independent identical success probability p, these are p^k and 1-(1-p)^k respectively. For p=0.75 and k=4, all-success is 0.31640625 while at-least-one is 0.99609375. The same single-attempt quality therefore supports very different operational claims.
+
+Independence and identical difficulty are substantive assumptions. Report grouped repeated trials, resets, shared tools and failure dependence rather than substituting an aggregate mean p for every task. A correlated outage can make all attempts fail together. An oracle that discovers one passing candidate also does not guarantee that the deployed selector finds it. Choose the event matching the application: best-of-many search and consistently correct transactions have different acceptance contracts.

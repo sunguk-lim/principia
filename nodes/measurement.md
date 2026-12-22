@@ -4,11 +4,11 @@ title: Measurement
 summary: A measurement assigns a numeric value and unit to an observed property at a time—such as 230 milliseconds of latency—so repeated observations can be compared and combined with arithmetic.
 type: concept
 tags: [observability/fundamentals]
-prereqs: [arithmetic]
+prereqs: [arithmetic, quantile]
 sources: [https://opentelemetry.io/docs/concepts/signals/metrics/]
 status: explained
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2026-12-22
 ---
 
 # Measurement
@@ -46,3 +46,11 @@ units make the observations explicit.
 ## Sources
 
 - https://opentelemetry.io/docs/concepts/signals/metrics/
+
+## Relative baselines are part of the measure
+
+Normalize against an explicitly chosen reference only when the ratio answers the intended question. For an entity's new observation x and historical median m, x/m describes relative-to-usual magnitude, not absolute output or causal effectiveness. A [[quantile]] at one half supplies the median. In an invented history [10,20,30], m=20 and a new value 40 is 2 times baseline. Another entity with history [100,200,300] and new value 400 has the same ratio but ten times the absolute value.
+
+Freeze the baseline window and eligible observations before comparison; including the evaluated observation in its own reference changes the statistic. A zero denominator makes this ratio undefined, and a small or poorly estimated denominator can produce unstable rankings. Report baseline sample count, age, raw values, exclusions and explicit zero/missing behavior rather than silently add an arbitrary constant. A median resists some extremes but is not immune to sparse histories or changing populations.
+
+An uncertainty interval requires a stated estimand, method and dependence model. Repeated observations from one entity need not be independent. A narrow interval cannot repair selection bias or convert an observational association into an intervention effect. Preserve the distinction between engagement events, unique audience and exposure counts rather than relabel one as another.

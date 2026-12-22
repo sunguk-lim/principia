@@ -5,10 +5,10 @@ summary: LLM-as-a-judge evaluation asks a language model to score or compare gen
 type: concept
 tags: [ml/evaluation]
 prereqs: [transformer-attention, measurement, model-calibration]
-sources: [https://arxiv.org/abs/2306.05685]
+sources: [https://arxiv.org/abs/2306.05685, https://arxiv.org/abs/2303.16634]
 status: explained
 created: 2026-09-09
-updated: 2026-11-13
+updated: 2026-12-22
 ---
 
 # LLM as a Judge
@@ -46,3 +46,11 @@ Calibrate against blinded expert decisions and executable checks, rotate output 
 ## Sources
 
 - [Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena”](https://arxiv.org/abs/2306.05685): pairwise and single-answer judging, human-agreement evaluation, and position, verbosity, self-enhancement, and reasoning biases.
+
+## Rubric construction and branching evaluators
+
+G-Eval is a primary example of generating evaluation steps from task criteria and then using a structured form-filling judgment. Its probability-weighted scoring variants require the relevant token probabilities; a system without them must not label an ordinary sampled score as the same estimator. Treat generated criteria as a rubric proposal to inspect, version and calibrate, not a new ground truth. Report whether the rubric is fixed before comparing candidate systems.
+
+A decision graph can route a response through narrow checks and deterministic aggregation. Deterministic control flow does not make model judgments at its nodes deterministic or correct. One false early branch can suppress later evidence. Put reliable cheap checks first where appropriate, retain branch outcomes and test both accepted and rejected paths against independent labels. A high quality average must not compensate for a failed mandatory safety or permission condition; keep hard gates and graded preferences distinct.
+
+- <https://arxiv.org/abs/2303.16634>

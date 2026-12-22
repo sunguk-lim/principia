@@ -1774,13 +1774,6 @@
       "reason": "Crash recovery — replay the log is supporting explanation for the canonical Write-Ahead Logging (WAL) objective, not a separately learnable entity."
     },
     {
-      "candidateKey": "cand-32f6ef817d1ae26b5a82",
-      "sourceId": "tree-search-decoding",
-      "contentHash": "686a3b6f0b749b193e1dc04ae8c2e2d80e617bd138cb2821d4d3afae70e852f9",
-      "decision": "retain",
-      "reason": "Overview is supporting explanation for the canonical Tree-Search Decoding objective, not a separately learnable entity."
-    },
-    {
       "candidateKey": "cand-32fb68d15dbfebebae4a",
       "sourceId": "bernoulli-distribution",
       "contentHash": "c1a553eddd4382620dc4bbc6c7ababaa4ace9dfacc895d4a0f265cfcb6fcfe4f",
@@ -23831,6 +23824,257 @@
       "contentHash": "a8dd40e643906725e0d138870172b3e1fcaf4cf0742f13984d7c142b61174755",
       "decision": "retain",
       "reason": "Demonstration ordering and bounded unlabeled entropy screening explain the conditioning and evaluation limits of in-context learning rather than a separate model-training mechanism."
+    },
+    {
+      "candidateKey": "cand-5605c02b94b604d57308",
+      "sourceId": "bleu",
+      "contentHash": "ef8463dc1cc7bb2c77ce0cbc130dc5520f05dcaa71114acc2d8071e01dd2977c",
+      "decision": "resolve",
+      "reason": "Clipped count aggregation, brevity and reproducibility form the BLEU learning objective; examples and limits support that entity.",
+      "targetId": "bleu"
+    },
+    {
+      "candidateKey": "cand-c625f6d478ad737ce113",
+      "sourceId": "bleu",
+      "contentHash": "83af069448853baddd089f00883d423bff5c80299ba6146c2971ae75f540d33d",
+      "decision": "retain",
+      "reason": "Clipped count aggregation, brevity and reproducibility form the BLEU learning objective; examples and limits support that entity."
+    },
+    {
+      "candidateKey": "cand-ec0288d9c87f92716cc8",
+      "sourceId": "bleu",
+      "contentHash": "ca110b93336ade622959052b288070cdd283e4c316b3cfcf311ab5252af4ec4b",
+      "decision": "retain",
+      "reason": "Clipped count aggregation, brevity and reproducibility form the BLEU learning objective; examples and limits support that entity."
+    },
+    {
+      "candidateKey": "cand-c201c24900fff0e1aa84",
+      "sourceId": "bleu",
+      "contentHash": "73863f3f6929daa61e0c8d9fb1aa2d7a5cdeb4aa73f7f0c0b71f65b11ae92219",
+      "decision": "retain",
+      "reason": "Clipped count aggregation, brevity and reproducibility form the BLEU learning objective; examples and limits support that entity."
+    },
+    {
+      "candidateKey": "cand-dc1b18a1bede05a8ea60",
+      "sourceId": "rouge",
+      "contentHash": "86896e02d72e081b7a0f89a12bf3f79e9507c5efd510f322f9f2650dca365b1b",
+      "decision": "resolve",
+      "reason": "Overlap variants, reference coverage and precision boundaries form the ROUGE objective, not a second summary correctness entity.",
+      "targetId": "rouge"
+    },
+    {
+      "candidateKey": "cand-cbfda7a59b61521d86d6",
+      "sourceId": "rouge",
+      "contentHash": "aff4f660a78130b06747bb6f17c66c37e4d02ed4aff1c06a02dde7dd1cdda6be",
+      "decision": "retain",
+      "reason": "Overlap variants, reference coverage and precision boundaries form the ROUGE objective, not a second summary correctness entity."
+    },
+    {
+      "candidateKey": "cand-40905494e70de921b21e",
+      "sourceId": "rouge",
+      "contentHash": "2916e9c1022c7f559a85008a20e8fb00b7603acbff1212a2f7c87b9e0c2cabef",
+      "decision": "retain",
+      "reason": "Overlap variants, reference coverage and precision boundaries form the ROUGE objective, not a second summary correctness entity."
+    },
+    {
+      "candidateKey": "cand-8c2c11e47d0176ad206c",
+      "sourceId": "rouge",
+      "contentHash": "460dc24ff10e86961d30afa709c700e37e2b850edf1c9313e5e60cdfd3524294",
+      "decision": "retain",
+      "reason": "Overlap variants, reference coverage and precision boundaries form the ROUGE objective, not a second summary correctness entity."
+    },
+    {
+      "candidateKey": "cand-88347011e587e792b713",
+      "sourceId": "bertscore",
+      "contentHash": "05cc5d626641957b3a639af1d9f5297b5609cac59685d05535a0e69091060bc9",
+      "decision": "resolve",
+      "reason": "Contextual-token matching and model-dependent interpretation form the BERTScore objective; the toy table and validation support that entity.",
+      "targetId": "bertscore"
+    },
+    {
+      "candidateKey": "cand-5f5fc5894ea5126c3fc7",
+      "sourceId": "bertscore",
+      "contentHash": "fd006285dd137ad533857cbb6e38209f149c13359b522bab9118b61f33527635",
+      "decision": "retain",
+      "reason": "Contextual-token matching and model-dependent interpretation form the BERTScore objective; the toy table and validation support that entity."
+    },
+    {
+      "candidateKey": "cand-ae9de03aa5b1b835005d",
+      "sourceId": "bertscore",
+      "contentHash": "eb3c6c3751afb71a60c2bab76f9cef23ea70886ee212d34d03060ada1ee757a9",
+      "decision": "retain",
+      "reason": "Contextual-token matching and model-dependent interpretation form the BERTScore objective; the toy table and validation support that entity."
+    },
+    {
+      "candidateKey": "cand-e432114e6b4d04c0ed73",
+      "sourceId": "bertscore",
+      "contentHash": "8fe638acf93c29213d31659bd0d345dec99782733b5a99d23f4245d0e52bd28a",
+      "decision": "retain",
+      "reason": "Contextual-token matching and model-dependent interpretation form the BERTScore objective; the toy table and validation support that entity."
+    },
+    {
+      "candidateKey": "cand-c598ba9629fb41c2127f",
+      "sourceId": "gdpo",
+      "contentHash": "8d91e1e4bde8842180a13727f3d882e206aa5e32b0828c66fbb747db6738935d",
+      "decision": "resolve",
+      "reason": "Per-reward group normalization before combination is a distinct policy-optimization objective; numerical conventions and examples bound it.",
+      "targetId": "gdpo"
+    },
+    {
+      "candidateKey": "cand-1a67fcba4a80fac92591",
+      "sourceId": "gdpo",
+      "contentHash": "3b5fc94f273167e41f842c5633462647817c12f20d057cb4363abb97d41d0c04",
+      "decision": "retain",
+      "reason": "Per-reward group normalization before combination is a distinct policy-optimization objective; numerical conventions and examples bound it."
+    },
+    {
+      "candidateKey": "cand-94c60657523d57649103",
+      "sourceId": "gdpo",
+      "contentHash": "3a797d2d1fa437c86e6f625c3f6a39ad28b768dc7213cf6353588a96a63105aa",
+      "decision": "retain",
+      "reason": "Per-reward group normalization before combination is a distinct policy-optimization objective; numerical conventions and examples bound it."
+    },
+    {
+      "candidateKey": "cand-a70759963c12fd0bd0ff",
+      "sourceId": "gdpo",
+      "contentHash": "4560cfa82be25361ddfd5374091e833226fff49b15f7bf5875865811c1f0b2b3",
+      "decision": "retain",
+      "reason": "Per-reward group normalization before combination is a distinct policy-optimization objective; numerical conventions and examples bound it."
+    },
+    {
+      "candidateKey": "cand-355d9035f996a2a83bc2",
+      "sourceId": "generation-evaluation-method-selection",
+      "contentHash": "3c5d0ed40a2dd034c5afca627e9ad39786232740c5d3a9e16e28e49683ae1f6b",
+      "decision": "resolve",
+      "reason": "Choosing graders by the target contract is a distinct method-selection objective, not identity-equivalent to any individual metric.",
+      "targetId": "generation-evaluation-method-selection"
+    },
+    {
+      "candidateKey": "cand-a6c7bdbbb164584dfea7",
+      "sourceId": "generation-evaluation-method-selection",
+      "contentHash": "d4b45b4695d1fb7550f3679e4ec129a688d3f6a6114759785e8c700740160b47",
+      "decision": "retain",
+      "reason": "Choosing graders by the target contract is a distinct method-selection objective, not identity-equivalent to any individual metric."
+    },
+    {
+      "candidateKey": "cand-134e0bdd260edaf14d1e",
+      "sourceId": "generation-evaluation-method-selection",
+      "contentHash": "bd0034621f4ba76459dd9d27046d18d46d871ae4883f2e1efc80bbe51222d176",
+      "decision": "retain",
+      "reason": "Choosing graders by the target contract is a distinct method-selection objective, not identity-equivalent to any individual metric."
+    },
+    {
+      "candidateKey": "cand-85111d5dafbff8ccb26d",
+      "sourceId": "generation-evaluation-method-selection",
+      "contentHash": "d20867a8fed3b43221cfa8731c6e3bc05d007f092a52cb8c433ec10392687d11",
+      "decision": "retain",
+      "reason": "Choosing graders by the target contract is a distinct method-selection objective, not identity-equivalent to any individual metric."
+    },
+    {
+      "candidateKey": "cand-94cd6f501d702fbd7538",
+      "sourceId": "spaced-retrieval-practice",
+      "contentHash": "03594e427484f321a5001024078f462e3ce7f811fe18380feda159a4c73d09ab",
+      "decision": "resolve",
+      "reason": "Distributed unaided recall and delayed retention form a human study-method objective, separate from external agent memory.",
+      "targetId": "spaced-retrieval-practice"
+    },
+    {
+      "candidateKey": "cand-d73b032048241fc6b9c6",
+      "sourceId": "spaced-retrieval-practice",
+      "contentHash": "7ae47fbd6c698f68e068938c21a4f93b84a5b806b3d59bd6c5506e03e173d201",
+      "decision": "retain",
+      "reason": "Distributed unaided recall and delayed retention form a human study-method objective, separate from external agent memory."
+    },
+    {
+      "candidateKey": "cand-fc412e57478da34be411",
+      "sourceId": "spaced-retrieval-practice",
+      "contentHash": "5bca8742bca2c8e9ad0525f4e267bd7f08c9eef9c88c6cd36b79d4f4c2a89e8e",
+      "decision": "retain",
+      "reason": "Distributed unaided recall and delayed retention form a human study-method objective, separate from external agent memory."
+    },
+    {
+      "candidateKey": "cand-54b7d096620c91c1f146",
+      "sourceId": "spaced-retrieval-practice",
+      "contentHash": "28cfe99603abf47de6eaf3f56abd347df815f4656c620b0a5280af2a74f6cd7c",
+      "decision": "retain",
+      "reason": "Distributed unaided recall and delayed retention form a human study-method objective, separate from external agent memory."
+    },
+    {
+      "candidateKey": "cand-30045426c390a334833b",
+      "sourceId": "measurement",
+      "contentHash": "8f0d2e300aadc77ee90eaa07a3ac5bc866c290c469efa4758eab814653335c57",
+      "decision": "retain",
+      "reason": "Relative baselines and denominator validity qualify the existing value/unit/time measurement contract, without endorsing a product engagement score."
+    },
+    {
+      "candidateKey": "cand-03d6757f6f84554bb559",
+      "sourceId": "durable-agent-task-board",
+      "contentHash": "6afe11b863c9f613e924817af3ee7ebeead9aaf350b7aca1ebcdae4d80320184",
+      "decision": "retain",
+      "reason": "Conditional ownership and stale-epoch acceptance protect the existing task-state transition objective; no new storage product entity is introduced."
+    },
+    {
+      "candidateKey": "cand-86c0d463e5e825508c21",
+      "sourceId": "portable-agent-memory",
+      "contentHash": "27091f9aaf6cf615a3136ade95368e4d4e309b67b7033ece482e066eaa17f13b",
+      "decision": "retain",
+      "reason": "Expiry and erasure across derived views bound the existing owner-scoped lifecycle and interoperability contract."
+    },
+    {
+      "candidateKey": "cand-5d4a524683a24dc06f5c",
+      "sourceId": "model-artifact-contract",
+      "contentHash": "db982108dd9fc0e1997b835c66c228eee40c24cd5cd425766106af3404d0cb4c",
+      "decision": "retain",
+      "reason": "A resumed transfer must preserve artifact representation identity; range-response checks support the existing artifact contract."
+    },
+    {
+      "candidateKey": "cand-174bde95a1bad688c2fe",
+      "sourceId": "shared-agent-collaboration-room",
+      "contentHash": "6d93731f9ff13b9bb6d0ae7456dc69fa6408a124d672258580dfab30f5bafe96",
+      "decision": "retain",
+      "reason": "Activation predicates and public-profile disclosure support the existing addressed-room boundary rather than establish a new agent identity."
+    },
+    {
+      "candidateKey": "cand-523ef89a790772277a59",
+      "sourceId": "pass-at-k-evaluation",
+      "contentHash": "c5b32a88ddb71d390d05d242165bb933cf23087f700ac4075a24ec811c3e49da",
+      "decision": "retain",
+      "reason": "All-success and at-least-one are contrasted evaluation events that delimit interpretation of the existing pass-at-k objective."
+    },
+    {
+      "candidateKey": "cand-1c2e21062d23228cf2a9",
+      "sourceId": "llm-as-a-judge",
+      "contentHash": "0dd8f91b6ce397fa0ce07d3f6e3feab1ad1e011f281c778631a38acb51c531b0",
+      "decision": "retain",
+      "reason": "Rubric construction, branch fallibility and hard-gate separation qualify the existing judge-as-proxy objective."
+    },
+    {
+      "candidateKey": "cand-f50eec6604aeeb103e92",
+      "sourceId": "tree-search-decoding",
+      "contentHash": "73c09dc7248bd391f427f637990b14e468a1e63f8640da133d97e2ab99cbc865",
+      "decision": "retain",
+      "reason": "Value/scorer uncertainty and proxy overoptimization bound the existing branching and pruning mechanism."
+    },
+    {
+      "candidateKey": "cand-7be892a1b4be27340bb6",
+      "sourceId": "agent-execution-harness",
+      "contentHash": "8f3aeac92389e4d0de476e7459d48ea61f65ec3467cb3a501854cbfddfada468",
+      "decision": "retain",
+      "reason": "Factual feedback preserves evidence and the acceptance boundary already owned by the execution harness."
+    },
+    {
+      "candidateKey": "cand-dd8637feae60e40c57ba",
+      "sourceId": "lossy-context-compaction",
+      "contentHash": "f868234da8b5e7efe0dfa999e797ca2b26e2557baabb9a855a07dc7b4c570f85",
+      "decision": "retain",
+      "reason": "Compression resource constraints and crossed actor/compressor attribution qualify the existing lossy-history trade-off."
+    },
+    {
+      "candidateKey": "cand-77e80b96ce0117f0bd8c",
+      "sourceId": "tree-search-decoding",
+      "contentHash": "4a98d6e562f1f5109b6b11d238ab768a2834d9bcea30de025297891bcc208f87",
+      "decision": "retain",
+      "reason": "Value/scorer uncertainty and proxy overoptimization bound the existing branching and pruning mechanism."
     }
   ]
 }

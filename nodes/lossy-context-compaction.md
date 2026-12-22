@@ -8,7 +8,7 @@ prereqs: [context-window, agent-session-state]
 sources: [https://www.anthropic.com/research/effective-context-engineering-for-ai-agents, https://docs.stripe.com/api/idempotent_requests]
 status: explained
 created: 2026-11-02
-updated: 2026-11-16
+updated: 2026-12-22
 ---
 
 # Lossy Context Compaction
@@ -51,3 +51,9 @@ Measure retained-token reduction together with recovery reads, repeated tool cal
 - <https://docs.stripe.com/api/idempotent_requests>: a concrete remote retry contract, distinct from local compaction or cached evidence.
 
 - <https://www.anthropic.com/research/effective-context-engineering-for-ai-agents>
+
+## Reward under an explicit compression budget
+
+When a learned compressor is rewarded for downstream task completion, success alone may favor retaining nearly the entire history. Constrain actual serialized context or declare a length/resource term alongside the task objective. Measure feasible task success and total trajectory cost, including recovery reads and repeated work; a short summary that causes more failed attempts is not automatically a saving.
+
+Separate compressor and actor changes when attributing a gain. A crossed comparison of base/trained compressor with base/trained actor can reveal whether a representation helps a fixed actor or only its co-adapted reader. Keep no-compression and bounded-raw-observation controls, preserve exact action identities, and never treat a compression reward as authority to erase required evidence.

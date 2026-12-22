@@ -4,11 +4,11 @@ title: "Durable Agent Task Board"
 summary: "A durable agent task board stores task identity, dependencies, ownership and evidence-backed transitions separately from conversational plans."
 type: concept
 tags: [ml/agents]
-prereqs: [agent-workflow-graph, single-writer-state-coordination, agent-harness-interoperability]
-sources: ["https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents", "https://docs.langchain.com/oss/python/langgraph/persistence"]
+prereqs: [agent-workflow-graph, single-writer-state-coordination, agent-harness-interoperability, atomic-operation]
+sources: ["https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents", "https://docs.langchain.com/oss/python/langgraph/persistence", https://www.postgresql.org/docs/current/sql-update.html]
 status: explained
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-22
 ---
 
 # Durable Agent Task Board
@@ -45,3 +45,13 @@ Does a persisted checkbox prove completion? Only if its transition was validated
 
 - <https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents>
 - <https://docs.langchain.com/oss/python/langgraph/persistence>
+
+## Conditional claims and leased attempts
+
+Claim work through an authoritative conditional transition, not a read followed by an unguarded whole-file overwrite. An [[atomic-operation]] can bind a ready task, observed revision, worker attempt and new ownership revision in one accepted change. Two workers reading ready state must not both become the accepted owner. A transactional database can implement this without requiring a graph database or one particular product.
+
+A lease adds a service-enforced expiry and renewal policy so abandoned work can be reclaimed. Expiry does not stop an old process. Bind outputs and protected state changes to a current ownership epoch or revision, and reject stale-owner commits at the accepting boundary. Where a downstream service cannot enforce that token, constrain or reconcile effects explicitly rather than assume the lease made them safe. Recheck authority on resume.
+
+For an invented ticket T, A claims epoch 4 and then stalls. After its lease expires, B claims epoch 5. A's late result still says epoch 4 and must not overwrite B's accepted work. Test racing claims, renewal loss, stale clocks, crash-after-effect and duplicate completion. Record the observed ownership transition and evidence, not merely that a worker began running.
+
+- <https://www.postgresql.org/docs/current/sql-update.html>

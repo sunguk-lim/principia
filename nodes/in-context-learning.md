@@ -4,11 +4,11 @@ title: "In-Context Learning"
 summary: "In-context learning conditions a fixed language model on task instructions or demonstrations in its input rather than updating its weights for that task."
 type: concept
 tags: [ml/llm/reasoning]
-prereqs: [causal-language-model-training, context-window, measurement]
-sources: [https://arxiv.org/abs/2005.14165]
+prereqs: [causal-language-model-training, context-window, measurement, shannon-entropy]
+sources: [https://arxiv.org/abs/2005.14165, https://aclanthology.org/2022.acl-long.556/]
 status: explained
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # In-Context Learning
@@ -51,3 +51,15 @@ Brown et al. evaluate few-shot tasks without gradient updates and discuss method
 ## Sources
 
 - <https://arxiv.org/abs/2005.14165>
+
+## Demonstration order and label-free screening
+
+Holding demonstrations fixed while changing their order can materially change a classifier. Lu et al. study this sensitivity and propose entropy statistics on an artificial development set to select permutations without extra annotated development examples. Their reported good permutations do not transfer reliably between models. Treat order as part of the versioned conditioning artifact and rerun validation when the model or prompt rendering changes; do not assume that adding examples eliminates sensitivity.
+
+For a bounded screening procedure, sample a declared number of permutations and run each on the same representative unlabeled inputs. Record predicted-label counts and [[shannon-entropy]] of their aggregate distribution. A permutation predicting one label for almost everything can indicate collapse. With two labels, ten predictions split five/five have one bit of entropy, while ten/zero have zero. These counts do not reveal which predictions are correct: a confidently wrong balanced classifier can pass the screen.
+
+A balanced prediction distribution is not a universal goal. If the actual deployment population is strongly imbalanced, rejecting every similarly imbalanced prediction pattern can select the wrong behavior. An independently justified expected class mixture can serve as another diagnostic, with uncertainty and shift checked explicitly. This prior-comparison caution is an application-level limitation of entropy screening, not a claim that the paper supplies production priors or a label-free accuracy oracle.
+
+Keep several candidates when the screen cannot distinguish them. Obtain labeled outcomes before making accuracy claims, compare orderings and the baseline on held-out examples, and include minority-label errors and output-format failures. Model-generated probes can repeat model biases, while real unlabeled traffic may omit future rare cases. Document probe origin, permutation budget and model revision. Without labels, the accepted conclusion is that a particular degeneracy was not observed on the probe set—not that the chosen ordering is best.
+
+- <https://aclanthology.org/2022.acl-long.556/>

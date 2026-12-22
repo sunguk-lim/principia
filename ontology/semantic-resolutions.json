@@ -2572,13 +2572,6 @@
       "reason": "Overview is supporting explanation for the canonical Elastic Weight Consolidation objective, not a separately learnable entity."
     },
     {
-      "candidateKey": "cand-4747a8d18e025c35fdf5",
-      "sourceId": "ring-attention",
-      "contentHash": "edfe12ebabb09a60fa963c3f1410c8802b9ab2cd5f0ad83c7559e132897fa892",
-      "decision": "retain",
-      "reason": "Overview is supporting explanation for the canonical Ring Attention objective, not a separately learnable entity."
-    },
-    {
       "candidateKey": "cand-4766825b2092af51cf3a",
       "sourceId": "expectation-maximization",
       "contentHash": "03d94f8ceaa99b7310740d02bbeebdb5ee98eeb8d5507b271c3552911d1a8ac6",
@@ -4853,13 +4846,6 @@
       "contentHash": "10b68e6a4da58f1424bcc92a91fcc3a0316611c8ea9177e3491a28be39af73e4",
       "decision": "retain",
       "reason": "Overview is supporting explanation for the canonical State Space Model objective, not a separately learnable entity."
-    },
-    {
-      "candidateKey": "cand-8ea715c7d34d11a1b2aa",
-      "sourceId": "ring-attention",
-      "contentHash": "b3480807975c664db689957e48832383ef7a1222e051f0684f98f4e2bac77e9d",
-      "decision": "retain",
-      "reason": "Worked instance is supporting explanation for the canonical Ring Attention objective, not a separately learnable entity."
     },
     {
       "candidateKey": "cand-8ef7656923d10af56d57",
@@ -23788,6 +23774,63 @@
       "contentHash": "d493ff5b46edc00ce5d87b987d783aa85f6fed02ec9110bbc080710d3be49088",
       "decision": "retain",
       "reason": "Per-request timing boundaries, TPOT arithmetic and SLO-qualified goodput support the existing metric-triangulation objective; this section is not a new entity."
+    },
+    {
+      "candidateKey": "cand-ddf4a6c18df3babc2685",
+      "sourceId": "direct-speech-to-tool-prediction",
+      "contentHash": "c1421008f1a8c8a0257d82b86162af9b3c9ba42c05e83c09856f12df9e5675ae",
+      "decision": "resolve",
+      "reason": "Audio and inference-time tool conditioning jointly define this distinct speech-to-action proposal interface; examples and safety checks support that objective rather than a second speech pipeline entity.",
+      "targetId": "direct-speech-to-tool-prediction"
+    },
+    {
+      "candidateKey": "cand-52b4878149fea53cf77d",
+      "sourceId": "direct-speech-to-tool-prediction",
+      "contentHash": "57e68dc2e53896255e79ab814b58513c7c44a8285e28b11b6411af7f6ec8428c",
+      "decision": "retain",
+      "reason": "Audio and inference-time tool conditioning jointly define this distinct speech-to-action proposal interface; examples and safety checks support that objective rather than a second speech pipeline entity."
+    },
+    {
+      "candidateKey": "cand-34fd08dc9fde419f237f",
+      "sourceId": "direct-speech-to-tool-prediction",
+      "contentHash": "9afd93d2586df269bfb3424490b287932341583fe63e261b0b41d18e7b340189",
+      "decision": "retain",
+      "reason": "Audio and inference-time tool conditioning jointly define this distinct speech-to-action proposal interface; examples and safety checks support that objective rather than a second speech pipeline entity."
+    },
+    {
+      "candidateKey": "cand-3c5364cffbfc13beddbd",
+      "sourceId": "direct-speech-to-tool-prediction",
+      "contentHash": "79e45c20772a9936d2a6c5a3bfa1ccb0939b68075a7bcf098446aba6ac044fa4",
+      "decision": "retain",
+      "reason": "Audio and inference-time tool conditioning jointly define this distinct speech-to-action proposal interface; examples and safety checks support that objective rather than a second speech pipeline entity."
+    },
+    {
+      "candidateKey": "cand-394451a88a210f7f74ad",
+      "sourceId": "ring-attention",
+      "contentHash": "a9f6a7afa060e20d35a9a4b22e90a24ab6c1adf30e19c4e254d3378f8914df27",
+      "decision": "retain",
+      "reason": "The numerical equivalence, block circulation, carry rescaling and conditional-overlap discussion explain and bound the existing Ring Attention mechanism, not a separate entity."
+    },
+    {
+      "candidateKey": "cand-6b14ce698ef3a6e87da6",
+      "sourceId": "ring-attention",
+      "contentHash": "d04d936425c58ad563de1c9e0ee64559cfeccd447e7f9e3876e5d1a2dd83ffcc",
+      "decision": "retain",
+      "reason": "The numerical equivalence, block circulation, carry rescaling and conditional-overlap discussion explain and bound the existing Ring Attention mechanism, not a separate entity."
+    },
+    {
+      "candidateKey": "cand-d49f17ac93805eb0d077",
+      "sourceId": "ring-attention",
+      "contentHash": "95619fb3ca05c39628ee8c11c70e542b6b721c42fe267b2d2838e7dfb2cdf057",
+      "decision": "retain",
+      "reason": "The numerical equivalence, block circulation, carry rescaling and conditional-overlap discussion explain and bound the existing Ring Attention mechanism, not a separate entity."
+    },
+    {
+      "candidateKey": "cand-54d0232ce7517b399c22",
+      "sourceId": "in-context-learning",
+      "contentHash": "a8dd40e643906725e0d138870172b3e1fcaf4cf0742f13984d7c142b61174755",
+      "decision": "retain",
+      "reason": "Demonstration ordering and bounded unlabeled entropy screening explain the conditioning and evaluation limits of in-context learning rather than a separate model-training mechanism."
     }
   ]
 }

@@ -1,31 +1,31 @@
 ---
 id: ring-attention
 title: Ring Attention
-summary: Ring Attention computes the exact same attention output as flash-attention, but for a sequence so long that its keys and values cannot fit on a single device.
+summary: Ring Attention distributes sequence blocks across devices and circulates keys and values to compute mathematically equivalent attention with workload-dependent communication overlap.
 type: concept
 tags: [ml/llm/architecture]
 prereqs: [flash-attention, all-gather, softmax]
 sources: ["Ring Attention with Blockwise Transformers for Near-Infinite Context (Liu, Zaharia, Abbeel, 2023), arXiv:2310.01889"]
 status: explained
 created: 2026-06-23
-updated: 2026-06-24
+updated: 2026-12-22
 ---
 
 # Ring Attention
 
 ## Summary
 
-Ring Attention computes the **exact same** attention output as [[flash-attention]], but for a
+Ring Attention computes the mathematically equivalent attention output, subject to floating-point rounding, as [[flash-attention]], but for a
 sequence so long that its keys and values cannot fit on a single device. It splits the sequence
 across $D$ devices, so each device permanently holds only the **queries** for its own block plus,
-at any one moment, **one** block of keys/values — memory $O(n/D)$ instead of $O(n)$. The devices
+at any one moment, a bounded number of key/value blocks, including communication buffers — memory $O(n/D)$ instead of $O(n)$. The devices
 are wired in a **ring**; on each of $D$ steps a device folds its current key/value block into its
 [[flash-attention]] running summary while **simultaneously** passing that block to its neighbour
 and receiving the next one. After $D$ passes every query has seen every key/value block, and
 because [[flash-attention]]'s online summary $(m, \ell, O)$ — which streams the [[softmax]] computation incrementally — can absorb blocks **in any order**, the
-result is **bit-exact**. The ring eventually delivers every device's keys/values to every other
+result is mathematically equivalent in exact arithmetic; finite-precision reduction order can change the bits. The ring eventually delivers every device's keys/values to every other
 device — the same end state as an [[all-gather]] — but as pipelined point-to-point passes that
-**overlap with computation**, so the communication latency is hidden behind the math.
+can overlap with computation. Complete hiding requires enough block computation relative to transfer and synchronization costs.
 
 ## Grounded explanation
 
@@ -35,8 +35,7 @@ never builds the full $n \times n$ score matrix, so its memory is $O(n)$ rather 
 $O(n)$ is still linear in the sequence length $n$. When $n$ is large enough — hundreds of thousands
 of tokens — even storing the keys and values *once* exceeds a single device's memory. We need to
 split the sequence across **$D$** devices. The contribution of Ring Attention is a way to do that
-split while keeping the answer *identical* to single-device attention, and while paying almost no
-visible communication cost.
+split while preserving the same mathematical attention operation. Numerical tolerance and exposed communication must be measured.
 
 **Notation (defined before use).** Let $n$ be the sequence length and $D$ the number of devices.
 The sequence is cut into $D$ contiguous **blocks** of $n/D$ tokens each. Device $i$ (for
@@ -50,7 +49,7 @@ running softmax-weighted numerator; the answer at any point is $O / \ell$.
 
 **The central object: queries stay home, key/value blocks circulate.** Device $i$ never moves its
 queries $Q_i$. Instead the key/value blocks travel. Picture the devices on a circle, $0 \to 1 \to
-\dots \to D-1 \to 0$. At any instant device $i$ holds exactly **one** key/value block in addition to
+\dots \to D-1 \to 0$. At any instant device $i$ processes one current key/value block, with bounded send/receive buffers, in addition to
 its own queries. On each step it does two things at once:
 
 1. **Compute.** Run one [[flash-attention]] inner step: take the key/value block currently resident,
@@ -64,20 +63,18 @@ After $D$ such steps, the block that started at device $j$ has visited every dev
 device's queries have been scored against every block. Each device then divides $O / \ell$ once and
 emits the attention output for its own block.
 
-**Why the answer is exact — the key insight.** This is the load-bearing point, and it is inherited
-directly from [[flash-attention]]. The online summary $(m, \ell, O)$ does **not** depend on the
-*order* in which blocks arrive. When a block brings a score larger than the current $m$, the carried
+**Why this is exact attention, not a sparse approximation.** This is the load-bearing point, and it is inherited
+directly from [[flash-attention]]. In exact arithmetic, the normalized result of the online summary $(m, \ell, O)$ does not depend on the order in which blocks arrive. When a block brings a score larger than the current $m$, the carried
 $\ell$ and $O$ were measured against the old, smaller reference; [[flash-attention]] corrects them by
 multiplying both by $e^{\,m_\text{old} - m_\text{new}}$, a factor that is **independent of the
 score**, and then adds the new block's contribution. Because that rebase factor is the same for the
-whole carry regardless of which block triggered it, folding blocks in the ring order
-$i, i{+}1, i{+}2, \dots$ gives the *identical* $(m, \ell, O)$ as folding them in any other order —
+whole carry regardless of which block triggered it, folding blocks in any actual receive order gives the same mathematical result as another order —
 and identical to scoring all $n$ keys at once. No $n \times n$ matrix is ever formed, no device ever
-holds all the keys/values, and yet the final $O / \ell$ is **bit-for-bit** the single-device result.
+holds all the keys/values, and yet the final $O / \ell$ is the same mathematical weighted average. Floating-point addition and rescaling are order-sensitive, so this is not a bit-for-bit guarantee.
 Ring Attention is therefore *exact* attention, not an approximation: it only changes **where** each
 key/value block lives and **when** it is folded in.
 
-**Relation to [[all-gather]] — and why the communication is hidden.** Look at the net data movement.
+**Relation to [[all-gather]] and conditional communication overlap.** Look at the net data movement.
 Over the $D$ steps, block $j$ is sent from device $j$ all the way around the ring, so **every**
 key/value block eventually reaches **every** device — exactly the end state of an [[all-gather]],
 where each process's chunk ends up on all processes. Indeed [[all-gather]] is "gather then
@@ -87,12 +84,10 @@ ring pattern. The crucial difference is *what happens between passes*: an [[all-
 collect all the blocks first and then let you compute; Ring Attention **interleaves** them. While a
 device is busy computing the scores for the block it currently holds (the expensive part), the
 network is simultaneously shipping the next block in and the current block out. If the time to
-compute one block's attention is at least the time to transfer one block — which holds for realistic
-model sizes, since attention's arithmetic grows with the block size while a transfer is just moving
-the block's bytes — then the communication finishes *before* the compute does, and the device never
-waits. The latency that an [[all-gather]] would expose as a separate phase is **overlapped away**.
+compute one block's attention is at least the time to transfer one block — a workload-dependent condition controlled by block size, hardware, interconnect and implementation — then the communication finishes *before* the compute does, and the device never
+waits. When that condition and buffer scheduling hold, communication can be hidden behind compute; small blocks, slow links or synchronization can expose it.
 That overlap, not the data pattern itself, is the win: Ring Attention gets the all-to-all delivery
-of an [[all-gather]] essentially for free.
+of an [[all-gather]] without first materializing all blocks on each device, not without network work.
 
 **Worked instance.** Take $D = 4$ devices and a sequence cut into 4 blocks. Follow device $0$,
 which owns queries $Q_0$. To make the carry updates concrete, suppose the largest score $Q_0$ gets
@@ -115,14 +110,17 @@ block 2 is added — the one multiplication that keeps the streamed result exact
 device 0 has folded all four blocks into $(m, \ell, O)$ with $m = 5$; it divides once, $O / \ell$,
 and outputs $Q_0$'s attention — identical to what a single device with all of $K, V$ in memory would
 have produced. Each of the four devices ran this same trace in parallel for its own query block, and
-no device ever stored more than $n/4$ keys/values at a time.
+each device needs only a bounded number of $n/4$ key/value blocks, including buffers, rather than the complete sequence.
 
 **Coordinated view.** *Structure*: queries pinned to devices, key/value blocks circulating a ring.
 *Algorithm*: $D$ rounds of one [[flash-attention]] fold each, carrying $(m, \ell, O)$ and rebasing
 when a bigger score appears. *Substrate*: $D$ devices in a ring, each round's point-to-point
-send/receive overlapped with that round's compute so the [[all-gather]]-shaped data delivery costs
-no visible time. The same traced element — device 0's carry across rounds 1–4 — ties all three
+send/receive potentially overlapped with that round's compute; whether delivery remains visible depends on the workload and interconnect. The same traced element — device 0's carry across rounds 1–4 — ties all three
 together.
+
+## Validation boundaries
+
+Use the same scaling, masks, positions, dtype and dropout policy for a dense reference. Compare forward outputs and, for training, gradients within justified tolerances, including extreme logits and causal block boundaries. Profile exposed communication, buffers, peak memory and full-step time across sequence lengths and device topologies. Algebraic equivalence does not establish identical rounding or complete overlap.
 
 ## Prerequisites
 

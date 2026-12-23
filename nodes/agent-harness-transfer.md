@@ -5,10 +5,10 @@ summary: Agent harness transfer tests behavioral compatibility when either a mod
 type: concept
 tags: [ml/agents]
 prereqs: [agent-execution-harness, tool-call-execution-contract, measurement]
-sources: [https://docs.langchain.com/oss/python/langchain/overview, https://docs.langchain.com/oss/python/langgraph/overview, https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm]
+sources: [https://docs.langchain.com/oss/python/langchain/overview, https://docs.langchain.com/oss/python/langgraph/overview, https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm, https://docs.vllm.ai/en/v0.32.0/features/tool_calling/]
 status: explained
 created: 2026-10-08
-updated: 2026-12-05
+updated: 2026-12-24
 ---
 
 # Agent Harness Transfer
@@ -44,9 +44,17 @@ For an invented example, retain one model and compare two harness components: cl
 
 Evaluate full carryover, a clean baseline and selective carryover on the same new-goal cases, budgets and acceptance rules. Small component sets permit testing every combination; larger staged ablations must state which interactions were not tested. Freeze non-negotiable permissions and effect checks outside the optimizer. Reevaluate old-goal memory separately from tools: a correct historical plan need not be current guidance. Record exact component versions, assumptions, new-goal outcomes and regressions before promoting a selected harness. The factorial logic is grounded in the NIST design reference; these numbers and the selective-transfer procedure are independent examples, not a reported study.
 
+## Model-specific tool-call rendering and parsing
+
+A tool schema describes an application interface, not the model's textual representation of that interface. The server may render tool definitions through the model's chat template and translate generated tokens into structured calls using a compatible parser. For example, vLLM documents that automatic tool selection requires a configured parser, with model-specific chat templates and distinct constraints for forced versus automatic choice. Some malformed calls may be lost during parsing.
+
+On model migration, record model and tokenizer/template revisions, server and parser versions, and the tool-choice/streaming configuration. Use synthetic goldens for prompt rendering and raw-output parsing independently, then a canary whose acceptance criterion includes a structured call, schema-valid arguments, a permitted dispatch, and an observed tool result. A response that looks like a call in plain content but has no structured call is a diagnostic signal: distinguish incompatible formatting, generation, parsing, validation, and harness termination. It is not proof that the model chose the right action or that a tool ran. Test malformed and interrupted output as well as successful calls; do not dispatch unvalidated raw text to make the canary pass.
+
 ## Sources
 
 - [LangChain overview](https://docs.langchain.com/oss/python/langchain/overview): identifies the agent harness's prompt, tools, and middleware.
 - [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview): documents stateful orchestration as a runtime concern.
 
 - <https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm>
+
+- [vLLM tool calling (v0.32.0)](https://docs.vllm.ai/en/v0.32.0/features/tool_calling/): version-specific parser, chat template and tool-choice contracts.

@@ -2,6 +2,13 @@
   "schemaVersion": 2,
   "disambiguations": {},
   "concepts": {
+    "contrastive-state-action-scoring": {
+      "prerequisiteReasons": {
+        "supervised-contrastive-learning": "Grounds the learned matching and negative-pair objective.",
+        "cosine-similarity": "Defines the numerical comparison of normalized state and action vectors.",
+        "decision-score-action-gate": "Separates the bounded score from calibrated and authorized action selection."
+      }
+    },
     "bayes-rule": {
       "aliases": [
         "Bayes theorem",

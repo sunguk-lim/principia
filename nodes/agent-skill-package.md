@@ -8,7 +8,7 @@ prereqs: [agent-execution-harness, repository-agent-instructions]
 sources: ["https://agentskills.io/specification", "https://playwright.dev/docs/codegen", https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills]
 status: explained
 created: 2026-10-17
-updated: 2026-11-23
+updated: 2026-12-24
 ---
 
 # Agent Skill Package
@@ -48,6 +48,12 @@ A library revision should earn promotion through held-out task outcomes. Compare
 For an invented 30-task suite, the old library succeeds on 23 and the candidate on 24. That total can conceal three newly solved cases and two regressions, including a rare recovery failure. Report the paired transitions, failure severity, latency and context cost, not only the net gain of one. A frequent skill may merely activate on easy tasks; observed success conditional on use does not establish its causal benefit. Keep rarely used safety and recovery checks even when frequency-based pruning would remove them.
 
 Separate tasks used to design a skill from acceptance tasks, and retain the old version for rollback. Test false activation, changed tools, missing resources and absent permissions. Anthropic's primary skill-authoring guidance emphasizes representative-task evaluation and observing actual activation; its agent-evaluation guidance distinguishes capability improvement from regression protection. The ablation protocol here is an independent way to apply those principles, not evidence that every skill needs the same experiment.
+
+## Diagnosing skill discovery separately from execution
+
+When the runtime initially exposes only names and descriptions, loading a skill is a retrieval or routing decision; editing the unseen instructions may not improve that decision. First verify actual eligibility and the metadata exposed at selection time. For each skill, label representative matching tasks and near-miss tasks, then record selection, successful loading, execution and verified outcome separately.
+
+In an invented 40-case suite, 10 cases require a skill. If it loads for 8 of those and for 4 of the remaining 30, discovery recall is 8/10 = 80% and precision is 8/12 = 67%. If five of the eight correct loads complete their task, fixing the three execution failures is a different intervention from fixing the two missed loads. Repeat with controlled unrelated or overlapping descriptions while holding model, permissions and task set fixed. Test scoped catalogs or clearer boundaries against the original library and compare task outcomes as well as selection. Catalog size alone is not evidence of routing interference; even a correct activation can lead to an incorrect action.
 
 ## Prerequisites
 

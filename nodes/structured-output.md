@@ -5,10 +5,10 @@ summary: Structured output masks grammar-illegal tokens during decoding so compl
 type: concept
 tags: [ml/llm/reasoning]
 prereqs: [softmax, probability-distribution]
-sources: [https://openai.com/index/introducing-structured-outputs-in-the-api/, https://json-schema.org/overview/what-is-jsonschema, https://arxiv.org/html/2305.14739v1]
+sources: [https://developers.openai.com/api/docs/guides/structured-outputs, https://openai.com/index/introducing-structured-outputs-in-the-api/, https://json-schema.org/overview/what-is-jsonschema, https://arxiv.org/html/2305.14739v1]
 status: explained
 created: 2026-06-23
-updated: 2026-12-03
+updated: 2026-12-28
 ---
 
 # Structured Output
@@ -150,6 +150,29 @@ The engine then advances: digit emitted, so the legal set for step 3 becomes jus
 `}`. The output `{"x":7}` is assembled token by token and is valid by
 construction.
 
+### Where the guarantee stops
+
+Parseable JSON, schema conformance, and a correct action are different
+contracts. Suppose an information extractor must return an appointment date
+as a string matching a date format. If the input never specifies a date, a
+well-formed invented date can satisfy both the parser and the schema. The
+decoder tests the legal continuation, not whether that continuation is
+supported by the input.
+
+Allow an explicit missing-information outcome. For example, an extraction
+contract could permit two alternatives: a ready result with a date, or an
+insufficient-information result with a null date. The application must still
+verify a ready result against the input and authoritative state. A model can
+choose the wrong branch even when both branches are structurally valid.
+A supported schema and successful normal completion are necessary conditions,
+not a guarantee about refusals, truncated responses, or provider errors.
+
+Evaluate structural conformance, factual grounding, and authorization
+separately. Include examples with absent, contradictory, and sufficient
+evidence. Measure both false-ready and unnecessary-abstention rates rather
+than optimizing JSON validity alone. The application, not the grammar,
+decides whether any externally visible action is permitted.
+
 ### In practice
 
 Real systems implement exactly this loop. **JSON mode** aims for valid JSON but does not itself enforce an application schema.
@@ -176,3 +199,5 @@ For invented legal tokens A and B, combined scores 2 and 1 give probabilities e^
 - [JSON Schema, “What is JSON Schema?”](https://json-schema.org/overview/what-is-jsonschema) — defines JSON Schema as a declarative language for JSON structure and constraints, validated by a schema validator.
 
 - <https://arxiv.org/html/2305.14739v1>
+
+- [OpenAI API, Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs): describes schema conformance, explicit handling of incompatible inputs, refusals, incomplete results and business-rule checks.

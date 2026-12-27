@@ -159,6 +159,8 @@ $-\infty$로 덮어쓴다:
 값을 의무화하면, 제약 디코딩은 모델이 *허용된 어떤 값*을 내도록 보장할 뿐 계약이
 금지한 진실한 기권 경로를 만들어낼 수 없다.
 
+예를 들어 예약 날짜가 입력에 없다면, 날짜 형식에 맞는 임의의 문자열은 파서와 스키마를 모두 통과할 수 있다. 날짜가 있는 준비 완료 결과와 날짜가 null인 정보 부족 결과를 허용하더라도 모델이 잘못된 분기를 고를 수 있으므로 애플리케이션에서 근거를 확인한다. 정보가 없는데 준비 완료로 판단한 비율과 정보가 충분한데 불필요하게 기권한 비율을 따로 측정한다.
+
 검증에서는 스키마 적합률과 과업 정확도를 함께 보고해야 한다. 증거 누락, 적대적 입력,
 필드 간 제약, 잘림이나 거부, 권한 없는 동작 시도를 포함한다. 제약 디코딩과 일반 생성 후
 검증을 비교하되, 파싱 성공뿐 아니라 의미 정확도, 기권 품질, 지연 시간, 복구도 측정한다.
@@ -189,3 +191,5 @@ $-\infty$로 덮어쓴다:
 
 - [OpenAI, “Introducing Structured Outputs in the API”](https://openai.com/index/introducing-structured-outputs-in-the-api/) — JSON 스키마를 문법으로 컴파일하고 샘플링 중 유효하지 않은 다음 토큰을 동적으로 마스킹하는 방식을 설명한다.
 - [JSON Schema, “What is JSON Schema?”](https://json-schema.org/overview/what-is-jsonschema) — JSON 스키마를 JSON 구조와 제약을 선언하는 언어로 정의하고 검증기가 적합성을 검사한다고 설명한다.
+
+- [OpenAI API, Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — 스키마 적합성, 정보 부족, 거부 및 불완전한 응답과 업무 규칙 검사를 설명한다.

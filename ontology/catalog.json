@@ -6836,6 +6836,17 @@
         "shared-kv-cache-service": "Shared reuse already needs logical identity, authorization and compatible state.",
         "tensor": "Cache shapes, axes and element representations must match the consumer."
       }
+    },
+    "recursive-language-model": {
+      "aliases": [
+        "Recursive Language Models",
+        "RLM"
+      ],
+      "prerequisiteReasons": {
+        "context-window": "Distinguishes finite per-call context from external input storage.",
+        "interpreter": "Explains programmatic inspection and transformation of external state.",
+        "agent-execution-harness": "Grounds enforced execution limits and bounded model subcalls."
+      }
     }
   }
 }

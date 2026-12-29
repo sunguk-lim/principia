@@ -5,10 +5,10 @@ summary: "Agent trajectory fine-tuning imitates validated next actions from the 
 type: concept
 tags: [ml/agents]
 prereqs: [fine-tuning, causal-language-model-training, tool-call-execution-contract, temporal-data-leakage]
-sources: [https://developers.openai.com/api/docs/guides/supervised-fine-tuning, https://huggingface.co/docs/trl/sft_trainer]
+sources: [https://developers.openai.com/api/docs/guides/supervised-fine-tuning, https://huggingface.co/docs/trl/sft_trainer, https://arxiv.org/abs/2306.06070, https://arxiv.org/abs/2307.13854]
 status: explained
 created: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-30
 ---
 
 # Agent Trajectory Fine-Tuning
@@ -24,6 +24,12 @@ A trajectory is an ordered episode of available information, proposed actions an
 The boundary established by [[temporal-data-leakage]] is essential. An action at step two cannot use a result first observed at step three. Splitting one episode into many prefixes does not produce independent tasks: keep related episodes, templates and near-duplicates together when constructing train and test splits. Generated demonstrations need an acceptance policy just as human demonstrations do.
 
 The [[tool-call-execution-contract]] still applies after training. A well-formed call can be unauthorized or wrong. Execution code must validate identity, arguments and effects; imitation does not grant permissions. Demonstrations should distinguish a successful response, an independently verified task outcome and an unknown outcome after interruption. Do not teach unsafe retries just because the final episode eventually succeeded.
+
+## Capture observations at the action boundary
+
+For a browser demonstration, record the observation the deployed policy could receive immediately before each target action. A clicked coordinate is ambiguous if the layout, viewport or element changes; bind the action to a stable semantic target or observation-scoped element identifier, keep the time and action schema, and store the minimum permitted evidence needed to validate that mapping. A demonstration whose choice depends on a color cue cannot train an accessibility-tree-only policy as though that cue were in its observation. Check alignment and supported information before converting a trace into a training prefix; redact unnecessary sensitive data at capture time.
+
+A full browser or VM snapshot does not capture every external service's state. Replay against authorized, reproducible fixtures or mocked remote effects where appropriate, and mark external-state mismatches explicitly. Mind2Web supplies real web action sequences and element-oriented observations; WebArena illustrates reproducible functional websites. These support the distinction between action grounding and environment replay, not an assurance that live sites remain unchanged.
 
 ## One example
 
@@ -45,3 +51,5 @@ If a trace ends successfully, is every earlier action a good training target? No
 
 - <https://developers.openai.com/api/docs/guides/supervised-fine-tuning>
 - <https://huggingface.co/docs/trl/sft_trainer>
+- <https://arxiv.org/abs/2306.06070>
+- <https://arxiv.org/abs/2307.13854>

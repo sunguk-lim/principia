@@ -5,10 +5,10 @@ summary: "A draft tree offers alternate token paths for one target verification 
 type: concept
 tags: [ml/llm/inference]
 prereqs: [speculative-decoding, transformer-attention]
-sources: [https://arxiv.org/abs/2305.09781, https://arxiv.org/abs/2401.10774]
+sources: [https://arxiv.org/abs/2305.09781, https://arxiv.org/abs/2401.10774, https://arxiv.org/abs/2607.06763]
 status: explained
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-31
 ---
 
 # Speculative Tree Decoding
@@ -25,6 +25,12 @@ Stateful model layers add a separate constraint. Verifying candidate branches mu
 
 Compare equal target-model checkpoints, draft compute budgets, prompts, and sampling settings. Measure accepted output tokens per target pass, total wall time, draft and verification overhead, memory, output-distribution agreement with ordinary decoding, and quality on code as well as open-ended text. An apparent token-per-pass gain can vanish when the drafter or state handling dominates latency.
 
+## Conditional proposal trees from parallel marginals
+
+A fast parallel drafter may return top-K candidates and scores for each future position based on the accepted history, without conditioning on which earlier proposed tokens are selected. Weaver (Trees from Marginals) trains a small autoregressive selector over these shortlists. By drawing or scoring each next choice conditional on earlier choices, it can construct branches with more coherent token dependencies than an independent factorized chain. A fixed shortlist may omit the correct token; this remains a proposal, not a guarantee.
+
+A verifier must compute each branch's conditional target output using the branch's ancestor path. In a hybrid recurrent/attention model, tentative recurrent state is also branch-specific; the paper derives a rollback-free verification scheme for Gated Delta Net layers, with optimized kernels. Other architectures need their own state-commit proof. Better branching can increase accepted length but spends both selector and verifier computation. Compare a matched parallel-chain baseline, naive marginal tree and conditional tree at fixed node and sampling budgets; measure end-to-end throughput, accepted tokens and state/output correctness.
+
 ## Prerequisites
 
 - [[speculative-decoding]]
@@ -34,3 +40,4 @@ Compare equal target-model checkpoints, draft compute budgets, prompts, and samp
 
 - [SpecInfer](https://arxiv.org/abs/2305.09781): speculative inference with token trees.
 - [Medusa](https://arxiv.org/abs/2401.10774): multi-head candidate generation and tree attention.
+- [Trees from Marginals (Weaver)](https://arxiv.org/abs/2607.06763): conditional selector and architecture-specific tree verification.

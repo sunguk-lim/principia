@@ -5,10 +5,10 @@ summary: "Agent trajectory fine-tuning imitates validated next actions from the 
 type: concept
 tags: [ml/agents]
 prereqs: [fine-tuning, causal-language-model-training, tool-call-execution-contract, temporal-data-leakage]
-sources: [https://developers.openai.com/api/docs/guides/supervised-fine-tuning, https://huggingface.co/docs/trl/sft_trainer, https://arxiv.org/abs/2306.06070, https://arxiv.org/abs/2307.13854]
+sources: [https://developers.openai.com/api/docs/guides/supervised-fine-tuning, https://huggingface.co/docs/trl/sft_trainer, https://arxiv.org/abs/2306.06070, https://arxiv.org/abs/2307.13854, https://proceedings.mlr.press/v15/ross11a.html]
 status: explained
 created: 2026-11-25
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Agent Trajectory Fine-Tuning
@@ -43,6 +43,12 @@ Behavioral imitation observes demonstrated states. A small earlier error may exp
 
 Compare prompting, a fixed workflow and the tuned model on held-out task families using the same tools and initial state. Measure verified completion, unauthorized effects, argument validity, recovery, total cost and broader capability retention. Tool-schema drift and changed business rules require revalidation. The primary SFT documentation grounds demonstration-based training and tool-call examples, not a guarantee that one training run will generalize to a new workflow.
 
+## Policy-induced state distribution
+
+The learner's executed actions change the states it sees next. An offline synthetic plan can suggest useful procedures but cannot certify the current page observation, environment transition or terminal outcome. This is a particular source of distribution shift: expert demonstrations and learner rollouts need not visit the same states. Ross, Gordon and Bagnell's DAgger method tackles sequential imitation by collecting expert-labeled decisions on states visited by the evolving learner. In a tool agent, analogous collection requires an authorized safe environment and adjudicated recovery labels, not blindly imitating the learner's errors or executing unapproved actions.
+
+As an illustrative independence model, if each of n indispensable decisions succeeds with identical probability p, and failures cannot be repaired, all-correct success is p^n. For p=0.97 this is about 86% at five steps and 54% at twenty. Real decisions are correlated, lengths vary, and agents can recover, so this is not an estimator for production success. Measure actual closed-loop completion across task-length and failure-state slices, replay a representative sample against reproducible permitted fixtures, and allocate scarce execution budget to high-impact uncertain states and validated corrective actions. Retain a held-out distribution and evaluate against identical authority constraints.
+
 ## Check your understanding
 
 If a trace ends successfully, is every earlier action a good training target? No. An unsafe, redundant or hindsight-dependent action can occur inside a successful episode.
@@ -53,3 +59,4 @@ If a trace ends successfully, is every earlier action a good training target? No
 - <https://huggingface.co/docs/trl/sft_trainer>
 - <https://arxiv.org/abs/2306.06070>
 - <https://arxiv.org/abs/2307.13854>
+- [Ross, Gordon and Bagnell (2011)](https://proceedings.mlr.press/v15/ross11a.html): dataset aggregation under learner-induced states.

@@ -6847,6 +6847,43 @@
         "interpreter": "Explains programmatic inspection and transformation of external state.",
         "agent-execution-harness": "Grounds enforced execution limits and bounded model subcalls."
       }
+    },
+    "parallel-block-speculative-drafting": {
+      "aliases": [
+        "DFlash drafting"
+      ],
+      "prerequisiteReasons": {
+        "block-diffusion-language-model": "Explains simultaneous masked-block predictions and the difference between completed and speculative state.",
+        "speculative-decoding": "Defines target verification and how accepted tokens amortize target cost."
+      }
+    },
+    "relu-activation": {
+      "aliases": [
+        "ReLU",
+        "rectified linear unit"
+      ],
+      "prerequisiteReasons": {
+        "linear-transformation": "Distinguishes an affine layer from a map with input-dependent regions.",
+        "derivative": "Explains the slope on either side of the activation breakpoint."
+      }
+    },
+    "python-virtual-environment": {
+      "aliases": [
+        "Python venv",
+        "virtualenv isolation"
+      ],
+      "prerequisiteReasons": {
+        "interpreter": "Defines the runtime selecting a Python installation prefix and import paths.",
+        "path-environment-variable": "Explains activation as optional command-lookup configuration, not isolation itself."
+      }
+    },
+    "alternating-global-local-attention": {
+      "aliases": [
+        "periodic global-local attention"
+      ],
+      "prerequisiteReasons": {
+        "sliding-window-attention": "Defines per-query windowing and how restricted receptive fields compose across layers."
+      }
     }
   }
 }

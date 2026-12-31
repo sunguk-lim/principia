@@ -4497,7 +4497,8 @@
     "multi-seed-model-comparison": {
       "objective": "Multi-seed model comparison estimates how a training intervention changes outcomes across prespecified random conditions rather than reporting the luckiest run.",
       "prerequisiteReasons": {
-        "paired-benchmark-uncertainty": "Provides matched-difference analysis and dependence limits."
+        "paired-benchmark-uncertainty": "Provides matched-difference analysis and dependence limits.",
+        "standard-error": "Quantifies the uncertainty of a mean intervention effect instead of confusing it with individual-run spread."
       }
     },
     "multi-fidelity-model-selection": {
@@ -6883,6 +6884,15 @@
       ],
       "prerequisiteReasons": {
         "sliding-window-attention": "Defines per-query windowing and how restricted receptive fields compose across layers."
+      }
+    },
+    "standard-error": {
+      "aliases": [
+        "standard error of the mean"
+      ],
+      "prerequisiteReasons": {
+        "variance": "Defines the spread of the estimator across repeated samples and of individual observations.",
+        "expectation": "Defines the population mean and repeated-sampling target."
       }
     }
   }

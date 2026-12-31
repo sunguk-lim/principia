@@ -1,8 +1,8 @@
 # Principia — Concept Graph
 
-_Last rebuilt: 2026-12-31_
+_Last rebuilt: 2027-01-01_
 
-**1083** nodes · **3** axioms · **0** on the frontier
+**1084** nodes · **3** axioms · **0** on the frontier
 
 ✅ World is closed — no missing prerequisites.
 
@@ -1475,6 +1475,7 @@ _Last rebuilt: 2026-12-31_
 - [SSRF Destination Validation](nodes/ssrf-destination-validation.md)
 - [Stack](nodes/stack.md)
 - [Staged Candidate Validation](nodes/staged-candidate-validation.md)
+- [Standard Error](nodes/standard-error.md)
 - [State Space Model](nodes/state-space-model.md)
 - [Stateful Coding-Agent Evaluation](nodes/stateful-coding-agent-evaluation.md)
 - [Static Type Checking](nodes/static-type-checking.md)
@@ -1687,7 +1688,7 @@ _Last rebuilt: 2026-12-31_
 
   - **learning/study-methods** (1) — [Spaced Retrieval Practice](nodes/spaced-retrieval-practice.md)
 
-### math (101)
+### math (102)
 
   - **math/algebra** (1) — [Complex Number](nodes/complex-number.md)
 
@@ -1705,7 +1706,7 @@ _Last rebuilt: 2026-12-31_
 
   - **math/set-theory** (1) — [Set (membership)](nodes/set.md)
 
-  - **math/statistics** (5) — [Hypothesis Testing](nodes/hypothesis-testing.md), [Quantile](nodes/quantile.md), [Simpson's Reversal](nodes/simpsons-reversal.md), [Variance](nodes/variance.md), [Winner Selection Bias](nodes/winner-selection-bias.md)
+  - **math/statistics** (6) — [Hypothesis Testing](nodes/hypothesis-testing.md), [Quantile](nodes/quantile.md), [Simpson's Reversal](nodes/simpsons-reversal.md), [Standard Error](nodes/standard-error.md), [Variance](nodes/variance.md), [Winner Selection Bias](nodes/winner-selection-bias.md)
 
 ### ml (616)
 

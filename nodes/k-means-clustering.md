@@ -5,10 +5,10 @@ summary: K-means partitions observations into a chosen number of groups by alter
 type: concept
 tags: [ml/training]
 prereqs: [arithmetic]
-sources: [https://scikit-learn.org/stable/modules/clustering.html#k-means, https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html]
+sources: [https://scikit-learn.org/stable/modules/clustering.html#k-means, https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html, https://github.com/facebookresearch/faiss/wiki/K%E2%80%90means-clustering]
 status: explained
 created: 2026-09-13
-updated: 2026-11-22
+updated: 2027-01-02
 ---
 
 # K-means clustering
@@ -27,6 +27,12 @@ Lloyd's algorithm alternates two operations. First, assign each observation to t
 
 The requested $K$ is an input, not a discovered fact. A useful choice depends on the purpose and the data: compare multiple initializations, inspect cluster sizes and stability, and evaluate whether the resulting groups support the downstream task. Scaling matters because squared distance gives large-range features more influence. Missing values, outliers, non-spherical shapes, and unequal-density groups can make nearest-centroid partitions misleading; a low objective alone is not evidence that the groups are meaningful.
 
+## Exact versus approximate centroid assignment
+
+A nearest-centroid assignment is a search over the current $K$ centroids, not a search over every pair of observations. For dense $d$-dimensional vectors, exhaustive assignment costs on the order of $nKd$ arithmetic operations per iteration; blocking and GPU matrix multiplication can speed it up without changing the assignment. Faiss permits the assignment step to use an index, including exact flat search or an approximate index. The choice of Faiss alone does not imply approximate search.
+
+With approximate search, a point can be assigned to a centroid other than the closest one. The usual exact Lloyd non-increase guarantee does not then follow from the assignment step; recomputing means still minimizes squared distance for the chosen assignments. Centroids move each iteration, so an index used for their assignment must represent the current centroids. Measure index build or refresh and search together, compare assignment recall and exact final distortion against the exhaustive baseline, and include empty clusters and imbalance. An observed speedup at one chosen index setting is not a universal complexity or quality guarantee.
+
 ## Compare at matched final quality
 
 Epochs count dataset passes, not equal wall time, update counts or final quality. Compare algorithms at a declared final distortion or downstream-quality target using the same data representation, metric, initialization policy, precision and hardware. Record unsuccessful target attainment rather than removing those runs. Include data transfer, initialization, kernel warmup and final nearest-center reassignment according to an explicit timing boundary. Repeat seeds and retain the actual partitions and objective, not just the best run.
@@ -43,3 +49,4 @@ An empirically fitted batch recipe still has a fitting domain and budget. Test t
 
 - [scikit-learn User Guide, “K-means”](https://scikit-learn.org/stable/modules/clustering.html#k-means): defines the within-cluster sum-of-squares objective, Lloyd iteration, initialization sensitivity, and geometric limitations.
 - [scikit-learn API Reference, `KMeans`](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html): documents initialization, repeated runs, convergence behavior, and the estimator's fitted outputs.
+- [Faiss, K-means clustering](https://github.com/facebookresearch/faiss/wiki/K%E2%80%90means-clustering): describes assignment as nearest-neighbor search and supports choosing the assignment index, including GPU flat search or an approximate index.
